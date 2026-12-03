@@ -32,37 +32,65 @@ The final command independently opens the racing database, makes an in-memory co
 
 ### Flash group verification
 
-For Qwen, get the Yale image and pinned DPC candidates, rebuild the original prompts from the schema and observed rows, and rerun the scorer. The measured backend used Python 3.12, MLX 0.32.5, mlx-lm 0.32.2, Transformers 5.24.1 and safetensors 0.8.0 on Apple Silicon. `FLASH` denotes the local directory of the publisher's immutable Flash-SQLite checkpoint, including its tokenizer. The SHA-256 of `model.safetensors` is `e3dc91463914589c961195f0d599b64ad5a448505d357ab4cac3b9e29acdf0e2` (4.43 GB). Equivalent-class and verifier-probability comparisons use question positions and representative slots.
+The SQLite check answers two questions for each pool. Did the same candidates finish, and did they return the same complete results as in the capture? It verifies the database image and each SQL string in slot order, executes each distinct string once per question, and compares status, column count, row count, ordered typed-row digest and duplicate-aware bag digest. It also checks the native Flash groups and all pairs of complete results against the published tape. Column labels are ignored. An error, timeout or capped execution has no complete result. Neither model weights nor reference answers are needed to check the SQL.
+
+Set `ART` to the absolute path of the extracted reviewer package. Run each panel in its own empty working directory with Python 3.11 or newer. The JSON output gives the per-question checks and any differences. Compare the report to the matching panel in the published receipt, taking the database clock and SQLite version into account. The checker returns a nonzero status on a difference, including the earlier calendar-dependent digest for Spider 2.0-Lite described below.
+
+**Qwen on Spider, 480 questions.** The acquisition script verifies the Yale database archive and the DPC candidate file, extracts the SQLite images and writes `policy.jsonl`. The checker uses the original 12 questions per database in the 40-database roster.
 
 ```sh
-python "$ART/source/flash/acquire.py"
-python "$ART/source/flash/prepare.py" . .
-python "$ART/source/flash/forward.py" ledger "$FLASH" prompts.jsonl groups.jsonl
-python "$ART/source/check_public.py" qwen .
-python "$ART/source/flash/clock.py" . "$FLASH" timing
+python3 "$ART/source/flash/acquire.py"
+python3 "$ART/source/flash/check_sql.py" qwen policy.jsonl original --output qwen-sql.json
 ```
 
-The primary panel selects the first 12 hash-ranked questions per database. The historical script also constructs an enrichment set. The comparison selects only the 480 primary questions. The clock uses four prespecified contested questions and checks fresh paid scores against an exhaustive warm reference.
-
-For the 32 Flash/Spider2 pools, use a separate scratch directory. The reader selects byte ranges from the author's 22.2 GB ZIP. It verifies member lengths, CRCs and source identities. The final input includes the publisher's external knowledge strings.
+**OmniSQL on Spider 2.0-Lite, 32 questions.** The adapter reads the required members of the publisher's archive, checks their identities, and builds the original input with external knowledge.
 
 ```sh
 CROSS="$ART/source/flash/cross_source"
-python "$CROSS/omni.py" frame
-python "$CROSS/omni.py" materialize
-python "$CROSS/omni_evidence.py"
-python "$CROSS/score.py" omni "$FLASH" omni/inputs-v2.jsonl groups.jsonl
-python "$ART/source/check_public.py" omni .
+python3 "$CROSS/omni.py" frame
+python3 "$CROSS/omni.py" materialize
+python3 "$CROSS/omni_evidence.py"
+python3 "$ART/source/flash/check_sql.py" omni omni/inputs-v2.jsonl omni --output omni-sql.json
 ```
 
-For Luthor, start in a different scratch directory using the same MLX environment. The publisher's questions and eight SQLite snapshots are public (107 MB in SQLite images). The submitted strict panel excludes the F1 domain. The following reconstruction uses the original prompt, prefixes, 32 draws, extraction rule and seeds. The scorer requires exact slot SHA-256 values before running on the released 28-question scope. The recipe cannot guarantee bit-identical stochastic outputs on another backend. If a digest differs, the direct reconstruction of that pool remains unverified even though the deterministic decision replay still works.
+**Luthor, 28 questions.** The database images and questions are public. The 32 original SQL draws per question were generated for this study and are held privately. We checked the retained strings against their 896 slot digests and executed them on the seven enrolled images. The default package replays the recorded outcomes. To repeat the SQL check, supply the matching ordered pool or regenerate it. A different draw can be studied separately. It cannot verify the original slot.
 
 ```sh
 CROSS="$ART/source/flash/cross_source"
-python "$CROSS/prepare.py"
-python "$CROSS/generate.py" "$FLASH" luthor/inputs.jsonl "$CROSS/prepare.py" luthor/flash-card.md generated --rank 4
-python "$CROSS/score.py" luthor "$FLASH" generated/pool.jsonl groups.jsonl
-python "$ART/source/check_public.py" luthor .
+python3 "$CROSS/prepare.py"
+python3 "$CROSS/generate.py" "$FLASH" luthor/inputs.jsonl "$CROSS/prepare.py" luthor/flash-card.md generated --rank 4
+python3 "$ART/source/flash/check_sql.py" luthor generated/pool.jsonl luthor/databases --output luthor-sql.json
+```
+
+The generation command needs the Flash checkpoint. The SQL check alone can use a retained pool with the same slot digests. For each complete candidate, the checker compares against the contract study's full-result capture. Where the original scoring run also recorded an ordered digest, it checks that earlier observation separately. The query in zero-based slot 6 of Spider 2.0-Lite `local299` computes a date from SQLite's current clock. Its result differs across capture dates even when it remains in the same question-local group. Review its reported digest difference with the date of the rerun. Opaque slots preserve their historical status in the offline replay.
+
+The [per-question verification receipt](source/flash/sql-check-receipt.json.gz) records every enrolled question. The totals below count candidate slots. A complete slot returned a full sequence of rows. Repeated slots count at their sampled positions. The 12 timeout slots span four questions.
+
+| Candidate source | Questions | Complete slots checked | SQL errors | Timeout slots |
+|---|---:|---:|---:|---:|
+| Qwen/Spider, publisher SQL | 480 | 2,296 | 104 | 0 |
+| OmniSQL/Spider 2.0-Lite, publisher SQL | 32 | 214 | 39 | 3 |
+| Luthor, retained project draws | 28 | 867 | 20 | 9 |
+
+All 3,377 successful slots matched the contract study's arity, row count, ordered digest and bag digest on this rerun. Native Flash groups and full-result equality agreed on all 540 pools. The earlier scoring capture is available as an additional value comparison for the two cross-source panels. Of its 1,081 comparable digests, 1,080 matched. The remaining digest is the date-sensitive result described above.
+
+**Optional verifier inference.** The original setup used Python 3.12, MLX 0.32.5, mlx-lm 0.32.2, Transformers 5.24.1 and safetensors 0.8.0 on Apple Silicon. Set `FLASH` to the local Flash-SQLite checkpoint directory, including its tokenizer. The 4.43 GB `model.safetensors` has SHA-256 `e3dc91463914589c961195f0d599b64ad5a448505d357ab4cac3b9e29acdf0e2`. In the respective scratch directories, use the following commands for fresh scores. The Qwen preparation also constructs a historical enrichment set. The checker retains the 480 primary questions.
+
+```sh
+# Qwen
+python3 "$ART/source/flash/prepare.py" . .
+python3 "$ART/source/flash/forward.py" ledger "$FLASH" prompts.jsonl groups.jsonl
+python3 "$ART/source/check_public.py" qwen .
+# Optional timing on the four prespecified contested questions
+python3 "$ART/source/flash/clock.py" . "$FLASH" timing
+
+# OmniSQL on Spider 2.0-Lite
+python3 "$ART/source/flash/cross_source/score.py" omni "$FLASH" omni/inputs-v2.jsonl groups.jsonl
+python3 "$ART/source/check_public.py" omni .
+
+# Luthor
+python3 "$ART/source/flash/cross_source/score.py" luthor "$FLASH" generated/pool.jsonl groups.jsonl
+python3 "$ART/source/check_public.py" luthor .
 ```
 
 ### LEVER individual scores and fresh device times
@@ -108,11 +136,9 @@ python "$ART/source/check_public.py" external .
 
 ## Checks, limits and submission access
 
-The numerical replay was run in a clean extract, with no model or network access. Candidate string processing used to construct the released TableQA-8 and DPC lexical keys ran on a separate SSH worker. The source adapters were inspected and syntax-checked. Full source-based inference, generation and physical clocks have not been rerun as part of this package assembly. Upstream server access, exact hardware, model revisions and retention of distribution permissions govern independent full re-acquisition.
+The default offline command reconstructs 99,558 historical paired bills from recorded evidence and runs the follow-up checks. Its public-candidate subset reconstructs 98,182 paired bills, including the 85-execution Spider voting difference, the 610-score LEVER difference and equal prepaid minima for the two published Flash candidate panels (239 and 128 scores). Neither mode launches model inference.
 
-A restricted historical rerun using `--upstream-candidates-only` checks 98,182 paired bills whose original candidate SQL is retrievable from its publisher. The main 7B voting difference (85 executions) and LEVER difference (610 scores) use only these inputs. On the remaining 512 Flash pools, the complete-cache score minima still coincide, at 239 and 128 in the two subpanels. The one historical TableQA lexical example and its changed-interface contrast fall outside this subset.
-
-The 28 project-generated Luthor pools and 32 historical eight-draw TableQA pools have published source coordinates, generation recipes and candidate fingerprints. Exact upstream SQL strings are unavailable for these two historical sets. A matching fresh generation checks candidate identity; a changed digest leaves the original SQL-level reconstruction unresolved for that slot. All four historical tapes support offline decision replay. Follow-up modules document their own candidate origins and regeneration checks, including the separately sealed 160-question CUDA TableQA extension. A fresh timing run provides another hardware observation.
+The SQL-level procedures above start from publisher inputs or a hash-matched generated pool. In the separate 32-question TableQA voting panel, we matched all 256 retained SQL strings and all 256 completions to the original slot hashes. Fresh execution also matched the published completion status, column widths, row counts and native and complete-result groupings on every question. The released observations support policy replay even when the original generated strings cannot be recovered. The 160-question CUDA TableQA extension has its own generation and scoring instructions.
 
 ## Fixed source-order proposition
 
