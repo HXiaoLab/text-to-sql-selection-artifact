@@ -1,0 +1,142 @@
+{
+  "revision": "68432cbd9fea4002f9b553a093a7ac2515a6e228",
+  "catalog_families": 22,
+  "families": [
+    {
+      "name": "Vermont Center for... - 96",
+      "db": "us/databases/Vermont Center for... - 96/Vermont Center for... - 96.db",
+      "bytes": 4947968,
+      "sha256": "11293e4298ae9c73aa9df1b92b63cc70bc6330d765ec12e27bc9553264efc526",
+      "catalog": 219,
+      "selected": [
+        "us/natural_language_queries/Vermont Center for... - 96/generated_nl_query_143.json",
+        "us/natural_language_queries/Vermont Center for... - 96/generated_nl_query_357.json",
+        "us/natural_language_queries/Vermont Center for... - 96/generated_nl_query_119.json",
+        "us/natural_language_queries/Vermont Center for... - 96/generated_nl_query_211.json",
+        "us/natural_language_queries/Vermont Center for... - 96/generated_nl_query_197.json",
+        "us/natural_language_queries/Vermont Center for... - 96/generated_nl_query_378.json",
+        "us/natural_language_queries/Vermont Center for... - 96/generated_nl_query_154.json",
+        "us/natural_language_queries/Vermont Center for... - 96/generated_nl_query_376.json"
+      ]
+    },
+    {
+      "name": "National Oceanic... - 520",
+      "db": "us/databases/National Oceanic... - 520/National Oceanic... - 520.db",
+      "bytes": 25821184,
+      "sha256": "887de3af34a71614ea9349cbb37ed933a402bb2459af98f893d8dac5a029a83c",
+      "catalog": 222,
+      "selected": [
+        "us/natural_language_queries/National Oceanic... - 520/generated_nl_query_199.json",
+        "us/natural_language_queries/National Oceanic... - 520/generated_nl_query_44.json",
+        "us/natural_language_queries/National Oceanic... - 520/generated_nl_query_344.json",
+        "us/natural_language_queries/National Oceanic... - 520/generated_nl_query_279.json",
+        "us/natural_language_queries/National Oceanic... - 520/generated_nl_query_55.json",
+        "us/natural_language_queries/National Oceanic... - 520/generated_nl_query_260.json",
+        "us/natural_language_queries/National Oceanic... - 520/generated_nl_query_10.json",
+        "us/natural_language_queries/National Oceanic... - 520/generated_nl_query_123.json"
+      ]
+    },
+    {
+      "name": "National Institute... - 151",
+      "db": "us/databases/National Institute... - 151/National Institute... - 151.db",
+      "bytes": 43978752,
+      "sha256": "c06b8bfcb92c655321f8b4eecf4d479e77b15eeb3803057669b1786927fff858",
+      "catalog": 227,
+      "selected": [
+        "us/natural_language_queries/National Institute... - 151/generated_nl_query_108.json",
+        "us/natural_language_queries/National Institute... - 151/generated_nl_query_175.json",
+        "us/natural_language_queries/National Institute... - 151/generated_nl_query_20.json",
+        "us/natural_language_queries/National Institute... - 151/generated_nl_query_130.json",
+        "us/natural_language_queries/National Institute... - 151/generated_nl_query_231.json",
+        "us/natural_language_queries/National Institute... - 151/generated_nl_query_8.json",
+        "us/natural_language_queries/National Institute... - 151/generated_nl_query_9.json",
+        "us/natural_language_queries/National Institute... - 151/generated_nl_query_91.json"
+      ]
+    },
+    {
+      "name": "Department of... - 247",
+      "db": "us/databases/Department of... - 247/Department of... - 247.db",
+      "bytes": 61222912,
+      "sha256": "aff8849be69fec9e78af56c00efd571cf0a7dc3a356d8cfd824e2c1759a357e3",
+      "catalog": 224,
+      "selected": [
+        "us/natural_language_queries/Department of... - 247/generated_nl_query_351.json",
+        "us/natural_language_queries/Department of... - 247/generated_nl_query_22.json",
+        "us/natural_language_queries/Department of... - 247/generated_nl_query_85.json",
+        "us/natural_language_queries/Department of... - 247/generated_nl_query_332.json",
+        "us/natural_language_queries/Department of... - 247/generated_nl_query_360.json",
+        "us/natural_language_queries/Department of... - 247/generated_nl_query_298.json",
+        "us/natural_language_queries/Department of... - 247/generated_nl_query_337.json",
+        "us/natural_language_queries/Department of... - 247/generated_nl_query_195.json"
+      ]
+    },
+    {
+      "name": "State of Maryland - 502",
+      "db": "us/databases/State of Maryland - 502/State of Maryland - 502.db",
+      "bytes": 194572288,
+      "sha256": "4f49f416347909f86463efeafbc4ac9452a13405c4f064b0e80f1e814cef9393",
+      "catalog": 246,
+      "selected": [
+        "us/natural_language_queries/State of Maryland - 502/generated_nl_query_38.json",
+        "us/natural_language_queries/State of Maryland - 502/generated_nl_query_75.json",
+        "us/natural_language_queries/State of Maryland - 502/generated_nl_query_295.json",
+        "us/natural_language_queries/State of Maryland - 502/generated_nl_query_68.json",
+        "us/natural_language_queries/State of Maryland - 502/generated_nl_query_303.json",
+        "us/natural_language_queries/State of Maryland - 502/generated_nl_query_159.json",
+        "us/natural_language_queries/State of Maryland - 502/generated_nl_query_277.json",
+        "us/natural_language_queries/State of Maryland - 502/generated_nl_query_87.json"
+      ]
+    },
+    {
+      "name": "Department of Agriculture - 500",
+      "db": "us/databases/Department of Agriculture - 500/Department of Agriculture - 500.db",
+      "bytes": 213528576,
+      "sha256": "1a7e590cf9de84cc4cad7b9912a0b69a5bea9a3e14edc70e084d2576902078d5",
+      "catalog": 323,
+      "selected": [
+        "us/natural_language_queries/Department of Agriculture - 500/generated_nl_query_103.json",
+        "us/natural_language_queries/Department of Agriculture - 500/generated_nl_query_312.json",
+        "us/natural_language_queries/Department of Agriculture - 500/generated_nl_query_60.json",
+        "us/natural_language_queries/Department of Agriculture - 500/generated_nl_query_131.json",
+        "us/natural_language_queries/Department of Agriculture - 500/generated_nl_query_177.json",
+        "us/natural_language_queries/Department of Agriculture - 500/generated_nl_query_306.json",
+        "us/natural_language_queries/Department of Agriculture - 500/generated_nl_query_355.json",
+        "us/natural_language_queries/Department of Agriculture - 500/generated_nl_query_165.json"
+      ]
+    },
+    {
+      "name": "State of Missouri - 145",
+      "db": "us/databases/State of Missouri - 145/State of Missouri - 145.db",
+      "bytes": 236486656,
+      "sha256": "97857f215be7f6ff4df5e2be3065511a64e7f21568b6133ea41d01b89bfb963d",
+      "catalog": 262,
+      "selected": [
+        "us/natural_language_queries/State of Missouri - 145/generated_nl_query_252.json",
+        "us/natural_language_queries/State of Missouri - 145/generated_nl_query_191.json",
+        "us/natural_language_queries/State of Missouri - 145/generated_nl_query_99.json",
+        "us/natural_language_queries/State of Missouri - 145/generated_nl_query_292.json",
+        "us/natural_language_queries/State of Missouri - 145/generated_nl_query_269.json",
+        "us/natural_language_queries/State of Missouri - 145/generated_nl_query_204.json",
+        "us/natural_language_queries/State of Missouri - 145/generated_nl_query_26.json",
+        "us/natural_language_queries/State of Missouri - 145/generated_nl_query_14.json"
+      ]
+    },
+    {
+      "name": "City of Seattle - 171",
+      "db": "us/databases/City of Seattle - 171/City of Seattle - 171.db",
+      "bytes": 253632512,
+      "sha256": "801af57fd4050b266b63d23fc3f3b8dc0515ff3a35218357aa5aeb2a575fa039",
+      "catalog": 253,
+      "selected": [
+        "us/natural_language_queries/City of Seattle - 171/generated_nl_query_314.json",
+        "us/natural_language_queries/City of Seattle - 171/generated_nl_query_163.json",
+        "us/natural_language_queries/City of Seattle - 171/generated_nl_query_217.json",
+        "us/natural_language_queries/City of Seattle - 171/generated_nl_query_69.json",
+        "us/natural_language_queries/City of Seattle - 171/generated_nl_query_170.json",
+        "us/natural_language_queries/City of Seattle - 171/generated_nl_query_228.json",
+        "us/natural_language_queries/City of Seattle - 171/generated_nl_query_327.json",
+        "us/natural_language_queries/City of Seattle - 171/generated_nl_query_33.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "local002",
+    "db": "E_commerce",
+    "original_question_sha256": "ac1a705adc1f40258219b7a2777ead228c488025a6ec3f4e1f236d32172e1fd7",
+    "official_database": "E_commerce",
+    "official_question_sha256": "000b8be27c45c5a1dd7ea5df3d9f5e69f525d98e3db50e3717760e0afcebba15",
+    "prior_lanes": [
+      "three-gate-transfer"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local003",
+    "db": "E_commerce",
+    "original_question_sha256": "dd5f287ac51d62781e56bb476d6ce1e69f59492de4ae047dc1b296ad63f3e9ab",
+    "official_database": "E_commerce",
+    "official_question_sha256": "c1e158f99ab511fc24511fd09c2589384b0ce4e51cc4d389348c75dddfcdb41a",
+    "prior_lanes": [
+      "three-gate-transfer"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local004",
+    "db": "E_commerce",
+    "original_question_sha256": "215037d77b44e07519a0192817b61b3095488bb478d90e73cafbe0a8b737e837",
+    "official_database": "E_commerce",
+    "official_question_sha256": "0800d4053ce2a24f9e641198371fb7951323d174ed2542beca3fd1c8d6d9de34",
+    "prior_lanes": [
+      "three-gate-transfer"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local007",
+    "db": "Baseball",
+    "original_question_sha256": "07cf561bd0a1e07b20edc077224dab168a489bf253b26cba23977b021c2cfa88",
+    "official_database": "Baseball",
+    "official_question_sha256": "3102a3d31dbe61043057eefbab31ad2fbeb2b25ad9cfce321bfa51404766be9f",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local008",
+    "db": "Baseball",
+    "original_question_sha256": "368359ec03fec58751e5321119b5e427d80cdd4228e05aa90c598a685be30265",
+    "official_database": "Baseball",
+    "official_question_sha256": "368359ec03fec58751e5321119b5e427d80cdd4228e05aa90c598a685be30265",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local009",
+    "db": "Airlines",
+    "original_question_sha256": "da2b3697f8b46b83c733cfb85a7673997ab2f3fb1965a5db38e2667fd7d9dd21",
+    "official_database": "Airlines",
+    "official_question_sha256": "da2b3697f8b46b83c733cfb85a7673997ab2f3fb1965a5db38e2667fd7d9dd21",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local010",
+    "db": "Airlines",
+    "original_question_sha256": "db43956945d8a4a366bc9c75f5062612cf79e7f5f24bb0d14fb2556afdbc0b09",
+    "official_database": "Airlines",
+    "official_question_sha256": "db43956945d8a4a366bc9c75f5062612cf79e7f5f24bb0d14fb2556afdbc0b09",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local015",
+    "db": "California_Traffic_Collision",
+    "original_question_sha256": "37e59f2b0863f9e711ca6915845457d419e37cdc6aa6d36407d9974e88d73ad3",
+    "official_database": "California_Traffic_Collision",
+    "official_question_sha256": "c83ed912690e3e92d0680d2793886caa6222161e00ba1df75ed713ca0631b963",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local017",
+    "db": "California_Traffic_Collision",
+    "original_question_sha256": "c37a5507aa54436036a67e04bb415f4cd850d5c19e360d785cca74797a9d8d4d",
+    "official_database": "California_Traffic_Collision",
+    "official_question_sha256": "c37a5507aa54436036a67e04bb415f4cd850d5c19e360d785cca74797a9d8d4d",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local018",
+    "db": "California_Traffic_Collision",
+    "original_question_sha256": "f31ffd23dc961c3eb0270eae147d708a3e6747bd1a864d0ffa868dba536e9fbc",
+    "official_database": "California_Traffic_Collision",
+    "official_question_sha256": "b94a5a628d21a2ba2b316dec009882c327e29224c67306763cb8251fbb4082c2",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local019",
+    "db": "WWE",
+    "original_question_sha256": "a8a22afb6250bffaba2a248a7ff8578a0599b62da5b5cf8d3ff684b454d880a3",
+    "official_database": "WWE",
+    "official_question_sha256": "a8a22afb6250bffaba2a248a7ff8578a0599b62da5b5cf8d3ff684b454d880a3",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local020",
+    "db": "IPL",
+    "original_question_sha256": "d7b415f82f23a5cf67492a5bf5d1c3a49fe5f5d02ef4cea62917cebae2373c82",
+    "official_database": "IPL",
+    "official_question_sha256": "d7b415f82f23a5cf67492a5bf5d1c3a49fe5f5d02ef4cea62917cebae2373c82",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local021",
+    "db": "IPL",
+    "original_question_sha256": "02b48dcd3ea229dd5320488c37e4ca21a9182b05316f20d26f221715421652a8",
+    "official_database": "IPL",
+    "official_question_sha256": "f4e5d67492f15a6b8b38736969fbbbd9577324b72c8bd4a1a0436f6781e31153",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local022",
+    "db": "IPL",
+    "original_question_sha256": "59dd8733e7f49754d9567eeb3999e60e11efaeaff7194795d0e0438b826ef733",
+    "official_database": "IPL",
+    "official_question_sha256": "2f33bb7e52ea45626857b50d91acdb2113741b25397fac739006cf58c44d40a4",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local023",
+    "db": "IPL",
+    "original_question_sha256": "3e69d17a0143b6431f337cd0bdfaf8f624e90acae8260aac2ccb5945a7cbc4df",
+    "official_database": "IPL",
+    "official_question_sha256": "3e69d17a0143b6431f337cd0bdfaf8f624e90acae8260aac2ccb5945a7cbc4df",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local024",
+    "db": "IPL",
+    "original_question_sha256": "3b456b17aca53d57b1f7c833e90b645cbc08dcf23644f9e431011d8d77281195",
+    "official_database": "IPL",
+    "official_question_sha256": "86500247d298d5f483e02d60f866a83fe3425c47538347026e3a8d0d263ad070",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local025",
+    "db": "IPL",
+    "original_question_sha256": "2edde1227790295f0b09fdd5010c3f36e1fbb02f878bbbaff640a2a60f32f01c",
+    "official_database": "IPL",
+    "official_question_sha256": "84f26a0e8a64da76db76feadf11511b5e369b19e83fab7110616d85420d6d1e2",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local026",
+    "db": "IPL",
+    "original_question_sha256": "eecdeacd5a1164dda0600d6d1ad06252bd2b571a75f3710a7b0f0a9af668ef70",
+    "official_database": "IPL",
+    "official_question_sha256": "eb38b9aaa431b72daf7a130322090c0b1cd3a4ec5ea42bab8fd8674eeccca9b2",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local028",
+    "db": "Brazilian_E_Commerce",
+    "original_question_sha256": "9a6a96f225ab9da97001a23a5901c4fb1ea7c9313b2e8e91d89bb5dc3684951b",
+    "official_database": "Brazilian_E_Commerce",
+    "official_question_sha256": "9a6a96f225ab9da97001a23a5901c4fb1ea7c9313b2e8e91d89bb5dc3684951b",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "three-gate-transfer",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local029",
+    "db": "Brazilian_E_Commerce",
+    "original_question_sha256": "47be398430d943087ba81ec175b9fe6ea9926db992b31c578e066fa9513186d8",
+    "official_database": "Brazilian_E_Commerce",
+    "official_question_sha256": "b739e3225f4b92ad5046fe0bf46cec116c590271d4ea8b37b5c81e74a7129e96",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "three-gate-transfer",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local030",
+    "db": "Brazilian_E_Commerce",
+    "original_question_sha256": "32ef43cf294a743569078b281271a45794c6f994e1dad34b2ce8a50e867c97cd",
+    "official_database": "Brazilian_E_Commerce",
+    "official_question_sha256": "17e28a26b228da3f1e3d0cdaccbd0a955d736b8042c40cf6b529ebd907d2d566",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "three-gate-transfer",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local031",
+    "db": "Brazilian_E_Commerce",
+    "original_question_sha256": "7e5b6326927b00584710727375e3a60c7f13ec539afa9cc5ade4c489544f3b46",
+    "official_database": "Brazilian_E_Commerce",
+    "official_question_sha256": "7e5b6326927b00584710727375e3a60c7f13ec539afa9cc5ade4c489544f3b46",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "three-gate-transfer",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local032",
+    "db": "Brazilian_E_Commerce",
+    "original_question_sha256": "7e7ddee9ac475c89eecc8ae557780fdd083b2576ad54e17c9f92522a72ef0ebc",
+    "official_database": "Brazilian_E_Commerce",
+    "official_question_sha256": "3a2520318bcd9e687a0035e53b405022da02b54848a66ba7623e7df9adaa799b",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "three-gate-transfer",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local034",
+    "db": "Brazilian_E_Commerce",
+    "original_question_sha256": "88aa2b745b31c5a61cee13eafb4b6f6e5bf463192c5e86f6ce889d29a2749eb4",
+    "official_database": "Brazilian_E_Commerce",
+    "official_question_sha256": "ebe778385e26ea9509320dabe4a2b3a572415ed5a60a7794fd5af56f726b92ca",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "three-gate-transfer",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local035",
+    "db": "Brazilian_E_Commerce",
+    "original_question_sha256": "227f47726382251db8b1f0ee465da13476fc1e40bf0b82d065289dd740e92cf0",
+    "official_database": "Brazilian_E_Commerce",
+    "official_question_sha256": "daf90489c39ec91d3909781981fccc5cd329b4a021b6732e5d522c93d8ce0043",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "three-gate-transfer",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local037",
+    "db": "Brazilian_E_Commerce",
+    "original_question_sha256": "ee0e994c0a2b2ecbbc8b3da2e2921cb9d1f715005a827faba7cc8c1cc5b7e836",
+    "official_database": "Brazilian_E_Commerce",
+    "official_question_sha256": "ed252155b86f58e86da06d1e5001895552666957596e3de923f9218daa20b709",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "three-gate-transfer",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local038",
+    "db": "Pagila",
+    "original_question_sha256": "4124ce5569200b67d31c276158fc43221ab64ed5e75e8e9043f1af9aae86ba25",
+    "official_database": "Pagila",
+    "official_question_sha256": "9ff3e4ec3b8f031483cc0edcaa28c9a1086730f95a0fe1668f5614599c757bf2",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local039",
+    "db": "Pagila",
+    "original_question_sha256": "f2c3d18f73760e48047fa347a307f9d8587f3d4af290df8ba347e0e3b1245749",
+    "official_database": "Pagila",
+    "official_question_sha256": "f2c3d18f73760e48047fa347a307f9d8587f3d4af290df8ba347e0e3b1245749",
+    "prior_lanes": [],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local040",
+    "db": "modern_data",
+    "original_question_sha256": "2a7ee06c6ecfca497349ed726bba6abfafebac314f1badd731d255fa8f6afe22",
+    "official_database": "modern_data",
+    "official_question_sha256": "87c2d828a03676c1884d82d5edb63907753bf6958f7291ade93e6501a5f16ea6",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local041",
+    "db": "modern_data",
+    "original_question_sha256": "4f8f2ca24df6e9527067a51312046eedaf4fe75e97768e617b5af74ecf3a6f10",
+    "official_database": "modern_data",
+    "official_question_sha256": "4f8f2ca24df6e9527067a51312046eedaf4fe75e97768e617b5af74ecf3a6f10",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local049",
+    "db": "modern_data",
+    "original_question_sha256": "7db958c85c43401b9a06795bd5e8ed8af5c28649f7eff63c23c06817bcf4edc0",
+    "official_database": "modern_data",
+    "official_question_sha256": "7db958c85c43401b9a06795bd5e8ed8af5c28649f7eff63c23c06817bcf4edc0",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local050",
+    "db": "complex_oracle",
+    "original_question_sha256": "b8766574cae565f9edb17f9a335a50c5fa727d5fd680fd9b4aa53dac3e48caf3",
+    "official_database": "complex_oracle",
+    "official_question_sha256": "0d4867d5eb1b33181198476e3f9cc999a36ca3e6d90472941ca238409aad7154",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local054",
+    "db": "chinook",
+    "original_question_sha256": "80283e4bc2139a99619b1fdb1963f667b4213a0f16aeb249891309b72548f44e",
+    "official_database": "chinook",
+    "official_question_sha256": "80283e4bc2139a99619b1fdb1963f667b4213a0f16aeb249891309b72548f44e",
+    "prior_lanes": [
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local055",
+    "db": "chinook",
+    "original_question_sha256": "fb093d44aff19a503dd0e0a2b8a108bd9efc8ccdadb6f9cb5bb7ca2e5524c028",
+    "official_database": "chinook",
+    "official_question_sha256": "8c6731f308007412984a378fb786e3ce57ccc40b9afef43f53d0f5f4603f7a01",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local056",
+    "db": "sqlite-sakila",
+    "original_question_sha256": "c30db5c47fe814e6624bc5d81f712f87c6095fd6200204161191e93c3bab5f96",
+    "official_database": "sqlite-sakila",
+    "official_question_sha256": "c30db5c47fe814e6624bc5d81f712f87c6095fd6200204161191e93c3bab5f96",
+    "prior_lanes": [],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local058",
+    "db": "education_business",
+    "original_question_sha256": "2b40a1d7ec873dabd2e5583e02fcb94f42bfb83b8bb7c3128252e46c452cbe4d",
+    "official_database": "education_business",
+    "official_question_sha256": "2b40a1d7ec873dabd2e5583e02fcb94f42bfb83b8bb7c3128252e46c452cbe4d",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local059",
+    "db": "education_business",
+    "original_question_sha256": "a91baaee7cf03e4c701f26e6475e3299326f3e8491850d70872a319e99dc5d70",
+    "official_database": "education_business",
+    "official_question_sha256": "a91baaee7cf03e4c701f26e6475e3299326f3e8491850d70872a319e99dc5d70",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local060",
+    "db": "complex_oracle",
+    "original_question_sha256": "5c85a4d7224ee71e8610cc9f3f1f65471c658c255a0bb7dd586c86be0f43127f",
+    "official_database": "complex_oracle",
+    "official_question_sha256": "09da145c1f06f0cbd1d8bf20f0c38a978589debb300b9ce927c4c5c552245327",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local061",
+    "db": "complex_oracle",
+    "original_question_sha256": "b0cfb2f0b1e0610d1eb7395d7f325b406b9b4a396f9f83eb58044dce28b4b3fb",
+    "official_database": "complex_oracle",
+    "official_question_sha256": "695c37b3d16cc922dc834a9256cab6ff330cd33bc662205867fc5905d99b09ca",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local062",
+    "db": "complex_oracle",
+    "original_question_sha256": "0e4d9519dd8017ebc59f9dc5ba9d90fd23dec0d25eb8c13d59e9dee91080b0e4",
+    "official_database": "complex_oracle",
+    "official_question_sha256": "2d00dc05e0c69e95c619cce61fa2e44f9cdd8905406fd9b0aa21905dac95cca3",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local063",
+    "db": "complex_oracle",
+    "original_question_sha256": "ae8d02e1619e6ad62474fa717ce86270f73b4294c9568cb4e719a708b58d852e",
+    "official_database": "complex_oracle",
+    "official_question_sha256": "523fe15639a45d1311c3792822c321889e0a3e126e72168ba82682dd18ee66a2",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local064",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "969761e82af596a005ec3fd528a4a8764ba798fd9184374cc5eb6e7093d7e2de",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "303d1538cb99a68e9ab11d667c0908e55d5f388cb539ef30b3d16a661cbdb045",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local065",
+    "db": "modern_data",
+    "original_question_sha256": "cda4d30bb0ec5e6b8b8296a627d5ff8b0d02221f01e9e9b9c6db4f6eba1fdc47",
+    "official_database": "modern_data",
+    "official_question_sha256": "cda4d30bb0ec5e6b8b8296a627d5ff8b0d02221f01e9e9b9c6db4f6eba1fdc47",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local066",
+    "db": "modern_data",
+    "original_question_sha256": "e7e31e34ed527136cd6fdb233045e4f86b00419b0e282c2e96965366f1222027",
+    "official_database": "modern_data",
+    "official_question_sha256": "e7e31e34ed527136cd6fdb233045e4f86b00419b0e282c2e96965366f1222027",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local067",
+    "db": "complex_oracle",
+    "original_question_sha256": "523bf359709e214cc33466f3eefc60858a1c0b6b8034c25eba1805617bebfd21",
+    "official_database": "complex_oracle",
+    "official_question_sha256": "523bf359709e214cc33466f3eefc60858a1c0b6b8034c25eba1805617bebfd21",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local068",
+    "db": "city_legislation",
+    "original_question_sha256": "d5ba526fe41c0d782cfc5dbad96e0392036d48f019bb36e42defbbe9925b08c5",
+    "official_database": "city_legislation",
+    "official_question_sha256": "3a13f22e24f0b7f21fe07c765c9e1692f9df99a58a9bc95a708d905ec86a3e7c",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local070",
+    "db": "city_legislation",
+    "original_question_sha256": "a420031e2b3e3451544e87ae5205d34a3b3ad9979e30c5101cdd8256b6a23315",
+    "official_database": "city_legislation",
+    "official_question_sha256": "5c4f040a63a868335e4ed5a83728c2a5d44e83196c1e67b77eb5a6b982b49f21",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local071",
+    "db": "city_legislation",
+    "original_question_sha256": "8a70e90cb366550d7cea2743e09b257da10218a1ccd0e8ccf833ce4f9e6c7e58",
+    "official_database": "city_legislation",
+    "official_question_sha256": "8a70e90cb366550d7cea2743e09b257da10218a1ccd0e8ccf833ce4f9e6c7e58",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local072",
+    "db": "city_legislation",
+    "original_question_sha256": "0119487ec0cedeb851288f45b32baa22d96883d1f2b52b0608f63663759e8d9d",
+    "official_database": "city_legislation",
+    "official_question_sha256": "0119487ec0cedeb851288f45b32baa22d96883d1f2b52b0608f63663759e8d9d",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local073",
+    "db": "modern_data",
+    "original_question_sha256": "7fe70de34e991d3676e4f4388752ea2b5e4a322b2eb78030200cecba16c6f1d9",
+    "official_database": "modern_data",
+    "official_question_sha256": "f2c86e8a6217662cce0c0cf2ec23b64bdfc174f03454ef8ca6c8152702af8032",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local074",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "ed2a8eab757a973065532c6175206e5c97c360c6e38cc05c21a65097fe4cdfbd",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "ed2a8eab757a973065532c6175206e5c97c360c6e38cc05c21a65097fe4cdfbd",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local075",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "108231dc2eca7a721f49a2777e46ae0a33395f463a3618a96494264eae3bddc2",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "108231dc2eca7a721f49a2777e46ae0a33395f463a3618a96494264eae3bddc2",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local077",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "69edfc07448d4cf474a46cccfb5f6dfb5fd516ca4820a3ae90fa854f8dc4e6a7",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "863f994a610e3c8262f9c10b53332efcce90ad7fed8bf161ed82a78ce245e36b",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local078",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "72905548b59a8f4108d9115f0fde6d82dafb19f0bd554af40722b134c36e4393",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "72905548b59a8f4108d9115f0fde6d82dafb19f0bd554af40722b134c36e4393",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local081",
+    "db": "northwind",
+    "original_question_sha256": "063f68f24825962158e78128b585c88f069505e7aa3c3826a0928b3d606f5c45",
+    "official_database": "northwind",
+    "official_question_sha256": "1618fa5f0b1da2c542568523aeb367b420e197302914480a5b67838c59a4ddde",
+    "prior_lanes": [
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local085",
+    "db": "northwind",
+    "original_question_sha256": "c1344b4f37fb05e5a6743efc885161ff9beccb623399edd2a83ba66a6c749902",
+    "official_database": "northwind",
+    "official_question_sha256": "c8800e86235d7fedf6465a15d7f975aa320ed51827ae9e97f852aff91a6c1c34",
+    "prior_lanes": [
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local096",
+    "db": "Db-IMDB",
+    "original_question_sha256": "8eb8ac3a55f5809babbcecc6b8c93076ece795a5b6474196a6ea2d79980a3709",
+    "official_database": "Db-IMDB",
+    "official_question_sha256": "e32c07074c1cc10d92ed340313b76bee4de16589340963346a325089fe43df82",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local097",
+    "db": "Db-IMDB",
+    "original_question_sha256": "0a4ac143f2c5b2ceff797de9cbf6cabe7aeac56c0abc05c93d25abc21ff1a408",
+    "official_database": "Db-IMDB",
+    "official_question_sha256": "248745930b0dd36b68e77a00af4adffc981e2e75259b8cb481f7e61024ab7082",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local098",
+    "db": "Db-IMDB",
+    "original_question_sha256": "5771b65099ef38c34c2dec47a599f8b4ee0830ddb24110b1d08e3e577614ddc3",
+    "official_database": "Db-IMDB",
+    "official_question_sha256": "b3493c842c747df2f0074514a571d2c3bbc84c7ca04162367cf7da94a5fba649",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local099",
+    "db": "Db-IMDB",
+    "original_question_sha256": "33fff854be19cac89aed1484e6de80d1c9d68e2b14fb6e8e8d3c797300a04324",
+    "official_database": "Db-IMDB",
+    "official_question_sha256": "33fff854be19cac89aed1484e6de80d1c9d68e2b14fb6e8e8d3c797300a04324",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local100",
+    "db": "Db-IMDB",
+    "original_question_sha256": "4ba57af0ea1d1774950164a21f1d29b99a67ce4fc4579fc746f30332bedf5106",
+    "official_database": "Db-IMDB",
+    "official_question_sha256": "2eb13896a43233c13dd16246f20efbadb11f25fe37f2d7e31d4311cbc2c51d2c",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local114",
+    "db": "education_business",
+    "original_question_sha256": "5ff4077a90f13dde4d94ca08635a948ffcb9d8cb6b3c92c7cd32db37f348a750",
+    "official_database": "education_business",
+    "official_question_sha256": "b8bb4868fb3cfc94142e722b9a0c62d620c071e825cbce5388b02619e04339e9",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local128",
+    "db": "BowlingLeague",
+    "original_question_sha256": "279e32effed573becb990affbc81825af3a02c7c143eba1a022e59d68660e89d",
+    "official_database": "BowlingLeague",
+    "official_question_sha256": "6d633e20f03cd653969423c8d4d74630d35ae4873f45bcd7540d93f9fcbfaaa8",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local130",
+    "db": "school_scheduling",
+    "original_question_sha256": "05b39b552ea4f2d762c4e768470390a2e82f6600d2f1ec650cca2b9d1a4a99e3",
+    "official_database": "school_scheduling",
+    "official_question_sha256": "504295aa5c723172a5c2b9a41db77baa20d8eee1eb62a9832278a81ff3416bad",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local131",
+    "db": "EntertainmentAgency",
+    "original_question_sha256": "b6ec039e49ff446ef85ba750d56017537a89b4fd6875280f73aceba876615589",
+    "official_database": "EntertainmentAgency",
+    "official_question_sha256": "b6ec039e49ff446ef85ba750d56017537a89b4fd6875280f73aceba876615589",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local132",
+    "db": "EntertainmentAgency",
+    "original_question_sha256": "398fa2364e49107e6ab786b66ae2a30cee4b8ffd9110a5bfb3f8431c84bf3d7a",
+    "official_database": "EntertainmentAgency",
+    "official_question_sha256": "41d5c66f8119095cc8482d7ad2e6de4af4508956b33e120394a53aac72abb0d3",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local133",
+    "db": "EntertainmentAgency",
+    "original_question_sha256": "46eabbad0d88062d720257dbf14fdc5cf8880f492d651cb6e29defe252c79766",
+    "official_database": "EntertainmentAgency",
+    "official_question_sha256": "9c5446b478eb254d68fcc33cbb4a404568e1ff24a6a61bef8b9a4430bdb5a7b0",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local141",
+    "db": "AdventureWorks",
+    "original_question_sha256": "363f759c4cce4bb69187fcf9bd364fdc42daa6743f6a057d2c4f855e68f04f29",
+    "official_database": "AdventureWorks",
+    "official_question_sha256": "363f759c4cce4bb69187fcf9bd364fdc42daa6743f6a057d2c4f855e68f04f29",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local152",
+    "db": "imdb_movies",
+    "original_question_sha256": "4444da447eeb5ce861965c6d9d9fc1d65e3f30e349a1976cf77e3598800c7303",
+    "official_database": "imdb_movies",
+    "official_question_sha256": "4444da447eeb5ce861965c6d9d9fc1d65e3f30e349a1976cf77e3598800c7303",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local156",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "081893b9298279d40968485b709602097f560de1b6857cd41e15dbc1c397edf6",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "8d44d5bc02b47d19589f7a262864d89d2d19563904084f61b9eb7c7813713ad3",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local157",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "20d8cb96b5c2caa8beca23244f5d28c37cfbd2d0a566f653d36ea57632509d67",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "551cf3feb5b03173240b361d3e9ce11e6b299af8bb95d8a59439d3a21a4dedb6",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local163",
+    "db": "education_business",
+    "original_question_sha256": "2c4ca45e0e4e480c5398fea3a4902533617ea46d7b54e3ae1a5bd3d2567e1b14",
+    "official_database": "education_business",
+    "official_question_sha256": "2c4ca45e0e4e480c5398fea3a4902533617ea46d7b54e3ae1a5bd3d2567e1b14",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local167",
+    "db": "city_legislation",
+    "original_question_sha256": "774994854e1a8160c8abe74af2a83892df98d5f09677566998fd7d545337aebe",
+    "official_database": "city_legislation",
+    "official_question_sha256": "81786e31f10657c4293c714e6b0d96f285cbcde70295932cb66cc100ee573599",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local168",
+    "db": "city_legislation",
+    "original_question_sha256": "e64549303263a75edc732ee0b011ddae285e3f8a857ac45c6b8b8a74d947d4d5",
+    "official_database": "city_legislation",
+    "official_question_sha256": "8da2865f230a6a558724e7038561fc42694241d1a12581da5830f5458ac9bf1f",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local169",
+    "db": "city_legislation",
+    "original_question_sha256": "f8c58554881ae7daed2c2ff9788e57d090cf4645564940911ccd7ab71c796daf",
+    "official_database": "city_legislation",
+    "official_question_sha256": "faa78ff79ce23425cd69e8a0d7e538c79a83c8f4fff9fc7337cece9999e9cb75",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local170",
+    "db": "city_legislation",
+    "original_question_sha256": "b03a2d512f0090e6b81129673b016f31968e5f27ac80833ec862152c3a260a6e",
+    "official_database": "city_legislation",
+    "official_question_sha256": "f3ad83ee68d4ea4e513df261ea0004e5930e28e4a3b198fe57c233496f81ded5",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local171",
+    "db": "city_legislation",
+    "original_question_sha256": "a6175ad141acb5f5cae01025e3d0c5dc63494dd27447a068119e41204ffd893e",
+    "official_database": "city_legislation",
+    "official_question_sha256": "a6557ba67d49645b5aa47151a2b7ea2e54dc1951e04bd00f75573228b22788ab",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local193",
+    "db": "sqlite-sakila",
+    "original_question_sha256": "c327c3aef644419b384aa0edcbbaa002cce0764e9b2af412cf9b5667c400180e",
+    "official_database": "sqlite-sakila",
+    "official_question_sha256": "3164e3c31083dc04a8ac9c8486c60070914ab919d388786cbb0ee25d8fd2ca3d",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local194",
+    "db": "sqlite-sakila",
+    "original_question_sha256": "64a0ed93f84d6ead9bfe79e6b7e175310d9d0d9d98f10fda22207f1d9160b0fd",
+    "official_database": "sqlite-sakila",
+    "official_question_sha256": "64a0ed93f84d6ead9bfe79e6b7e175310d9d0d9d98f10fda22207f1d9160b0fd",
+    "prior_lanes": [],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local195",
+    "db": "sqlite-sakila",
+    "original_question_sha256": "4fd2ad8b33166b62434578dcf1ef18703e6f0b77528ca6788c7f3edb15535ca2",
+    "official_database": "sqlite-sakila",
+    "official_question_sha256": "4fd2ad8b33166b62434578dcf1ef18703e6f0b77528ca6788c7f3edb15535ca2",
+    "prior_lanes": [],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local196",
+    "db": "sqlite-sakila",
+    "original_question_sha256": "2891449f92656ba931a30fc303579b24d583cd13a856e4b0dfefb5ecfdbc2527",
+    "official_database": "sqlite-sakila",
+    "official_question_sha256": "028ed905a7a86d5713f7c8fe6dc4fe48d287fc881b9503333f847318eda0015c",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local197",
+    "db": "sqlite-sakila",
+    "original_question_sha256": "6f529ba9e05e89331e62aa76f7c0156759baefc0bf532282baa8481eb81f4cdb",
+    "official_database": "sqlite-sakila",
+    "official_question_sha256": "0bbc60e0e12f172a50fa3156876c9b60482c29045c4591d0570fb30677a91fbd",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local198",
+    "db": "chinook",
+    "original_question_sha256": "98338119f60a24f473231b2101e56b452ca1129a361cfeafacbb8fe67efee168",
+    "official_database": "chinook",
+    "official_question_sha256": "98338119f60a24f473231b2101e56b452ca1129a361cfeafacbb8fe67efee168",
+    "prior_lanes": [
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local199",
+    "db": "sqlite-sakila",
+    "original_question_sha256": "8e4adf2bc480d82df79867e771d15ce37a3f12ff17fe7f71b9f4adf3e9727f79",
+    "official_database": "sqlite-sakila",
+    "official_question_sha256": "8e4adf2bc480d82df79867e771d15ce37a3f12ff17fe7f71b9f4adf3e9727f79",
+    "prior_lanes": [],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local201",
+    "db": "modern_data",
+    "original_question_sha256": "20dfefae7d49c804507e2223c857f2eba1240eda72f323105b5fcc39a4c8de67",
+    "official_database": "modern_data",
+    "official_question_sha256": "0cb3d939eeef26d25f4bace4e306f817a3373855d3941bf118827996e629a179",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local202",
+    "db": "city_legislation",
+    "original_question_sha256": "7440b37c413ca5a0db5e18f652df712f392d2460592776aff37af4aad1125acd",
+    "official_database": "city_legislation",
+    "official_question_sha256": "7440b37c413ca5a0db5e18f652df712f392d2460592776aff37af4aad1125acd",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local209",
+    "db": "delivery_center",
+    "original_question_sha256": "618d4ea18b00aadd0f7b51070d95ebeaa8a2dd4fd4eccdd83889dcfff9ff486a",
+    "official_database": "delivery_center",
+    "official_question_sha256": "00bde618c85140dbb7a30be8965ca8c23d816dce916a227207732ebe1f4a8e6a",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local210",
+    "db": "delivery_center",
+    "original_question_sha256": "a7259252a1d66c8864248676bf76bcb078165fddea831b3cada2db71e5d2e866",
+    "official_database": "delivery_center",
+    "official_question_sha256": "a7259252a1d66c8864248676bf76bcb078165fddea831b3cada2db71e5d2e866",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local212",
+    "db": "delivery_center",
+    "original_question_sha256": "aba1d997dc5e5b2e4529fae6f53cf2e357c64f7f7affe4bddab627b36554112d",
+    "official_database": "delivery_center",
+    "official_question_sha256": "aba1d997dc5e5b2e4529fae6f53cf2e357c64f7f7affe4bddab627b36554112d",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local218",
+    "db": "EU_soccer",
+    "original_question_sha256": "bd2acf82c2158febe1a7c489a115d6e65c75da88b904272c321daa34fdf1f749",
+    "official_database": "EU_soccer",
+    "official_question_sha256": "bd2acf82c2158febe1a7c489a115d6e65c75da88b904272c321daa34fdf1f749",
+    "prior_lanes": [],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local219",
+    "db": "EU_soccer",
+    "original_question_sha256": "fe0e8ab277e67a7395d241672836f8e9bce311b259104ccf282edceb84c7cce3",
+    "official_database": "EU_soccer",
+    "official_question_sha256": "754822c016c5a8f9c8dfd3ee67c7effb27a659ded451a63f198d27dc397d229a",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local220",
+    "db": "EU_soccer",
+    "original_question_sha256": "0288c46f4522b5b5a06366a0bb596e5e7ab3fec0ba5b958d620119783b7e62f4",
+    "official_database": "EU_soccer",
+    "official_question_sha256": "2bc8ec257072aeadfa3a27b33f1dc8c3200f1f65c4d72ae62cdf0b57d4cb6f98",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local221",
+    "db": "EU_soccer",
+    "original_question_sha256": "0c0a0cf50f3ef33a6a56609fa187d3d8106b44103a83dd42403ac8d6f5d3e2b4",
+    "official_database": "EU_soccer",
+    "official_question_sha256": "0c0a0cf50f3ef33a6a56609fa187d3d8106b44103a83dd42403ac8d6f5d3e2b4",
+    "prior_lanes": [],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local228",
+    "db": "IPL",
+    "original_question_sha256": "9b9a9d11d0ba49f26069cf92f0e3a64f67a33742e287ad853c917bd3f28c1408",
+    "official_database": "IPL",
+    "official_question_sha256": "fae0d4c9a37f03953fb54fa2e1e6b4e2eab1fc189506eac5afd001c91f08a908",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local229",
+    "db": "IPL",
+    "original_question_sha256": "a0cecba573fe14021a41107bf0ef134e00919a41c6eae14138c67f9babe3077f",
+    "official_database": "IPL",
+    "official_question_sha256": "5b6e6b6ce3d724def83211ba8ecc4c48aa20b226274493b8d057b6ca0abdab41",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local230",
+    "db": "imdb_movies",
+    "original_question_sha256": "498b703ac3c23210cd61a9ac62718f669cd59cf60dfed9fb4435cbf460591c09",
+    "official_database": "imdb_movies",
+    "official_question_sha256": "498b703ac3c23210cd61a9ac62718f669cd59cf60dfed9fb4435cbf460591c09",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local244",
+    "db": "music",
+    "original_question_sha256": "04c496540fa975c97580de25aabda1c5b03dc472d364a075ef6ef8303ec9e00e",
+    "official_database": "music",
+    "official_question_sha256": "04c496540fa975c97580de25aabda1c5b03dc472d364a075ef6ef8303ec9e00e",
+    "prior_lanes": [
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local253",
+    "db": "education_business",
+    "original_question_sha256": "fd7666e004b1557cfb4f9730d6a3bce16c7fe0aa1738d5e696f35703344ac7ba",
+    "official_database": "education_business",
+    "official_question_sha256": "fee25db682bc42128276f5447f37d4fa69207ef9d9c6329654469addcaf2f6fe",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local258",
+    "db": "IPL",
+    "original_question_sha256": "64615e48331d9acb67dc8e1741971b7a9870fb1061475cec45afcb53535a3a06",
+    "official_database": "IPL",
+    "official_question_sha256": "75b786785ecb2650a310734b915d3df6728a31902172134d9dbdadfd16f0af4b",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local259",
+    "db": "IPL",
+    "original_question_sha256": "ef916dfe460c621401bb2ffff609e953a21f224ecea0fea5b8da4d034bbebc0a",
+    "official_database": "IPL",
+    "official_question_sha256": "bd3072f6ead9adbd6c3d0d306b3e087984cd94b2d10a425b15d8c24a5618efee",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local262",
+    "db": "stacking",
+    "original_question_sha256": "66516db45b5a1a9b24c1946748f4ea67e6b09367ad8485cdcae47e3786448c90",
+    "official_database": "stacking",
+    "official_question_sha256": "f82a9c3e4471c414ba32474a9bc95238dd716fdfc5fb25340b8b07bc88670ace",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local263",
+    "db": "stacking",
+    "original_question_sha256": "d72061e8e15b66c28f227c1d807530a3c8f1601b8ec9810febc844138db91c81",
+    "official_database": "stacking",
+    "official_question_sha256": "946f17ae6aecd11825687368af9459108944427e88a302d202a097607aed661d",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local264",
+    "db": "stacking",
+    "original_question_sha256": "c6a3584ce02d73a69e8bba5c2c88267aa6ec6cf23024dec3197dd9c15638596f",
+    "official_database": "stacking",
+    "official_question_sha256": "c6a3584ce02d73a69e8bba5c2c88267aa6ec6cf23024dec3197dd9c15638596f",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local269",
+    "db": "oracle_sql",
+    "original_question_sha256": "44f26e6a4d9a769ce7fbbbba39b2d7ba7b183e92e8cf1711acf08faf6fb15aa8",
+    "official_database": "oracle_sql",
+    "official_question_sha256": "522c97f1b4d35201ea5614356c148fbb973b6727b187924a51d4f58367ce7f3d",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local270",
+    "db": "oracle_sql",
+    "original_question_sha256": "43ae7f5b337d0599ea4b8889618d1a11d5ee3bf02c15249b0cf17ea818cfd790",
+    "official_database": "oracle_sql",
+    "official_question_sha256": "513be58715f98b194000727d16e13e4db522a8c500650b7396006d61b0d62009",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local272",
+    "db": "oracle_sql",
+    "original_question_sha256": "9e2feba808d7247f8ef32950e6e0bf61b89ab66c23ec5a5834d455d50325a450",
+    "official_database": "oracle_sql",
+    "official_question_sha256": "9cdceee502d474675c0d1b2b3969a61d947c45b5865f63c58a8094959c9dc8b2",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local273",
+    "db": "oracle_sql",
+    "original_question_sha256": "dfdf5f6362df03b802d355a547d3f0ab36e96eadc99699fe870ff3d3d1065912",
+    "official_database": "oracle_sql",
+    "official_question_sha256": "deca9108d2eca9db9ac2acfc075f4bf4947ef9ad696f9fd7b7e10e910b60e10e",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local274",
+    "db": "oracle_sql",
+    "original_question_sha256": "8da604e60f41d21406500b1cba8c0df6510b0db5208b1d88162876f7afe3d941",
+    "official_database": "oracle_sql",
+    "official_question_sha256": "8da604e60f41d21406500b1cba8c0df6510b0db5208b1d88162876f7afe3d941",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local275",
+    "db": "oracle_sql",
+    "original_question_sha256": "09a536dc100b64a13cd189f8b251fa58059b86b501f7a8ba8095cc8f71098244",
+    "official_database": "oracle_sql",
+    "official_question_sha256": "02e3b3f23eba06476b2fe87e27d434a1213289565fc8f776cf5bd0b8fc542de4",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local277",
+    "db": "oracle_sql",
+    "original_question_sha256": "8b68cfd8373248fd83d344cb37d86aa37dc380bdf51439ca3b64f8d5f04702b8",
+    "official_database": "oracle_sql",
+    "official_question_sha256": "a31570c21e45bad0048284459f4cf46028d6c2848b524e577525f21eebdeb099",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local279",
+    "db": "oracle_sql",
+    "original_question_sha256": "4619b81eb50cbc2fcdafda724feb363bd1387089dcac8fe9d1bc8e765a33b2cb",
+    "official_database": "oracle_sql",
+    "official_question_sha256": "9a278c320cea43f246094cfedd938520d366a7e091ffbd0334bd251dbe0e8e91",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local283",
+    "db": "EU_soccer",
+    "original_question_sha256": "c0234bb4296cc8c7a57fa192ee73db9666e7488f7c23bb11ee9ede9e681fcf35",
+    "official_database": "EU_soccer",
+    "official_question_sha256": "fa4b338705d3102495cec444d5d82d6e6b5bbece2348d804ead48fb5dff55e28",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local284",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "983a8c9a8b61a1cd32197008994a9dac52fdb10fc86a8af5364ae9037c955175",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "4bd91513a59a2b8d409fb8e400efb9e2e47b1dce7df9d0f4550b33fbe73a16fe",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local285",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "7bc134cb0b510dcb3c0adbef628ceaee4168d60c31a9896cfef92370ac039906",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "7bc134cb0b510dcb3c0adbef628ceaee4168d60c31a9896cfef92370ac039906",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local286",
+    "db": "electronic_sales",
+    "original_question_sha256": "6984c77bb8ecb4c45b4c94fbaac0a8fb6bec9abf6863b606ae77cc9630e189ae",
+    "official_database": "electronic_sales",
+    "official_question_sha256": "6984c77bb8ecb4c45b4c94fbaac0a8fb6bec9abf6863b606ae77cc9630e189ae",
+    "prior_lanes": [
+      "three-gate-transfer"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local297",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "f5ae724f7d9bf391dbdb85b54684307b45f9255d6a16fb00766339148756b824",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "f96707b02dc8eb11a82a732bf14a71a54750fc7d2e5e4b76ef1c3fcfb517f444",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local298",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "6088cbe7a3595a83359de761f5ff480e3f07b8bd186885e2106a40a51c56ba4e",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "6088cbe7a3595a83359de761f5ff480e3f07b8bd186885e2106a40a51c56ba4e",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local299",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "d97e5ee7a6f517f051afd5217bae00e81aca785b37e0234f903bb8e26df5c1f0",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "74baecac45e342ba480656376f1b3af15725453c204c657b7da8b939ab4ad3f0",
+    "prior_lanes": [
+      "fair-joint-trial",
+      "fair-model-clock",
+      "fair-pool-inputs",
+      "impact-second-system",
+      "pv-cache-blind",
+      "value-decision-dev",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local300",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "d8e8e25775e25a278c5f0fce4cee61882739a9361531f21f80374026eb8d9336",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "b2f0c4701064ebca8b9f021d96ca28e95534b018b73fa5d6feed23b6913510db",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local301",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "398dba5d921cda1624201f8e1df1fa92ada9691e7e72ab1915881aa1939cea65",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "a024fb11ba32d8a45dac2df9e66d806e183455b0ed7efd99b55cdc9b35b5574c",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local302",
+    "db": "bank_sales_trading",
+    "original_question_sha256": "97b7fba01b97b9ddc56de060a78470f019fc917b910459debfecf3db0ddc839f",
+    "official_database": "bank_sales_trading",
+    "official_question_sha256": "fe4ef5381786bf4b2b319b4f9a7062c9474a48ca0f316f5268ecfa5de2195692",
+    "prior_lanes": [
+      "pv-cache-blind",
+      "value-decision-dev"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local309",
+    "db": "f1",
+    "original_question_sha256": "4ec8748446179e5576e0d3e30269e5519b8eed1e1f72e80cd03382bde83318a8",
+    "official_database": "f1",
+    "official_question_sha256": "4ec8748446179e5576e0d3e30269e5519b8eed1e1f72e80cd03382bde83318a8",
+    "prior_lanes": [],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local310",
+    "db": "f1",
+    "original_question_sha256": "508285b60a2e8891e42d5e53050cd0dd05322c2a83c105a8c7426e759f0ca53a",
+    "official_database": "f1",
+    "official_question_sha256": "1848ef0900628ad3f7a9de297018a535d6f882cafe70f8c642e5093e2a799767",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local311",
+    "db": "f1",
+    "original_question_sha256": "a37969f2b8e4179d30f5c7a7347bcc3f494b7fa9a8ce4dd3c8fdc1cb6dcc4f02",
+    "official_database": "f1",
+    "official_question_sha256": "a37969f2b8e4179d30f5c7a7347bcc3f494b7fa9a8ce4dd3c8fdc1cb6dcc4f02",
+    "prior_lanes": [],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local329",
+    "db": "log",
+    "original_question_sha256": "dc050b7df7cb22d116261f652365b6d9768a8f4c7b74fba9a39952b6696b6736",
+    "official_database": "log",
+    "official_question_sha256": "dc050b7df7cb22d116261f652365b6d9768a8f4c7b74fba9a39952b6696b6736",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local330",
+    "db": "log",
+    "original_question_sha256": "f08d8efdea4d55bc8848c3e1062b8061b71db0c0d74eab5efdb2fcfacc320ce6",
+    "official_database": "log",
+    "official_question_sha256": "59b5a441f381d884dbc1f8a29cbcb31e7d7d2de1bbb2712042edbfa8b454921e",
+    "prior_lanes": [
+      "selector-fact-witness",
+      "weighted-guard"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local331",
+    "db": "log",
+    "original_question_sha256": "0da1de4b477601f44700851f21e13c7fc8b29960d1983311dd7620b7aa83488b",
+    "official_database": "log",
+    "official_question_sha256": "d286fcd276b8e662f4aa1b3cdcce152b9d93197e0b8c3c7617c34896db432acd",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local335",
+    "db": "f1",
+    "original_question_sha256": "dbdfe744e81b82a003a5b8bad44763c9d622386e55c022d05f04eb0940edb13f",
+    "official_database": "f1",
+    "official_question_sha256": "5f96d67419d0cdce7de9831fdc194c9881c09dad64ca6ee4bf3fc77f13d892a1",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local336",
+    "db": "f1",
+    "original_question_sha256": "e2988d5de8005c103d29fbaf0b57c628ffe4c25d4257b2bd99806f3ef0aa1c05",
+    "official_database": "f1",
+    "official_question_sha256": "7a196b3b1986b80ffe1205b81a86a8aa7feb36d6a66c170e6ac40cce4fdbe49c",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local344",
+    "db": "f1",
+    "original_question_sha256": "fe227e5d815a8281a6f7b2e5c451b29796e2826a89fe93d294032fc10a1aa527",
+    "official_database": "f1",
+    "official_question_sha256": "a970546f6c4f6c0f6e23975eeed1938c39a004ecb492f62a85602385f44ebac5",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local354",
+    "db": "f1",
+    "original_question_sha256": "6facb4b4f6d357878bbe84f4bf937c4a6f68ef5457f640d2597fd361ee33d4a1",
+    "official_database": "f1",
+    "official_question_sha256": "88ade5cebe2558176800fb373d1e7d923de47f65f3aecdbf50e7adf34c1ed182",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local355",
+    "db": "f1",
+    "original_question_sha256": "e2a71f3613eeb43cfc6518d49b496372a0a64bf2704b1a5ee916e5199aa9c7a6",
+    "official_database": "f1",
+    "official_question_sha256": "0c72026bc08804d64ad7c6a2fd73d3188bff2468f08d5f43adca183446610b53",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local356",
+    "db": "f1",
+    "original_question_sha256": "96bf8c994df751ec0a89ac7238ba2277247f724c68763263583f1a6e12a98d02",
+    "official_database": "f1",
+    "official_question_sha256": "619d1a54cfa07ff557d51d79d338be3afdd10f12ede95f609304a1358971517e",
+    "prior_lanes": [],
+    "normalized_words_equal": false
+  },
+  {
+    "id": "local358",
+    "db": "log",
+    "original_question_sha256": "099dab33584ef863d1515fafcd8b93ee37df341b4707f1998d79f35f3398569b",
+    "official_database": "log",
+    "official_question_sha256": "099dab33584ef863d1515fafcd8b93ee37df341b4707f1998d79f35f3398569b",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": true
+  },
+  {
+    "id": "local360",
+    "db": "log",
+    "original_question_sha256": "c1bfafc46b3cbfae36eac9957dfdf57d093b75d0e33588ca7a30dd8e53eed64d",
+    "official_database": "log",
+    "official_question_sha256": "8be9486f167654e52154ecf158995543db9ea0507ab1c3737caf81da8ec9de2e",
+    "prior_lanes": [
+      "selector-fact-witness"
+    ],
+    "normalized_words_equal": false
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "first_replacement_complete_pools": 0,
+  "first_replacement_elapsed_seconds_approx": 471,
+  "driver_telemetry_watchdog_seconds": 7,
+  "cuda_initialization_watchdog_seconds": 15,
+  "description": "Stopped before any complete request. Driver telemetry exceeded the bounded wait and a fresh driver probe stopped at cuInit before returning. Original and backup seal checks succeeded; one controlled reboot followed."
+}

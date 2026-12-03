@@ -1,0 +1,7 @@
+{
+  "materialization_seconds": 4.443556199999875,
+  "model_verification_seconds": 2.962914899999305,
+  "generation_stage_seconds": 695.1777509000021,
+  "capture_stage_seconds": 0.3770552999994834,
+  "wall_seconds": 703.0825564000006
+}

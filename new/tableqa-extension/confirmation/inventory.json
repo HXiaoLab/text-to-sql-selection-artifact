@@ -1,0 +1,23 @@
+{
+  "confirmation_n": 64,
+  "cumulative_content_clusters": 176,
+  "cumulative_ids": 192,
+  "first_stage_sha": "097db9a09fe6c232fa500ef66e87acdc913e4c3492bcfce6bb39109728a9af4f",
+  "nested32_quota": {
+    "1-2": 3,
+    "3-4": 22,
+    "5+": 7
+  },
+  "overlap_first_or_old_clusters": 0,
+  "quota": {
+    "1-2": 5,
+    "3-4": 44,
+    "5+": 15
+  },
+  "remaining_strata": {
+    "1-2": 80,
+    "3-4": 655,
+    "5+": 219
+  },
+  "selection_sha": "8e8506246bd8dd3553e58d8b3395d2707cd7a232f184f9bb665aab68fc57c486"
+}

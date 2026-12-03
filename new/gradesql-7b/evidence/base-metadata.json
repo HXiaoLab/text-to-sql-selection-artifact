@@ -1,0 +1,42 @@
+{
+  "added_tokens.json": {
+    "algorithm": "git-blob-sha1",
+    "oid": "482ced4679301bf287ebb310bdd1790eb4514232",
+    "size": 605
+  },
+  "config.json": {
+    "algorithm": "git-blob-sha1",
+    "oid": "68202d1901f108df78a4e2645c3c3531d13de3ab",
+    "size": 769
+  },
+  "generation_config.json": {
+    "algorithm": "git-blob-sha1",
+    "oid": "5219873d2fe76d283bd9e0f9ba155375506be003",
+    "size": 242
+  },
+  "merges.txt": {
+    "algorithm": "git-blob-sha1",
+    "oid": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+    "size": 1671853
+  },
+  "special_tokens_map.json": {
+    "algorithm": "git-blob-sha1",
+    "oid": "ac23c0aaa2434523c494330aeb79c58395378103",
+    "size": 613
+  },
+  "tokenizer.json": {
+    "algorithm": "sha256",
+    "oid": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+    "size": 11421896
+  },
+  "tokenizer_config.json": {
+    "algorithm": "git-blob-sha1",
+    "oid": "8adf747ccaf85ff9587338cee6ed6be027b98210",
+    "size": 7306
+  },
+  "vocab.json": {
+    "algorithm": "git-blob-sha1",
+    "oid": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "size": 2776833
+  }
+}

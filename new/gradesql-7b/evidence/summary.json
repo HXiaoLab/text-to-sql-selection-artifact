@@ -1,0 +1,4453 @@
+{
+  "audit": {
+    "across_request_identical_inputs": 0,
+    "decode_tokens": 479,
+    "endpoint_assignments_across_subsets_both_scopes": 162732,
+    "full_decode_repeats": 2,
+    "input_tokens": 296825,
+    "no_decision": 0,
+    "repeat_seconds": 15.961639300000115,
+    "score_0": 193,
+    "score_1": 281,
+    "screen_count": 182,
+    "screen_read_mismatches": 0,
+    "screen_reads": 691,
+    "screen_seconds": 0.8665806999892993,
+    "strict_validation_reads": 958
+  },
+  "examples": {
+    "competing_zero_premium": {
+      "eligible_requests": 58,
+      "family": "tv_shows",
+      "native_slot": 0,
+      "q": 141,
+      "result_paid": 1,
+      "result_slot": 0,
+      "role": "natural",
+      "slots": [
+        {
+          "guarded": false,
+          "key": 0,
+          "position": 0,
+          "result": 0,
+          "rows": 1,
+          "score": 1.0,
+          "text": 0,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 0,
+          "position": 1,
+          "result": 0,
+          "rows": 1,
+          "score": 1.0,
+          "text": 0,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 1,
+          "position": 2,
+          "result": 1,
+          "rows": 1,
+          "score": 0.0,
+          "text": 1,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 0,
+          "position": 3,
+          "result": 0,
+          "rows": 1,
+          "score": 1.0,
+          "text": 0,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 0,
+          "position": 4,
+          "result": 0,
+          "rows": 1,
+          "score": 1.0,
+          "text": 0,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 0,
+          "position": 5,
+          "result": 0,
+          "rows": 1,
+          "score": 1.0,
+          "text": 0,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 0,
+          "position": 6,
+          "result": 0,
+          "rows": 1,
+          "score": 1.0,
+          "text": 0,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 0,
+          "position": 7,
+          "result": 0,
+          "rows": 1,
+          "score": 1.0,
+          "text": 0,
+          "tier": 2
+        }
+      ],
+      "strict_result_paid": 1,
+      "text_paid": 1
+    },
+    "guarded_mixed_split": null,
+    "materialized_mixed_split": {
+      "eligible_requests": 1,
+      "family": "address_1",
+      "native_slot": 4,
+      "q": 820,
+      "result_paid": 4,
+      "result_slot": 0,
+      "role": "stress",
+      "slots": [
+        {
+          "guarded": false,
+          "key": 0,
+          "position": 0,
+          "result": 0,
+          "rows": 19,
+          "score": 0.0,
+          "text": 0,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 1,
+          "position": 1,
+          "result": 1,
+          "rows": 50,
+          "score": 0.0,
+          "text": 1,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 2,
+          "position": 2,
+          "result": 0,
+          "rows": 19,
+          "score": 0.0,
+          "text": 2,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 3,
+          "position": 3,
+          "result": 3,
+          "rows": 50,
+          "score": 0.0,
+          "text": 3,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 4,
+          "position": 4,
+          "result": 0,
+          "rows": 19,
+          "score": 1.0,
+          "text": 4,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 2,
+          "position": 5,
+          "result": 0,
+          "rows": 19,
+          "score": 0.0,
+          "text": 2,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 5,
+          "position": 6,
+          "result": 0,
+          "rows": 19,
+          "score": 0.0,
+          "text": 5,
+          "tier": 2
+        },
+        {
+          "guarded": false,
+          "key": 6,
+          "position": 7,
+          "result": 0,
+          "rows": 19,
+          "score": 0.0,
+          "text": 6,
+          "tier": 2
+        }
+      ],
+      "strict_result_paid": 5,
+      "text_paid": 5
+    }
+  },
+  "natural": {
+    "answer_changed": 6,
+    "by_database": {
+      "aan_1": {
+        "answer_changed": 0,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 11,
+        "mixed": 2,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 2,
+        "result_paid": 3,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.3911483000001681,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 3,
+        "strict_result_paid": 3,
+        "strict_served_other_text": 0,
+        "surviving_keys": 11,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 11,
+        "text_minimum": 3,
+        "text_paid": 3,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.7593237999994926,
+        "verifier_seconds": 77.22083719999955,
+        "winner_changed": 1,
+        "x": 11
+      },
+      "address_1": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.002124300000104995,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 5,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.002977800000280695,
+        "verifier_seconds": 26.24909680000019,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "advertising_agencies": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 8,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 5,
+        "result_paid": 6,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.005078700000012759,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 6,
+        "strict_result_paid": 7,
+        "strict_served_other_text": 0,
+        "surviving_keys": 8,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 8,
+        "text_minimum": 6,
+        "text_paid": 7,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0045154999979786226,
+        "verifier_seconds": 42.57484789999944,
+        "winner_changed": 0,
+        "x": 8
+      },
+      "art_1": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 10,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.003923999999187799,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 10,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 10,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.004908300000806776,
+        "verifier_seconds": 53.40706840000166,
+        "winner_changed": 0,
+        "x": 10
+      },
+      "bakery_1": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 7,
+        "delta_min": 8,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 11,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "2": 1,
+            "5": 1
+          },
+          "delta_min": {
+            "4": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 2,
+        "questions": 2,
+        "result_minimum": 1,
+        "result_paid": 4,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.00653020000027027,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 9,
+        "strict_result_paid": 11,
+        "strict_served_other_text": 0,
+        "surviving_keys": 11,
+        "surviving_results": 3,
+        "surviving_slots": 16,
+        "surviving_texts": 11,
+        "text_minimum": 9,
+        "text_paid": 11,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.010557699999935721,
+        "verifier_seconds": 61.04568459999882,
+        "winner_changed": 0,
+        "x": 11
+      },
+      "bbc_channels": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 3,
+        "delta_min": 2,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 1,
+            "2": 1
+          },
+          "delta_min": {
+            "1": 2
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 2,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0016954000011537573,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 5,
+        "text_minimum": 2,
+        "text_paid": 3,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0028718999992634053,
+        "verifier_seconds": 29.478962000000138,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "bike_racing": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 2,
+        "delta_min": 2,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 6,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 2
+          },
+          "delta_min": {
+            "1": 2
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 2,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.002081800000723888,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 6,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 6,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0033715000013216923,
+        "verifier_seconds": 31.806836800000383,
+        "winner_changed": 0,
+        "x": 6
+      },
+      "boat_1": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 7,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.003839699999844015,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 7,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 7,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.003975200000240875,
+        "verifier_seconds": 36.88977859999977,
+        "winner_changed": 0,
+        "x": 7
+      },
+      "book_1": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 2,
+        "delta_min": 2,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 8,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 2
+          },
+          "delta_min": {
+            "1": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 2,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0024695999995856255,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 7,
+        "surviving_results": 2,
+        "surviving_slots": 15,
+        "surviving_texts": 7,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0035121999999319087,
+        "verifier_seconds": 41.41049440000097,
+        "winner_changed": 0,
+        "x": 8
+      },
+      "book_press": {
+        "answer_changed": 1,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 11,
+        "mixed": 2,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 3,
+        "result_paid": 3,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.003995800001121097,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 3,
+        "strict_result_paid": 3,
+        "strict_served_other_text": 0,
+        "surviving_keys": 9,
+        "surviving_results": 5,
+        "surviving_slots": 14,
+        "surviving_texts": 9,
+        "text_minimum": 3,
+        "text_paid": 3,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.004927099999804341,
+        "verifier_seconds": 56.55664169999909,
+        "winner_changed": 1,
+        "x": 11
+      },
+      "book_review": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 2,
+        "delta_min": 2,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 6,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 2
+          },
+          "delta_min": {
+            "1": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 2,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.0020788999995602353,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 6,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 6,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0030135000006339396,
+        "verifier_seconds": 31.633616100000836,
+        "winner_changed": 0,
+        "x": 6
+      },
+      "car_racing": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 7,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.002923000000009779,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 7,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 7,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0034441000002516375,
+        "verifier_seconds": 35.99093710000125,
+        "winner_changed": 0,
+        "x": 7
+      },
+      "car_road_race": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.0023096000008990814,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 3,
+        "surviving_slots": 16,
+        "surviving_texts": 5,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.002707799999825511,
+        "verifier_seconds": 26.515614999999343,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "club_leader": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 3,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0010698000000957109,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 0,
+        "strict_result_paid": 0,
+        "strict_served_other_text": 0,
+        "surviving_keys": 3,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 3,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0015648000003238849,
+        "verifier_seconds": 15.948947800000496,
+        "winner_changed": 0,
+        "x": 3
+      },
+      "conference": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 11,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.006114700000580342,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 11,
+        "surviving_results": 3,
+        "surviving_slots": 16,
+        "surviving_texts": 11,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.007620699999733915,
+        "verifier_seconds": 57.40288740000051,
+        "winner_changed": 0,
+        "x": 11
+      },
+      "country_language": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 11,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.004480600000988488,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 11,
+        "surviving_results": 3,
+        "surviving_slots": 16,
+        "surviving_texts": 11,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0051263999998809595,
+        "verifier_seconds": 59.296375400000215,
+        "winner_changed": 0,
+        "x": 11
+      },
+      "cre_Doc_Workflow": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0022193999998307845,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 0,
+        "strict_result_paid": 0,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 5,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0025590999989617558,
+        "verifier_seconds": 26.643753800000013,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "cre_Doc_and_collections": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 2,
+        "delta_min": 2,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 7,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 2
+          },
+          "delta_min": {
+            "1": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 2,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.002661200000147801,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 7,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 7,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.004003900000043359,
+        "verifier_seconds": 36.58418880000045,
+        "winner_changed": 0,
+        "x": 7
+      },
+      "cre_Students_Information_Systems": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 12,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.004122700000607438,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 8,
+        "surviving_results": 4,
+        "surviving_slots": 12,
+        "surviving_texts": 8,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.004685100000642706,
+        "verifier_seconds": 64.78588370000034,
+        "winner_changed": 0,
+        "x": 12
+      },
+      "customers_and_orders": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 3,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0010075000000142609,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 3,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 3,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0016196000010495482,
+        "verifier_seconds": 15.422965900001145,
+        "winner_changed": 0,
+        "x": 3
+      },
+      "district_spokesman": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 8,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0045447000006788585,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 0,
+        "strict_result_paid": 0,
+        "strict_served_other_text": 0,
+        "surviving_keys": 8,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 8,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.004450299998552509,
+        "verifier_seconds": 41.81830599999921,
+        "winner_changed": 0,
+        "x": 8
+      },
+      "e_commerce": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 0,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 2,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 0,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0008757000000514381,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 0,
+        "strict_result_paid": 0,
+        "strict_served_other_text": 0,
+        "surviving_keys": 2,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 2,
+        "text_minimum": 0,
+        "text_paid": 0,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.0011958999998569197,
+        "verifier_seconds": 11.037927399999717,
+        "winner_changed": 0,
+        "x": 2
+      },
+      "government_shift": {
+        "answer_changed": 1,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 11,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 2,
+        "result_paid": 2,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.0033292999996774597,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 3,
+        "strict_result_paid": 3,
+        "strict_served_other_text": 0,
+        "surviving_keys": 8,
+        "surviving_results": 3,
+        "surviving_slots": 13,
+        "surviving_texts": 8,
+        "text_minimum": 3,
+        "text_paid": 3,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0043965999993815785,
+        "verifier_seconds": 60.94544349999978,
+        "winner_changed": 1,
+        "x": 11
+      },
+      "headphone_store": {
+        "answer_changed": 1,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 8,
+        "mixed": 2,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 3,
+        "result_paid": 3,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.0029389999999693828,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 3,
+        "strict_result_paid": 3,
+        "strict_served_other_text": 0,
+        "surviving_keys": 8,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 8,
+        "text_minimum": 3,
+        "text_paid": 3,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.00402050000093368,
+        "verifier_seconds": 41.278248700000404,
+        "winner_changed": 1,
+        "x": 8
+      },
+      "institution_sports": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.00160409999989497,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 5,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0023894999999356514,
+        "verifier_seconds": 13.865531199999168,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "movie_2": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0017289000002165267,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 5,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0029598999999507214,
+        "verifier_seconds": 12.987076200000956,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "online_exams": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 2,
+        "delta_min": 2,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 9,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 2
+          },
+          "delta_min": {
+            "1": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 2,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.004463399998712703,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 9,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 9,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0044189999994159734,
+        "verifier_seconds": 25.94976459999998,
+        "winner_changed": 0,
+        "x": 9
+      },
+      "pilot_1": {
+        "answer_changed": 1,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 8,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 4,
+        "result_paid": 4,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.003587200000310986,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 4,
+        "strict_result_paid": 4,
+        "strict_served_other_text": 0,
+        "surviving_keys": 8,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 8,
+        "text_minimum": 4,
+        "text_paid": 4,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.0044918000012330594,
+        "verifier_seconds": 21.398284500000045,
+        "winner_changed": 1,
+        "x": 8
+      },
+      "planet_1": {
+        "answer_changed": 1,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 11,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 4,
+        "result_paid": 4,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.004392100000586652,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 4,
+        "strict_result_paid": 4,
+        "strict_served_other_text": 0,
+        "surviving_keys": 11,
+        "surviving_results": 3,
+        "surviving_slots": 16,
+        "surviving_texts": 11,
+        "text_minimum": 5,
+        "text_paid": 5,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.00639160000037009,
+        "verifier_seconds": 30.378795999997237,
+        "winner_changed": 1,
+        "x": 11
+      },
+      "real_estate_rentals": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 3,
+        "delta_min": 3,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 8,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "3": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "3": 1
+          },
+          "strict_delta": {
+            "0": 1,
+            "3": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "3": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 1,
+        "sql_seconds": 0.0029904000002716202,
+        "strict_delta": 3,
+        "strict_delta_min": 3,
+        "strict_result_minimum": 0,
+        "strict_result_paid": 0,
+        "strict_served_other_text": 1,
+        "surviving_keys": 8,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 8,
+        "text_minimum": 3,
+        "text_paid": 3,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0038882000008015893,
+        "verifier_seconds": 22.540936299998975,
+        "winner_changed": 1,
+        "x": 8
+      },
+      "region_building": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 3,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.001077299999906245,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 3,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 3,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0012847000002693676,
+        "verifier_seconds": 7.964266800000587,
+        "winner_changed": 0,
+        "x": 3
+      },
+      "restaurant_bills": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 3,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0010597999998935848,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 3,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 3,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0014166999994813523,
+        "verifier_seconds": 7.929289300000164,
+        "winner_changed": 0,
+        "x": 3
+      },
+      "sing_contest": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 9,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0036330999996607716,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 7,
+        "surviving_results": 3,
+        "surviving_slots": 14,
+        "surviving_texts": 7,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.004478899998503039,
+        "verifier_seconds": 25.295504299999266,
+        "winner_changed": 0,
+        "x": 9
+      },
+      "soccer_3": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 3,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "1": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.001193399999920075,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 3,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 3,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0016951000006883987,
+        "verifier_seconds": 7.9217992000003505,
+        "winner_changed": 0,
+        "x": 3
+      },
+      "tv_shows": {
+        "answer_changed": 0,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 9,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 2,
+        "result_paid": 2,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.003916400000434805,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 9,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 9,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.004651199999898381,
+        "verifier_seconds": 23.27701199999865,
+        "winner_changed": 0,
+        "x": 9
+      },
+      "university_rank": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 4,
+        "delta_min": 3,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 1,
+            "3": 1
+          },
+          "delta_min": {
+            "1": 1,
+            "2": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 2,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0019242999997004517,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 3,
+        "strict_result_paid": 4,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 5,
+        "text_minimum": 3,
+        "text_paid": 4,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0027343999986442213,
+        "verifier_seconds": 12.978253999998742,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "vehicle_driver": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 2,
+        "delta_min": 2,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 12,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 2
+          },
+          "delta_min": {
+            "1": 2
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 2,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.005237799999576964,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 12,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 12,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.006906200000230456,
+        "verifier_seconds": 32.6502804999991,
+        "winner_changed": 0,
+        "x": 12
+      },
+      "vehicle_rent": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 2,
+        "delta_min": 2,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 2
+          },
+          "delta_min": {
+            "1": 2
+          },
+          "strict_delta": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "1": 1
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 2,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0017947999999705644,
+        "strict_delta": 1,
+        "strict_delta_min": 1,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 5,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0024380000008932257,
+        "verifier_seconds": 12.729740999999194,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "video_game": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 0,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 2,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 0,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.000701400000252761,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 0,
+        "strict_result_paid": 0,
+        "strict_served_other_text": 0,
+        "surviving_keys": 2,
+        "surviving_results": 2,
+        "surviving_slots": 16,
+        "surviving_texts": 2,
+        "text_minimum": 0,
+        "text_paid": 0,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.0008744999995542457,
+        "verifier_seconds": 5.383160399999724,
+        "winner_changed": 0,
+        "x": 2
+      },
+      "warehouse_1": {
+        "answer_changed": 1,
+        "competing_results": 1,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 5,
+        "delta_min": 4,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 11,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "5": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "4": 1
+          },
+          "strict_delta": {
+            "0": 1,
+            "5": 1
+          },
+          "strict_delta_min": {
+            "0": 1,
+            "4": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 2,
+        "result_paid": 2,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.00519339999937074,
+        "strict_delta": 5,
+        "strict_delta_min": 4,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 11,
+        "surviving_results": 3,
+        "surviving_slots": 16,
+        "surviving_texts": 11,
+        "text_minimum": 6,
+        "text_paid": 7,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.005340000001069711,
+        "verifier_seconds": 30.906379400001242,
+        "winner_changed": 1,
+        "x": 11
+      }
+    },
+    "by_top_tier_pattern": {
+      "different": {
+        "answer_changed": 0,
+        "competing_results": 3,
+        "competing_texts": 3,
+        "databases": 3,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 6,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 3
+          },
+          "delta_min": {
+            "0": 3
+          },
+          "strict_delta": {
+            "0": 3
+          },
+          "strict_delta_min": {
+            "0": 3
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 3,
+        "result_minimum": 3,
+        "result_paid": 3,
+        "same_result_different_text": 0,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 3,
+        "served_other_text": 0,
+        "sql_seconds": 0.0029917000010755146,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 3,
+        "strict_result_paid": 3,
+        "strict_served_other_text": 0,
+        "surviving_keys": 6,
+        "surviving_results": 6,
+        "surviving_slots": 24,
+        "surviving_texts": 6,
+        "text_minimum": 3,
+        "text_paid": 3,
+        "tiers": {
+          "2": 3
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.0029989999989084026,
+        "verifier_seconds": 20.838807299998734,
+        "winner_changed": 0,
+        "x": 6
+      },
+      "mixed": {
+        "answer_changed": 6,
+        "competing_results": 18,
+        "competing_texts": 18,
+        "databases": 15,
+        "delta": 2,
+        "delta_min": 5,
+        "different_output_winner_in_competitive": 6,
+        "full_v": 112,
+        "mixed": 18,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 17,
+            "2": 1
+          },
+          "delta_min": {
+            "0": 16,
+            "1": 1,
+            "4": 1
+          },
+          "strict_delta": {
+            "0": 18
+          },
+          "strict_delta_min": {
+            "0": 18
+          }
+        },
+        "positive_min": 2,
+        "positive_online": 1,
+        "questions": 18,
+        "result_minimum": 31,
+        "result_paid": 36,
+        "same_result_different_text": 18,
+        "same_top_score_all_distinct_keys": 3,
+        "score_split": 15,
+        "served_other_text": 0,
+        "sql_seconds": 0.43604250000316824,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 36,
+        "strict_result_paid": 38,
+        "strict_served_other_text": 0,
+        "surviving_keys": 101,
+        "surviving_results": 40,
+        "surviving_slots": 133,
+        "surviving_texts": 101,
+        "text_minimum": 36,
+        "text_paid": 38,
+        "tiers": {
+          "2": 18
+        },
+        "top_score_tie": 13,
+        "validation_seconds": 0.8128831000008176,
+        "verifier_seconds": 527.932656099998,
+        "winner_changed": 7,
+        "x": 112
+      },
+      "same": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 42,
+        "databases": 33,
+        "delta": 55,
+        "delta_min": 51,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 154,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 37,
+            "2": 1,
+            "3": 2,
+            "5": 2
+          },
+          "delta_min": {
+            "1": 38,
+            "2": 1,
+            "3": 1,
+            "4": 2
+          },
+          "strict_delta": {
+            "0": 28,
+            "1": 12,
+            "3": 1,
+            "5": 1
+          },
+          "strict_delta_min": {
+            "0": 28,
+            "1": 12,
+            "3": 1,
+            "4": 1
+          }
+        },
+        "positive_min": 42,
+        "positive_online": 42,
+        "questions": 42,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 42,
+        "same_top_score_all_distinct_keys": 37,
+        "score_split": 5,
+        "served_other_text": 1,
+        "sql_seconds": 0.06233650000012858,
+        "strict_delta": 20,
+        "strict_delta_min": 19,
+        "strict_result_minimum": 32,
+        "strict_result_paid": 35,
+        "strict_served_other_text": 1,
+        "surviving_keys": 153,
+        "surviving_results": 42,
+        "surviving_slots": 335,
+        "surviving_texts": 153,
+        "text_minimum": 51,
+        "text_paid": 55,
+        "tiers": {
+          "2": 42
+        },
+        "top_score_tie": 42,
+        "validation_seconds": 0.08199310000054538,
+        "verifier_seconds": 658.595346500002,
+        "winner_changed": 1,
+        "x": 154
+      },
+      "uncontested_or_failed": {
+        "answer_changed": 0,
+        "competing_results": 0,
+        "competing_texts": 0,
+        "databases": 15,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 17,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 17
+          },
+          "delta_min": {
+            "0": 17
+          },
+          "strict_delta": {
+            "0": 17
+          },
+          "strict_delta_min": {
+            "0": 17
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 17,
+        "result_minimum": 0,
+        "result_paid": 0,
+        "same_result_different_text": 0,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.00669099999959144,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 0,
+        "strict_result_paid": 0,
+        "strict_served_other_text": 0,
+        "surviving_keys": 17,
+        "surviving_results": 17,
+        "surviving_slots": 136,
+        "surviving_texts": 17,
+        "text_minimum": 0,
+        "text_paid": 0,
+        "tiers": {
+          "2": 17
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.00983379999979661,
+        "verifier_seconds": 68.73461079999834,
+        "winner_changed": 0,
+        "x": 17
+      }
+    },
+    "competing_results": 21,
+    "competing_texts": 63,
+    "databases": 40,
+    "delta": 57,
+    "delta_min": 56,
+    "different_output_winner_in_competitive": 6,
+    "full_v": 289,
+    "intervals": {
+      "delta": [
+        71.25,
+        52.5,
+        95.0
+      ],
+      "delta_min": [
+        70.0,
+        51.25,
+        93.75
+      ],
+      "strict_delta": [
+        25.0,
+        12.5,
+        41.25
+      ],
+      "strict_delta_min": [
+        23.75,
+        12.5,
+        37.5
+      ]
+    },
+    "mixed": 18,
+    "paired_premium_histogram": {
+      "delta": {
+        "0": 37,
+        "1": 37,
+        "2": 2,
+        "3": 2,
+        "5": 2
+      },
+      "delta_min": {
+        "0": 36,
+        "1": 39,
+        "2": 1,
+        "3": 1,
+        "4": 3
+      },
+      "strict_delta": {
+        "0": 66,
+        "1": 12,
+        "3": 1,
+        "5": 1
+      },
+      "strict_delta_min": {
+        "0": 66,
+        "1": 12,
+        "3": 1,
+        "4": 1
+      }
+    },
+    "positive_min": 44,
+    "positive_online": 43,
+    "questions": 80,
+    "result_minimum": 34,
+    "result_paid": 39,
+    "same_result_different_text": 60,
+    "same_top_score_all_distinct_keys": 40,
+    "score_split": 23,
+    "served_other_text": 1,
+    "source_weighted": {
+      "delta": [
+        77.22403353516535,
+        49.33604579428429,
+        113.21203779113698
+      ],
+      "delta_min": [
+        78.52817885421518,
+        50.78006116135736,
+        117.81589111149682
+      ],
+      "strict_delta": [
+        26.292501164415462,
+        9.52370863599677,
+        48.29934381684685
+      ],
+      "strict_delta_min": [
+        24.47601304145319,
+        9.52370863599677,
+        43.29724868547519
+      ]
+    },
+    "sql_seconds": 0.5080617000039638,
+    "strict_delta": 20,
+    "strict_delta_min": 19,
+    "strict_result_minimum": 71,
+    "strict_result_paid": 76,
+    "strict_served_other_text": 1,
+    "surviving_keys": 277,
+    "surviving_results": 105,
+    "surviving_slots": 628,
+    "surviving_texts": 277,
+    "text_minimum": 90,
+    "text_paid": 96,
+    "tiers": {
+      "2": 80
+    },
+    "top_score_tie": 55,
+    "validation_seconds": 0.907709000000068,
+    "verifier_seconds": 1276.101420699997,
+    "winner_changed": 8,
+    "x": 289
+  },
+  "stress": {
+    "answer_changed": 10,
+    "by_database": {
+      "aan_1": {
+        "answer_changed": 2,
+        "competing_results": 4,
+        "competing_texts": 4,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 2,
+        "full_v": 25,
+        "mixed": 3,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 4
+          },
+          "delta_min": {
+            "0": 3,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 4
+          },
+          "strict_delta_min": {
+            "0": 4
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 0,
+        "questions": 4,
+        "result_minimum": 9,
+        "result_paid": 10,
+        "same_result_different_text": 3,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 4,
+        "served_other_text": 0,
+        "sql_seconds": 0.6040982999993503,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 10,
+        "strict_result_paid": 10,
+        "strict_served_other_text": 0,
+        "surviving_keys": 24,
+        "surviving_results": 10,
+        "surviving_slots": 31,
+        "surviving_texts": 24,
+        "text_minimum": 10,
+        "text_paid": 10,
+        "tiers": {
+          "2": 4
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 1.2047612999986086,
+        "verifier_seconds": 64.03777840000112,
+        "winner_changed": 2,
+        "x": 25
+      },
+      "address_1": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 1,
+        "delta_min": 3,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 7,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "1": 1
+          },
+          "delta_min": {
+            "3": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 1,
+        "result_minimum": 2,
+        "result_paid": 4,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 1,
+        "sql_seconds": 0.004178399999091198,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 5,
+        "strict_result_paid": 5,
+        "strict_served_other_text": 0,
+        "surviving_keys": 7,
+        "surviving_results": 3,
+        "surviving_slots": 8,
+        "surviving_texts": 7,
+        "text_minimum": 5,
+        "text_paid": 5,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.007051800000681396,
+        "verifier_seconds": 18.003622799998084,
+        "winner_changed": 1,
+        "x": 7
+      },
+      "advertising_agencies": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 3,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.0009466000001339125,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 3,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 3,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0016133000008267118,
+        "verifier_seconds": 8.03093170000011,
+        "winner_changed": 0,
+        "x": 3
+      },
+      "art_1": {
+        "answer_changed": 1,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 8,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 3,
+        "result_paid": 3,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.003690200000164623,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 3,
+        "strict_result_paid": 3,
+        "strict_served_other_text": 0,
+        "surviving_keys": 8,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 8,
+        "text_minimum": 3,
+        "text_paid": 3,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0052844999986518815,
+        "verifier_seconds": 20.725488599999153,
+        "winner_changed": 1,
+        "x": 8
+      },
+      "bakery_1": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 3,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.0013598000005003996,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 3,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 3,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0016213999992942263,
+        "verifier_seconds": 9.418790800000352,
+        "winner_changed": 0,
+        "x": 3
+      },
+      "bbc_channels": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 7,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.003179700000146113,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 7,
+        "surviving_results": 3,
+        "surviving_slots": 8,
+        "surviving_texts": 7,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.004006299999673502,
+        "verifier_seconds": 19.941234999998414,
+        "winner_changed": 0,
+        "x": 7
+      },
+      "boat_1": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.0012487999993027188,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 5,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.002236400000128924,
+        "verifier_seconds": 14.91425419999996,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "book_1": {
+        "answer_changed": 1,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 6,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 2,
+        "result_paid": 2,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.004572199999529403,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 6,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 6,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.004809100000329636,
+        "verifier_seconds": 18.305455199999415,
+        "winner_changed": 1,
+        "x": 6
+      },
+      "book_press": {
+        "answer_changed": 1,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 10,
+        "mixed": 2,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 3,
+        "result_paid": 3,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.003913799999281764,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 3,
+        "strict_result_paid": 3,
+        "strict_served_other_text": 0,
+        "surviving_keys": 10,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 10,
+        "text_minimum": 3,
+        "text_paid": 3,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.005604099999345635,
+        "verifier_seconds": 25.279910800001744,
+        "winner_changed": 1,
+        "x": 10
+      },
+      "book_review": {
+        "answer_changed": 0,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 11,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 4,
+        "result_paid": 5,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.00459279999950013,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 4,
+        "strict_result_paid": 5,
+        "strict_served_other_text": 0,
+        "surviving_keys": 11,
+        "surviving_results": 6,
+        "surviving_slots": 16,
+        "surviving_texts": 11,
+        "text_minimum": 4,
+        "text_paid": 5,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0066441000003578665,
+        "verifier_seconds": 29.157154399998944,
+        "winner_changed": 0,
+        "x": 11
+      },
+      "car_racing": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 4,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.0013797999999951571,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 4,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 4,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.002524200000152632,
+        "verifier_seconds": 12.113298499999473,
+        "winner_changed": 0,
+        "x": 4
+      },
+      "country_language": {
+        "answer_changed": 2,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 2,
+        "full_v": 14,
+        "mixed": 2,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 1,
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 7,
+        "result_paid": 8,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.006068599999707658,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 8,
+        "strict_result_paid": 8,
+        "strict_served_other_text": 0,
+        "surviving_keys": 14,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 14,
+        "text_minimum": 8,
+        "text_paid": 8,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.008245399999395886,
+        "verifier_seconds": 34.94018260000212,
+        "winner_changed": 2,
+        "x": 14
+      },
+      "cre_Doc_and_collections": {
+        "answer_changed": 0,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 2,
+        "delta_min": 6,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 12,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1,
+            "2": 1
+          },
+          "delta_min": {
+            "0": 1,
+            "6": 1
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 1,
+        "questions": 2,
+        "result_minimum": 2,
+        "result_paid": 7,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.004545400000552036,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 8,
+        "strict_result_paid": 9,
+        "strict_served_other_text": 0,
+        "surviving_keys": 10,
+        "surviving_results": 4,
+        "surviving_slots": 13,
+        "surviving_texts": 10,
+        "text_minimum": 8,
+        "text_paid": 9,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.006924599999820202,
+        "verifier_seconds": 31.386452700001428,
+        "winner_changed": 0,
+        "x": 12
+      },
+      "cre_Students_Information_Systems": {
+        "answer_changed": 1,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 12,
+        "mixed": 2,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 3,
+        "result_paid": 3,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.005863500000941713,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 3,
+        "strict_result_paid": 3,
+        "strict_served_other_text": 0,
+        "surviving_keys": 12,
+        "surviving_results": 7,
+        "surviving_slots": 16,
+        "surviving_texts": 12,
+        "text_minimum": 3,
+        "text_paid": 3,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.00734300000112853,
+        "verifier_seconds": 32.83668580000176,
+        "winner_changed": 1,
+        "x": 12
+      },
+      "e_commerce": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 8,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 4,
+        "result_paid": 5,
+        "same_result_different_text": 0,
+        "same_top_score_all_distinct_keys": 1,
+        "score_split": 0,
+        "served_other_text": 0,
+        "sql_seconds": 0.002575499999238673,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 4,
+        "strict_result_paid": 5,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 5,
+        "surviving_slots": 5,
+        "surviving_texts": 5,
+        "text_minimum": 4,
+        "text_paid": 5,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.003503500000533677,
+        "verifier_seconds": 21.451348300000063,
+        "winner_changed": 0,
+        "x": 8
+      },
+      "headphone_store": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 3,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.001181099999939761,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 3,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 3,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.001828899999964051,
+        "verifier_seconds": 10.510320700001103,
+        "winner_changed": 0,
+        "x": 3
+      },
+      "movie_2": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 2,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 0,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.000761899999815796,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 2,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 2,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.0011663000004773494,
+        "verifier_seconds": 5.017492399999355,
+        "winner_changed": 0,
+        "x": 2
+      },
+      "online_exams": {
+        "answer_changed": 0,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 6,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 2,
+        "result_paid": 2,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.0017722999996294675,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 6,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 6,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0026084999999511638,
+        "verifier_seconds": 19.85927619999984,
+        "winner_changed": 0,
+        "x": 6
+      },
+      "pilot_1": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 4,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.0012671000004047528,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 4,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 4,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.001949200000581186,
+        "verifier_seconds": 10.406167000000096,
+        "winner_changed": 0,
+        "x": 4
+      },
+      "planet_1": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.002496099999461876,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 5,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0034643000008145464,
+        "verifier_seconds": 13.84541469999931,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "real_estate_rentals": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 2,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 0,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.0007300000002032903,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 2,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 2,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.0008732000010240881,
+        "verifier_seconds": 5.702286300000196,
+        "winner_changed": 0,
+        "x": 2
+      },
+      "restaurant_bills": {
+        "answer_changed": 0,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 7,
+        "mixed": 2,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 2,
+        "result_paid": 2,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.0029251999999360123,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 7,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 7,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.0039642000001549604,
+        "verifier_seconds": 17.58498630000122,
+        "winner_changed": 0,
+        "x": 7
+      },
+      "sing_contest": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 3,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.0009042000001500128,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 3,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 3,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.00125449999995908,
+        "verifier_seconds": 7.809763300000668,
+        "winner_changed": 0,
+        "x": 3
+      },
+      "tv_shows": {
+        "answer_changed": 0,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 4,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "0": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 1,
+        "result_paid": 1,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.0012350999995760503,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 1,
+        "strict_result_paid": 1,
+        "strict_served_other_text": 0,
+        "surviving_keys": 4,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 4,
+        "text_minimum": 1,
+        "text_paid": 1,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.001986100000067381,
+        "verifier_seconds": 10.528046400000676,
+        "winner_changed": 0,
+        "x": 4
+      },
+      "university_rank": {
+        "answer_changed": 0,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 0,
+        "full_v": 5,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 2,
+        "result_paid": 2,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.0017170999990412383,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 2,
+        "strict_result_paid": 2,
+        "strict_served_other_text": 0,
+        "surviving_keys": 5,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 5,
+        "text_minimum": 2,
+        "text_paid": 2,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 1,
+        "validation_seconds": 0.0025828000002547924,
+        "verifier_seconds": 12.60246349999943,
+        "winner_changed": 0,
+        "x": 5
+      },
+      "vehicle_driver": {
+        "answer_changed": 1,
+        "competing_results": 2,
+        "competing_texts": 2,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 7,
+        "mixed": 2,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 2
+          },
+          "delta_min": {
+            "0": 2
+          },
+          "strict_delta": {
+            "0": 2
+          },
+          "strict_delta_min": {
+            "0": 2
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 2,
+        "result_minimum": 3,
+        "result_paid": 3,
+        "same_result_different_text": 2,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 2,
+        "served_other_text": 0,
+        "sql_seconds": 0.0029847999994672136,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 3,
+        "strict_result_paid": 3,
+        "strict_served_other_text": 0,
+        "surviving_keys": 7,
+        "surviving_results": 4,
+        "surviving_slots": 16,
+        "surviving_texts": 7,
+        "text_minimum": 3,
+        "text_paid": 3,
+        "tiers": {
+          "2": 2
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.004671899999721063,
+        "verifier_seconds": 18.47903099999985,
+        "winner_changed": 1,
+        "x": 7
+      },
+      "vehicle_rent": {
+        "answer_changed": 1,
+        "competing_results": 1,
+        "competing_texts": 1,
+        "databases": 1,
+        "delta": 0,
+        "delta_min": 1,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 7,
+        "mixed": 1,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 1
+          },
+          "delta_min": {
+            "1": 1
+          },
+          "strict_delta": {
+            "0": 1
+          },
+          "strict_delta_min": {
+            "0": 1
+          }
+        },
+        "positive_min": 1,
+        "positive_online": 0,
+        "questions": 1,
+        "result_minimum": 6,
+        "result_paid": 7,
+        "same_result_different_text": 1,
+        "same_top_score_all_distinct_keys": 0,
+        "score_split": 1,
+        "served_other_text": 0,
+        "sql_seconds": 0.004589499999838154,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 7,
+        "strict_result_paid": 7,
+        "strict_served_other_text": 0,
+        "surviving_keys": 7,
+        "surviving_results": 2,
+        "surviving_slots": 8,
+        "surviving_texts": 7,
+        "text_minimum": 7,
+        "text_paid": 7,
+        "tiers": {
+          "2": 1
+        },
+        "top_score_tie": 0,
+        "validation_seconds": 0.005149600000549981,
+        "verifier_seconds": 17.650932399997146,
+        "winner_changed": 1,
+        "x": 7
+      }
+    },
+    "by_top_tier_pattern": {
+      "different": {
+        "answer_changed": 1,
+        "competing_results": 9,
+        "competing_texts": 9,
+        "databases": 9,
+        "delta": 0,
+        "delta_min": 0,
+        "different_output_winner_in_competitive": 1,
+        "full_v": 28,
+        "mixed": 0,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 9
+          },
+          "delta_min": {
+            "0": 9
+          },
+          "strict_delta": {
+            "0": 9
+          },
+          "strict_delta_min": {
+            "0": 9
+          }
+        },
+        "positive_min": 0,
+        "positive_online": 0,
+        "questions": 9,
+        "result_minimum": 15,
+        "result_paid": 17,
+        "same_result_different_text": 0,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 7,
+        "served_other_text": 0,
+        "sql_seconds": 0.028376499999012594,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 15,
+        "strict_result_paid": 17,
+        "strict_served_other_text": 0,
+        "surviving_keys": 23,
+        "surviving_results": 23,
+        "surviving_slots": 66,
+        "surviving_texts": 23,
+        "text_minimum": 15,
+        "text_paid": 17,
+        "tiers": {
+          "2": 9
+        },
+        "top_score_tie": 2,
+        "validation_seconds": 0.04807590000291384,
+        "verifier_seconds": 73.92474110000057,
+        "winner_changed": 1,
+        "x": 28
+      },
+      "mixed": {
+        "answer_changed": 9,
+        "competing_results": 31,
+        "competing_texts": 31,
+        "databases": 24,
+        "delta": 3,
+        "delta_min": 12,
+        "different_output_winner_in_competitive": 9,
+        "full_v": 162,
+        "mixed": 31,
+        "paired_premium_histogram": {
+          "delta": {
+            "0": 29,
+            "1": 1,
+            "2": 1
+          },
+          "delta_min": {
+            "0": 26,
+            "1": 3,
+            "3": 1,
+            "6": 1
+          },
+          "strict_delta": {
+            "0": 31
+          },
+          "strict_delta_min": {
+            "0": 31
+          }
+        },
+        "positive_min": 5,
+        "positive_online": 2,
+        "questions": 31,
+        "result_minimum": 51,
+        "result_paid": 61,
+        "same_result_different_text": 31,
+        "same_top_score_all_distinct_keys": 2,
+        "score_split": 29,
+        "served_other_text": 1,
+        "sql_seconds": 0.6464012999958868,
+        "strict_delta": 0,
+        "strict_delta_min": 0,
+        "strict_result_minimum": 63,
+        "strict_result_paid": 64,
+        "strict_served_other_text": 0,
+        "surviving_keys": 161,
+        "surviving_results": 69,
+        "surviving_slots": 247,
+        "surviving_texts": 161,
+        "text_minimum": 63,
+        "text_paid": 64,
+        "tiers": {
+          "2": 31
+        },
+        "top_score_tie": 26,
+        "validation_seconds": 1.255596599999535,
+        "verifier_seconds": 436.61402890000045,
+        "winner_changed": 10,
+        "x": 162
+      }
+    },
+    "competing_results": 40,
+    "competing_texts": 40,
+    "databases": 27,
+    "delta": 3,
+    "delta_min": 12,
+    "different_output_winner_in_competitive": 10,
+    "full_v": 190,
+    "intervals": {
+      "delta": [
+        7.5,
+        0.0,
+        20.0
+      ],
+      "delta_min": [
+        30.0,
+        4.878048780487805,
+        65.78947368421052
+      ],
+      "strict_delta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "strict_delta_min": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "mixed": 31,
+    "paired_premium_histogram": {
+      "delta": {
+        "0": 38,
+        "1": 1,
+        "2": 1
+      },
+      "delta_min": {
+        "0": 35,
+        "1": 3,
+        "3": 1,
+        "6": 1
+      },
+      "strict_delta": {
+        "0": 40
+      },
+      "strict_delta_min": {
+        "0": 40
+      }
+    },
+    "positive_min": 5,
+    "positive_online": 2,
+    "questions": 40,
+    "result_minimum": 66,
+    "result_paid": 78,
+    "same_result_different_text": 31,
+    "same_top_score_all_distinct_keys": 4,
+    "score_split": 36,
+    "served_other_text": 1,
+    "sql_seconds": 0.6747777999948994,
+    "strict_delta": 0,
+    "strict_delta_min": 0,
+    "strict_result_minimum": 78,
+    "strict_result_paid": 81,
+    "strict_served_other_text": 0,
+    "surviving_keys": 184,
+    "surviving_results": 92,
+    "surviving_slots": 313,
+    "surviving_texts": 184,
+    "text_minimum": 78,
+    "text_paid": 81,
+    "tiers": {
+      "2": 40
+    },
+    "top_score_tie": 28,
+    "validation_seconds": 1.303672500002449,
+    "verifier_seconds": 510.538770000001,
+    "winner_changed": 11,
+    "x": 190
+  }
+}

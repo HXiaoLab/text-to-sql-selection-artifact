@@ -1,0 +1,17 @@
+{
+  "hardware": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "python": "3.12.10",
+  "transformers": "5.4.0",
+  "sqlite_precision": "BF16",
+  "attention": "sdpa",
+  "startup_sec": 4.324433499998122,
+  "tokenizer_version": "0.22.2",
+  "end_token_ids": [
+    248044,
+    248046
+  ],
+  "padding_id": 248044,
+  "torch_bf16": true
+}

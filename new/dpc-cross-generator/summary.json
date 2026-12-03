@@ -1,0 +1,2594 @@
+{
+  "dpc": {
+    "counts": {
+      "all_failed": 10,
+      "any_fmt_failure": 257,
+      "any_key_repeat": 1552,
+      "any_raw_failure": 257,
+      "any_raw_repeat": 1463,
+      "clock": 1,
+      "form_failed_slots": 418,
+      "gold_any": 1799,
+      "gold_first": 1540,
+      "gold_observed": 2147,
+      "gold_selected": 1601,
+      "later_first_earlier_text": 465,
+      "later_first_in_winning_group": 449,
+      "later_first_key": 465,
+      "later_first_success": 460,
+      "lex_distinct": 7046,
+      "max_votes": 5543,
+      "ordered": 515,
+      "raw_distinct": 7350,
+      "raw_failed_slots": 418,
+      "two_native_classes": 612,
+      "two_success_keys": 1795,
+      "two_success_raw": 1828,
+      "unordered_limit": 8
+    },
+    "databases": 40,
+    "distributions": {
+      "lex_distinct": {
+        "1": 325,
+        "2": 393,
+        "3": 376,
+        "4": 458,
+        "5": 595
+      },
+      "max_votes": {
+        "1": 595,
+        "2": 608,
+        "3": 369,
+        "4": 250,
+        "5": 325
+      },
+      "raw_distinct": {
+        "1": 295,
+        "2": 338,
+        "3": 361,
+        "4": 469,
+        "5": 684
+      }
+    },
+    "endpoints": {
+      "cold_first": {
+        "G": 4727,
+        "R": 4727,
+        "actual_G_different": 0,
+        "actual_G_different_affected": 0,
+        "actual_R_different_slot": 0,
+        "affected": 0,
+        "affected_databases": 0,
+        "affected_earlier_unpaid_form": 0,
+        "affected_later_first_key": 0,
+        "affected_two_competing_results": 0,
+        "bydb": {
+          "aan_1": {
+            "G": 241,
+            "R": 241,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "address_1": {
+            "G": 190,
+            "R": 190,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "advertising_agencies": {
+            "G": 183,
+            "R": 183,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "art_1": {
+            "G": 244,
+            "R": 244,
+            "affected": 0,
+            "extra": 0,
+            "n": 114
+          },
+          "bakery_1": {
+            "G": 260,
+            "R": 260,
+            "affected": 0,
+            "extra": 0,
+            "n": 104
+          },
+          "bbc_channels": {
+            "G": 39,
+            "R": 39,
+            "affected": 0,
+            "extra": 0,
+            "n": 16
+          },
+          "bike_racing": {
+            "G": 31,
+            "R": 31,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "boat_1": {
+            "G": 174,
+            "R": 174,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_1": {
+            "G": 199,
+            "R": 199,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_press": {
+            "G": 97,
+            "R": 97,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "book_review": {
+            "G": 40,
+            "R": 40,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "car_racing": {
+            "G": 102,
+            "R": 102,
+            "affected": 0,
+            "extra": 0,
+            "n": 50
+          },
+          "car_road_race": {
+            "G": 93,
+            "R": 93,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "club_leader": {
+            "G": 28,
+            "R": 28,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "conference": {
+            "G": 99,
+            "R": 99,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "country_language": {
+            "G": 91,
+            "R": 91,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_Workflow": {
+            "G": 59,
+            "R": 59,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_and_collections": {
+            "G": 213,
+            "R": 213,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "cre_Students_Information_Systems": {
+            "G": 201,
+            "R": 201,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "customers_and_orders": {
+            "G": 158,
+            "R": 158,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "district_spokesman": {
+            "G": 39,
+            "R": 39,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "e_commerce": {
+            "G": 210,
+            "R": 210,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "government_shift": {
+            "G": 106,
+            "R": 106,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "headphone_store": {
+            "G": 81,
+            "R": 81,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "institution_sports": {
+            "G": 77,
+            "R": 77,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "movie_2": {
+            "G": 98,
+            "R": 98,
+            "affected": 0,
+            "extra": 0,
+            "n": 52
+          },
+          "online_exams": {
+            "G": 63,
+            "R": 63,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "pilot_1": {
+            "G": 166,
+            "R": 166,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "planet_1": {
+            "G": 186,
+            "R": 186,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "real_estate_rentals": {
+            "G": 193,
+            "R": 193,
+            "affected": 0,
+            "extra": 0,
+            "n": 72
+          },
+          "region_building": {
+            "G": 62,
+            "R": 62,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "restaurant_bills": {
+            "G": 55,
+            "R": 55,
+            "affected": 0,
+            "extra": 0,
+            "n": 30
+          },
+          "sing_contest": {
+            "G": 40,
+            "R": 40,
+            "affected": 0,
+            "extra": 0,
+            "n": 20
+          },
+          "soccer_3": {
+            "G": 63,
+            "R": 63,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "tv_shows": {
+            "G": 26,
+            "R": 26,
+            "affected": 0,
+            "extra": 0,
+            "n": 15
+          },
+          "university_rank": {
+            "G": 97,
+            "R": 97,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "vehicle_driver": {
+            "G": 85,
+            "R": 85,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "vehicle_rent": {
+            "G": 75,
+            "R": 75,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "video_game": {
+            "G": 83,
+            "R": 83,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "warehouse_1": {
+            "G": 180,
+            "R": 180,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          }
+        },
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "extra": 0,
+        "hist": {
+          "0": 2147
+        },
+        "per100": 0.0,
+        "prepaid": 0
+      },
+      "cold_freq": {
+        "G": 4542,
+        "R": 4632,
+        "actual_G_different": 82,
+        "actual_G_different_affected": 82,
+        "actual_R_different_slot": 0,
+        "affected": 90,
+        "affected_databases": 33,
+        "affected_earlier_unpaid_form": 90,
+        "affected_later_first_key": 90,
+        "affected_two_competing_results": 13,
+        "bydb": {
+          "aan_1": {
+            "G": 237,
+            "R": 240,
+            "affected": 3,
+            "extra": 3,
+            "n": 90
+          },
+          "address_1": {
+            "G": 183,
+            "R": 186,
+            "affected": 3,
+            "extra": 3,
+            "n": 80
+          },
+          "advertising_agencies": {
+            "G": 177,
+            "R": 179,
+            "affected": 2,
+            "extra": 2,
+            "n": 90
+          },
+          "art_1": {
+            "G": 228,
+            "R": 233,
+            "affected": 5,
+            "extra": 5,
+            "n": 114
+          },
+          "bakery_1": {
+            "G": 254,
+            "R": 257,
+            "affected": 3,
+            "extra": 3,
+            "n": 104
+          },
+          "bbc_channels": {
+            "G": 37,
+            "R": 39,
+            "affected": 2,
+            "extra": 2,
+            "n": 16
+          },
+          "bike_racing": {
+            "G": 31,
+            "R": 31,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "boat_1": {
+            "G": 165,
+            "R": 170,
+            "affected": 5,
+            "extra": 5,
+            "n": 78
+          },
+          "book_1": {
+            "G": 193,
+            "R": 197,
+            "affected": 4,
+            "extra": 4,
+            "n": 78
+          },
+          "book_press": {
+            "G": 99,
+            "R": 99,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "book_review": {
+            "G": 38,
+            "R": 40,
+            "affected": 2,
+            "extra": 2,
+            "n": 21
+          },
+          "car_racing": {
+            "G": 93,
+            "R": 98,
+            "affected": 5,
+            "extra": 5,
+            "n": 50
+          },
+          "car_road_race": {
+            "G": 85,
+            "R": 87,
+            "affected": 2,
+            "extra": 2,
+            "n": 44
+          },
+          "club_leader": {
+            "G": 27,
+            "R": 28,
+            "affected": 1,
+            "extra": 1,
+            "n": 17
+          },
+          "conference": {
+            "G": 92,
+            "R": 96,
+            "affected": 4,
+            "extra": 4,
+            "n": 44
+          },
+          "country_language": {
+            "G": 85,
+            "R": 86,
+            "affected": 1,
+            "extra": 1,
+            "n": 40
+          },
+          "cre_Doc_Workflow": {
+            "G": 56,
+            "R": 58,
+            "affected": 2,
+            "extra": 2,
+            "n": 40
+          },
+          "cre_Doc_and_collections": {
+            "G": 211,
+            "R": 212,
+            "affected": 1,
+            "extra": 1,
+            "n": 80
+          },
+          "cre_Students_Information_Systems": {
+            "G": 194,
+            "R": 197,
+            "affected": 3,
+            "extra": 3,
+            "n": 76
+          },
+          "customers_and_orders": {
+            "G": 144,
+            "R": 153,
+            "affected": 9,
+            "extra": 9,
+            "n": 82
+          },
+          "district_spokesman": {
+            "G": 37,
+            "R": 38,
+            "affected": 1,
+            "extra": 1,
+            "n": 21
+          },
+          "e_commerce": {
+            "G": 204,
+            "R": 205,
+            "affected": 1,
+            "extra": 1,
+            "n": 80
+          },
+          "government_shift": {
+            "G": 103,
+            "R": 104,
+            "affected": 1,
+            "extra": 1,
+            "n": 40
+          },
+          "headphone_store": {
+            "G": 79,
+            "R": 79,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "institution_sports": {
+            "G": 74,
+            "R": 76,
+            "affected": 2,
+            "extra": 2,
+            "n": 40
+          },
+          "movie_2": {
+            "G": 95,
+            "R": 97,
+            "affected": 2,
+            "extra": 2,
+            "n": 52
+          },
+          "online_exams": {
+            "G": 59,
+            "R": 61,
+            "affected": 2,
+            "extra": 2,
+            "n": 40
+          },
+          "pilot_1": {
+            "G": 155,
+            "R": 159,
+            "affected": 4,
+            "extra": 4,
+            "n": 82
+          },
+          "planet_1": {
+            "G": 181,
+            "R": 182,
+            "affected": 1,
+            "extra": 1,
+            "n": 76
+          },
+          "real_estate_rentals": {
+            "G": 192,
+            "R": 192,
+            "affected": 0,
+            "extra": 0,
+            "n": 72
+          },
+          "region_building": {
+            "G": 58,
+            "R": 60,
+            "affected": 2,
+            "extra": 2,
+            "n": 40
+          },
+          "restaurant_bills": {
+            "G": 50,
+            "R": 52,
+            "affected": 2,
+            "extra": 2,
+            "n": 30
+          },
+          "sing_contest": {
+            "G": 38,
+            "R": 40,
+            "affected": 2,
+            "extra": 2,
+            "n": 20
+          },
+          "soccer_3": {
+            "G": 56,
+            "R": 61,
+            "affected": 5,
+            "extra": 5,
+            "n": 40
+          },
+          "tv_shows": {
+            "G": 27,
+            "R": 27,
+            "affected": 0,
+            "extra": 0,
+            "n": 15
+          },
+          "university_rank": {
+            "G": 95,
+            "R": 96,
+            "affected": 1,
+            "extra": 1,
+            "n": 44
+          },
+          "vehicle_driver": {
+            "G": 81,
+            "R": 84,
+            "affected": 3,
+            "extra": 3,
+            "n": 42
+          },
+          "vehicle_rent": {
+            "G": 74,
+            "R": 74,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "video_game": {
+            "G": 82,
+            "R": 82,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "warehouse_1": {
+            "G": 173,
+            "R": 177,
+            "affected": 4,
+            "extra": 4,
+            "n": 78
+          }
+        },
+        "ci95": [
+          3.2778185371823203,
+          5.197367000078492
+        ],
+        "extra": 90,
+        "hist": {
+          "0": 2057,
+          "1": 90
+        },
+        "per100": 4.191895668374476,
+        "prepaid": 0
+      },
+      "first_first": {
+        "G": 2580,
+        "R": 2580,
+        "actual_G_different": 0,
+        "actual_G_different_affected": 0,
+        "actual_R_different_slot": 0,
+        "affected": 0,
+        "affected_databases": 0,
+        "affected_earlier_unpaid_form": 0,
+        "affected_later_first_key": 0,
+        "affected_two_competing_results": 0,
+        "bydb": {
+          "aan_1": {
+            "G": 151,
+            "R": 151,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "address_1": {
+            "G": 110,
+            "R": 110,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "advertising_agencies": {
+            "G": 93,
+            "R": 93,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "art_1": {
+            "G": 130,
+            "R": 130,
+            "affected": 0,
+            "extra": 0,
+            "n": 114
+          },
+          "bakery_1": {
+            "G": 156,
+            "R": 156,
+            "affected": 0,
+            "extra": 0,
+            "n": 104
+          },
+          "bbc_channels": {
+            "G": 23,
+            "R": 23,
+            "affected": 0,
+            "extra": 0,
+            "n": 16
+          },
+          "bike_racing": {
+            "G": 14,
+            "R": 14,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "boat_1": {
+            "G": 96,
+            "R": 96,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_1": {
+            "G": 121,
+            "R": 121,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_press": {
+            "G": 53,
+            "R": 53,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "book_review": {
+            "G": 19,
+            "R": 19,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "car_racing": {
+            "G": 52,
+            "R": 52,
+            "affected": 0,
+            "extra": 0,
+            "n": 50
+          },
+          "car_road_race": {
+            "G": 49,
+            "R": 49,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "club_leader": {
+            "G": 11,
+            "R": 11,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "conference": {
+            "G": 55,
+            "R": 55,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "country_language": {
+            "G": 51,
+            "R": 51,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_Workflow": {
+            "G": 19,
+            "R": 19,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_and_collections": {
+            "G": 133,
+            "R": 133,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "cre_Students_Information_Systems": {
+            "G": 125,
+            "R": 125,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "customers_and_orders": {
+            "G": 76,
+            "R": 76,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "district_spokesman": {
+            "G": 18,
+            "R": 18,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "e_commerce": {
+            "G": 130,
+            "R": 130,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "government_shift": {
+            "G": 66,
+            "R": 66,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "headphone_store": {
+            "G": 37,
+            "R": 37,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "institution_sports": {
+            "G": 37,
+            "R": 37,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "movie_2": {
+            "G": 46,
+            "R": 46,
+            "affected": 0,
+            "extra": 0,
+            "n": 52
+          },
+          "online_exams": {
+            "G": 23,
+            "R": 23,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "pilot_1": {
+            "G": 84,
+            "R": 84,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "planet_1": {
+            "G": 110,
+            "R": 110,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "real_estate_rentals": {
+            "G": 121,
+            "R": 121,
+            "affected": 0,
+            "extra": 0,
+            "n": 72
+          },
+          "region_building": {
+            "G": 22,
+            "R": 22,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "restaurant_bills": {
+            "G": 25,
+            "R": 25,
+            "affected": 0,
+            "extra": 0,
+            "n": 30
+          },
+          "sing_contest": {
+            "G": 20,
+            "R": 20,
+            "affected": 0,
+            "extra": 0,
+            "n": 20
+          },
+          "soccer_3": {
+            "G": 23,
+            "R": 23,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "tv_shows": {
+            "G": 11,
+            "R": 11,
+            "affected": 0,
+            "extra": 0,
+            "n": 15
+          },
+          "university_rank": {
+            "G": 53,
+            "R": 53,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "vehicle_driver": {
+            "G": 43,
+            "R": 43,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "vehicle_rent": {
+            "G": 31,
+            "R": 31,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "video_game": {
+            "G": 41,
+            "R": 41,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "warehouse_1": {
+            "G": 102,
+            "R": 102,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          }
+        },
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "extra": 0,
+        "hist": {
+          "0": 2147
+        },
+        "per100": 0.0,
+        "prepaid": 2147
+      },
+      "first_freq": {
+        "G": 2467,
+        "R": 2467,
+        "actual_G_different": 0,
+        "actual_G_different_affected": 0,
+        "actual_R_different_slot": 0,
+        "affected": 0,
+        "affected_databases": 0,
+        "affected_earlier_unpaid_form": 0,
+        "affected_later_first_key": 0,
+        "affected_two_competing_results": 0,
+        "bydb": {
+          "aan_1": {
+            "G": 148,
+            "R": 148,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "address_1": {
+            "G": 106,
+            "R": 106,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "advertising_agencies": {
+            "G": 88,
+            "R": 88,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "art_1": {
+            "G": 119,
+            "R": 119,
+            "affected": 0,
+            "extra": 0,
+            "n": 114
+          },
+          "bakery_1": {
+            "G": 151,
+            "R": 151,
+            "affected": 0,
+            "extra": 0,
+            "n": 104
+          },
+          "bbc_channels": {
+            "G": 23,
+            "R": 23,
+            "affected": 0,
+            "extra": 0,
+            "n": 16
+          },
+          "bike_racing": {
+            "G": 14,
+            "R": 14,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "boat_1": {
+            "G": 90,
+            "R": 90,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_1": {
+            "G": 118,
+            "R": 118,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_press": {
+            "G": 54,
+            "R": 54,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "book_review": {
+            "G": 19,
+            "R": 19,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "car_racing": {
+            "G": 48,
+            "R": 48,
+            "affected": 0,
+            "extra": 0,
+            "n": 50
+          },
+          "car_road_race": {
+            "G": 42,
+            "R": 42,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "club_leader": {
+            "G": 11,
+            "R": 11,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "conference": {
+            "G": 52,
+            "R": 52,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "country_language": {
+            "G": 46,
+            "R": 46,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_Workflow": {
+            "G": 18,
+            "R": 18,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_and_collections": {
+            "G": 132,
+            "R": 132,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "cre_Students_Information_Systems": {
+            "G": 121,
+            "R": 121,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "customers_and_orders": {
+            "G": 70,
+            "R": 70,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "district_spokesman": {
+            "G": 17,
+            "R": 17,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "e_commerce": {
+            "G": 124,
+            "R": 124,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "government_shift": {
+            "G": 64,
+            "R": 64,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "headphone_store": {
+            "G": 36,
+            "R": 36,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "institution_sports": {
+            "G": 35,
+            "R": 35,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "movie_2": {
+            "G": 44,
+            "R": 44,
+            "affected": 0,
+            "extra": 0,
+            "n": 52
+          },
+          "online_exams": {
+            "G": 21,
+            "R": 21,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "pilot_1": {
+            "G": 76,
+            "R": 76,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "planet_1": {
+            "G": 106,
+            "R": 106,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "real_estate_rentals": {
+            "G": 120,
+            "R": 120,
+            "affected": 0,
+            "extra": 0,
+            "n": 72
+          },
+          "region_building": {
+            "G": 19,
+            "R": 19,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "restaurant_bills": {
+            "G": 23,
+            "R": 23,
+            "affected": 0,
+            "extra": 0,
+            "n": 30
+          },
+          "sing_contest": {
+            "G": 20,
+            "R": 20,
+            "affected": 0,
+            "extra": 0,
+            "n": 20
+          },
+          "soccer_3": {
+            "G": 21,
+            "R": 21,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "tv_shows": {
+            "G": 11,
+            "R": 11,
+            "affected": 0,
+            "extra": 0,
+            "n": 15
+          },
+          "university_rank": {
+            "G": 51,
+            "R": 51,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "vehicle_driver": {
+            "G": 42,
+            "R": 42,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "vehicle_rent": {
+            "G": 29,
+            "R": 29,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "video_game": {
+            "G": 40,
+            "R": 40,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "warehouse_1": {
+            "G": 98,
+            "R": 98,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          }
+        },
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "extra": 0,
+        "hist": {
+          "0": 2147
+        },
+        "per100": 0.0,
+        "prepaid": 2147
+      }
+    },
+    "n": 2147
+  },
+  "dpc_minus_omni": {
+    "cold_first": {
+      "both": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "equal": 2147,
+      "only_dpc": 0,
+      "only_omni": 0,
+      "per100": 0.0
+    },
+    "cold_freq": {
+      "both": 10,
+      "ci95": [
+        -0.9182344974569807,
+        1.6900144943474624
+      ],
+      "equal": 1995,
+      "only_dpc": 80,
+      "only_omni": 72,
+      "per100": 0.3260363297624592
+    },
+    "first_first": {
+      "both": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "equal": 2147,
+      "only_dpc": 0,
+      "only_omni": 0,
+      "per100": 0.0
+    },
+    "first_freq": {
+      "both": 0,
+      "ci95": [
+        -0.1488095238095238,
+        0.0
+      ],
+      "equal": 2146,
+      "only_dpc": 0,
+      "only_omni": 1,
+      "per100": -0.04657661853749418
+    }
+  },
+  "omni": {
+    "counts": {
+      "all_failed": 0,
+      "any_fmt_failure": 65,
+      "any_key_repeat": 1926,
+      "any_raw_failure": 65,
+      "any_raw_repeat": 1772,
+      "clock": 0,
+      "form_failed_slots": 79,
+      "gold_any": 1910,
+      "gold_first": 1757,
+      "gold_observed": 2147,
+      "gold_selected": 1774,
+      "later_first_earlier_text": 453,
+      "later_first_in_winning_group": 446,
+      "later_first_key": 453,
+      "later_first_success": 452,
+      "lex_distinct": 5234,
+      "max_votes": 7305,
+      "ordered": 512,
+      "raw_distinct": 6176,
+      "raw_failed_slots": 79,
+      "two_native_classes": 372,
+      "two_success_keys": 1445,
+      "two_success_raw": 1736,
+      "unordered_limit": 5
+    },
+    "databases": 40,
+    "distributions": {
+      "lex_distinct": {
+        "1": 692,
+        "2": 576,
+        "3": 347,
+        "4": 311,
+        "5": 221
+      },
+      "max_votes": {
+        "1": 221,
+        "2": 436,
+        "3": 440,
+        "4": 358,
+        "5": 692
+      },
+      "raw_distinct": {
+        "1": 409,
+        "2": 567,
+        "3": 426,
+        "4": 370,
+        "5": 375
+      }
+    },
+    "endpoints": {
+      "cold_first": {
+        "G": 3563,
+        "R": 3563,
+        "actual_G_different": 0,
+        "actual_G_different_affected": 0,
+        "actual_R_different_slot": 0,
+        "affected": 0,
+        "affected_databases": 0,
+        "affected_earlier_unpaid_form": 0,
+        "affected_later_first_key": 0,
+        "affected_two_competing_results": 0,
+        "bydb": {
+          "aan_1": {
+            "G": 202,
+            "R": 202,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "address_1": {
+            "G": 145,
+            "R": 145,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "advertising_agencies": {
+            "G": 141,
+            "R": 141,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "art_1": {
+            "G": 191,
+            "R": 191,
+            "affected": 0,
+            "extra": 0,
+            "n": 114
+          },
+          "bakery_1": {
+            "G": 191,
+            "R": 191,
+            "affected": 0,
+            "extra": 0,
+            "n": 104
+          },
+          "bbc_channels": {
+            "G": 22,
+            "R": 22,
+            "affected": 0,
+            "extra": 0,
+            "n": 16
+          },
+          "bike_racing": {
+            "G": 28,
+            "R": 28,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "boat_1": {
+            "G": 125,
+            "R": 125,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_1": {
+            "G": 146,
+            "R": 146,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_press": {
+            "G": 74,
+            "R": 74,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "book_review": {
+            "G": 26,
+            "R": 26,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "car_racing": {
+            "G": 80,
+            "R": 80,
+            "affected": 0,
+            "extra": 0,
+            "n": 50
+          },
+          "car_road_race": {
+            "G": 71,
+            "R": 71,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "club_leader": {
+            "G": 22,
+            "R": 22,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "conference": {
+            "G": 80,
+            "R": 80,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "country_language": {
+            "G": 73,
+            "R": 73,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_Workflow": {
+            "G": 53,
+            "R": 53,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_and_collections": {
+            "G": 153,
+            "R": 153,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "cre_Students_Information_Systems": {
+            "G": 128,
+            "R": 128,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "customers_and_orders": {
+            "G": 106,
+            "R": 106,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "district_spokesman": {
+            "G": 33,
+            "R": 33,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "e_commerce": {
+            "G": 148,
+            "R": 148,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "government_shift": {
+            "G": 79,
+            "R": 79,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "headphone_store": {
+            "G": 70,
+            "R": 70,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "institution_sports": {
+            "G": 62,
+            "R": 62,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "movie_2": {
+            "G": 66,
+            "R": 66,
+            "affected": 0,
+            "extra": 0,
+            "n": 52
+          },
+          "online_exams": {
+            "G": 51,
+            "R": 51,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "pilot_1": {
+            "G": 122,
+            "R": 122,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "planet_1": {
+            "G": 153,
+            "R": 153,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "real_estate_rentals": {
+            "G": 142,
+            "R": 142,
+            "affected": 0,
+            "extra": 0,
+            "n": 72
+          },
+          "region_building": {
+            "G": 44,
+            "R": 44,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "restaurant_bills": {
+            "G": 39,
+            "R": 39,
+            "affected": 0,
+            "extra": 0,
+            "n": 30
+          },
+          "sing_contest": {
+            "G": 37,
+            "R": 37,
+            "affected": 0,
+            "extra": 0,
+            "n": 20
+          },
+          "soccer_3": {
+            "G": 46,
+            "R": 46,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "tv_shows": {
+            "G": 23,
+            "R": 23,
+            "affected": 0,
+            "extra": 0,
+            "n": 15
+          },
+          "university_rank": {
+            "G": 61,
+            "R": 61,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "vehicle_driver": {
+            "G": 65,
+            "R": 65,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "vehicle_rent": {
+            "G": 66,
+            "R": 66,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "video_game": {
+            "G": 62,
+            "R": 62,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "warehouse_1": {
+            "G": 137,
+            "R": 137,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          }
+        },
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "extra": 0,
+        "hist": {
+          "0": 2147
+        },
+        "per100": 0.0,
+        "prepaid": 0
+      },
+      "cold_freq": {
+        "G": 3389,
+        "R": 3472,
+        "actual_G_different": 77,
+        "actual_G_different_affected": 77,
+        "actual_R_different_slot": 0,
+        "affected": 82,
+        "affected_databases": 33,
+        "affected_earlier_unpaid_form": 82,
+        "affected_later_first_key": 82,
+        "affected_two_competing_results": 8,
+        "bydb": {
+          "aan_1": {
+            "G": 197,
+            "R": 198,
+            "affected": 1,
+            "extra": 1,
+            "n": 90
+          },
+          "address_1": {
+            "G": 142,
+            "R": 144,
+            "affected": 2,
+            "extra": 2,
+            "n": 80
+          },
+          "advertising_agencies": {
+            "G": 135,
+            "R": 137,
+            "affected": 2,
+            "extra": 2,
+            "n": 90
+          },
+          "art_1": {
+            "G": 181,
+            "R": 187,
+            "affected": 6,
+            "extra": 6,
+            "n": 114
+          },
+          "bakery_1": {
+            "G": 178,
+            "R": 182,
+            "affected": 4,
+            "extra": 4,
+            "n": 104
+          },
+          "bbc_channels": {
+            "G": 20,
+            "R": 20,
+            "affected": 0,
+            "extra": 0,
+            "n": 16
+          },
+          "bike_racing": {
+            "G": 24,
+            "R": 26,
+            "affected": 2,
+            "extra": 2,
+            "n": 17
+          },
+          "boat_1": {
+            "G": 120,
+            "R": 120,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_1": {
+            "G": 138,
+            "R": 142,
+            "affected": 4,
+            "extra": 4,
+            "n": 78
+          },
+          "book_press": {
+            "G": 72,
+            "R": 73,
+            "affected": 1,
+            "extra": 1,
+            "n": 44
+          },
+          "book_review": {
+            "G": 26,
+            "R": 27,
+            "affected": 1,
+            "extra": 1,
+            "n": 21
+          },
+          "car_racing": {
+            "G": 76,
+            "R": 79,
+            "affected": 3,
+            "extra": 3,
+            "n": 50
+          },
+          "car_road_race": {
+            "G": 67,
+            "R": 68,
+            "affected": 1,
+            "extra": 1,
+            "n": 44
+          },
+          "club_leader": {
+            "G": 23,
+            "R": 23,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "conference": {
+            "G": 76,
+            "R": 79,
+            "affected": 3,
+            "extra": 3,
+            "n": 44
+          },
+          "country_language": {
+            "G": 70,
+            "R": 72,
+            "affected": 2,
+            "extra": 2,
+            "n": 40
+          },
+          "cre_Doc_Workflow": {
+            "G": 48,
+            "R": 53,
+            "affected": 5,
+            "extra": 5,
+            "n": 40
+          },
+          "cre_Doc_and_collections": {
+            "G": 141,
+            "R": 146,
+            "affected": 4,
+            "extra": 5,
+            "n": 80
+          },
+          "cre_Students_Information_Systems": {
+            "G": 123,
+            "R": 128,
+            "affected": 5,
+            "extra": 5,
+            "n": 76
+          },
+          "customers_and_orders": {
+            "G": 101,
+            "R": 102,
+            "affected": 1,
+            "extra": 1,
+            "n": 82
+          },
+          "district_spokesman": {
+            "G": 31,
+            "R": 32,
+            "affected": 1,
+            "extra": 1,
+            "n": 21
+          },
+          "e_commerce": {
+            "G": 145,
+            "R": 146,
+            "affected": 1,
+            "extra": 1,
+            "n": 80
+          },
+          "government_shift": {
+            "G": 72,
+            "R": 74,
+            "affected": 2,
+            "extra": 2,
+            "n": 40
+          },
+          "headphone_store": {
+            "G": 64,
+            "R": 66,
+            "affected": 2,
+            "extra": 2,
+            "n": 44
+          },
+          "institution_sports": {
+            "G": 59,
+            "R": 61,
+            "affected": 2,
+            "extra": 2,
+            "n": 40
+          },
+          "movie_2": {
+            "G": 65,
+            "R": 67,
+            "affected": 2,
+            "extra": 2,
+            "n": 52
+          },
+          "online_exams": {
+            "G": 49,
+            "R": 50,
+            "affected": 1,
+            "extra": 1,
+            "n": 40
+          },
+          "pilot_1": {
+            "G": 113,
+            "R": 121,
+            "affected": 8,
+            "extra": 8,
+            "n": 82
+          },
+          "planet_1": {
+            "G": 146,
+            "R": 147,
+            "affected": 1,
+            "extra": 1,
+            "n": 76
+          },
+          "real_estate_rentals": {
+            "G": 135,
+            "R": 137,
+            "affected": 2,
+            "extra": 2,
+            "n": 72
+          },
+          "region_building": {
+            "G": 43,
+            "R": 44,
+            "affected": 1,
+            "extra": 1,
+            "n": 40
+          },
+          "restaurant_bills": {
+            "G": 38,
+            "R": 38,
+            "affected": 0,
+            "extra": 0,
+            "n": 30
+          },
+          "sing_contest": {
+            "G": 35,
+            "R": 36,
+            "affected": 1,
+            "extra": 1,
+            "n": 20
+          },
+          "soccer_3": {
+            "G": 46,
+            "R": 46,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "tv_shows": {
+            "G": 22,
+            "R": 22,
+            "affected": 0,
+            "extra": 0,
+            "n": 15
+          },
+          "university_rank": {
+            "G": 56,
+            "R": 58,
+            "affected": 2,
+            "extra": 2,
+            "n": 44
+          },
+          "vehicle_driver": {
+            "G": 61,
+            "R": 64,
+            "affected": 3,
+            "extra": 3,
+            "n": 42
+          },
+          "vehicle_rent": {
+            "G": 64,
+            "R": 65,
+            "affected": 1,
+            "extra": 1,
+            "n": 44
+          },
+          "video_game": {
+            "G": 61,
+            "R": 61,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "warehouse_1": {
+            "G": 126,
+            "R": 131,
+            "affected": 5,
+            "extra": 5,
+            "n": 78
+          }
+        },
+        "ci95": [
+          2.9843594462578418,
+          4.8128453191914256
+        ],
+        "extra": 83,
+        "hist": {
+          "0": 2065,
+          "1": 81,
+          "2": 1
+        },
+        "per100": 3.8658593386120166,
+        "prepaid": 0
+      },
+      "first_first": {
+        "G": 1416,
+        "R": 1416,
+        "actual_G_different": 0,
+        "actual_G_different_affected": 0,
+        "actual_R_different_slot": 0,
+        "affected": 0,
+        "affected_databases": 0,
+        "affected_earlier_unpaid_form": 0,
+        "affected_later_first_key": 0,
+        "affected_two_competing_results": 0,
+        "bydb": {
+          "aan_1": {
+            "G": 112,
+            "R": 112,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "address_1": {
+            "G": 65,
+            "R": 65,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "advertising_agencies": {
+            "G": 51,
+            "R": 51,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "art_1": {
+            "G": 77,
+            "R": 77,
+            "affected": 0,
+            "extra": 0,
+            "n": 114
+          },
+          "bakery_1": {
+            "G": 87,
+            "R": 87,
+            "affected": 0,
+            "extra": 0,
+            "n": 104
+          },
+          "bbc_channels": {
+            "G": 6,
+            "R": 6,
+            "affected": 0,
+            "extra": 0,
+            "n": 16
+          },
+          "bike_racing": {
+            "G": 11,
+            "R": 11,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "boat_1": {
+            "G": 47,
+            "R": 47,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_1": {
+            "G": 68,
+            "R": 68,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_press": {
+            "G": 30,
+            "R": 30,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "book_review": {
+            "G": 5,
+            "R": 5,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "car_racing": {
+            "G": 30,
+            "R": 30,
+            "affected": 0,
+            "extra": 0,
+            "n": 50
+          },
+          "car_road_race": {
+            "G": 27,
+            "R": 27,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "club_leader": {
+            "G": 5,
+            "R": 5,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "conference": {
+            "G": 36,
+            "R": 36,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "country_language": {
+            "G": 33,
+            "R": 33,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_Workflow": {
+            "G": 13,
+            "R": 13,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_and_collections": {
+            "G": 73,
+            "R": 73,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "cre_Students_Information_Systems": {
+            "G": 52,
+            "R": 52,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "customers_and_orders": {
+            "G": 24,
+            "R": 24,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "district_spokesman": {
+            "G": 12,
+            "R": 12,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "e_commerce": {
+            "G": 68,
+            "R": 68,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "government_shift": {
+            "G": 39,
+            "R": 39,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "headphone_store": {
+            "G": 26,
+            "R": 26,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "institution_sports": {
+            "G": 22,
+            "R": 22,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "movie_2": {
+            "G": 14,
+            "R": 14,
+            "affected": 0,
+            "extra": 0,
+            "n": 52
+          },
+          "online_exams": {
+            "G": 11,
+            "R": 11,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "pilot_1": {
+            "G": 40,
+            "R": 40,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "planet_1": {
+            "G": 77,
+            "R": 77,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "real_estate_rentals": {
+            "G": 70,
+            "R": 70,
+            "affected": 0,
+            "extra": 0,
+            "n": 72
+          },
+          "region_building": {
+            "G": 4,
+            "R": 4,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "restaurant_bills": {
+            "G": 9,
+            "R": 9,
+            "affected": 0,
+            "extra": 0,
+            "n": 30
+          },
+          "sing_contest": {
+            "G": 17,
+            "R": 17,
+            "affected": 0,
+            "extra": 0,
+            "n": 20
+          },
+          "soccer_3": {
+            "G": 6,
+            "R": 6,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "tv_shows": {
+            "G": 8,
+            "R": 8,
+            "affected": 0,
+            "extra": 0,
+            "n": 15
+          },
+          "university_rank": {
+            "G": 17,
+            "R": 17,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "vehicle_driver": {
+            "G": 23,
+            "R": 23,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "vehicle_rent": {
+            "G": 22,
+            "R": 22,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "video_game": {
+            "G": 20,
+            "R": 20,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "warehouse_1": {
+            "G": 59,
+            "R": 59,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          }
+        },
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "extra": 0,
+        "hist": {
+          "0": 2147
+        },
+        "per100": 0.0,
+        "prepaid": 2147
+      },
+      "first_freq": {
+        "G": 1309,
+        "R": 1310,
+        "actual_G_different": 0,
+        "actual_G_different_affected": 0,
+        "actual_R_different_slot": 0,
+        "affected": 1,
+        "affected_databases": 1,
+        "affected_earlier_unpaid_form": 1,
+        "affected_later_first_key": 1,
+        "affected_two_competing_results": 1,
+        "bydb": {
+          "aan_1": {
+            "G": 108,
+            "R": 108,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "address_1": {
+            "G": 63,
+            "R": 63,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "advertising_agencies": {
+            "G": 47,
+            "R": 47,
+            "affected": 0,
+            "extra": 0,
+            "n": 90
+          },
+          "art_1": {
+            "G": 73,
+            "R": 73,
+            "affected": 0,
+            "extra": 0,
+            "n": 114
+          },
+          "bakery_1": {
+            "G": 78,
+            "R": 78,
+            "affected": 0,
+            "extra": 0,
+            "n": 104
+          },
+          "bbc_channels": {
+            "G": 4,
+            "R": 4,
+            "affected": 0,
+            "extra": 0,
+            "n": 16
+          },
+          "bike_racing": {
+            "G": 9,
+            "R": 9,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "boat_1": {
+            "G": 42,
+            "R": 42,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_1": {
+            "G": 63,
+            "R": 63,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          },
+          "book_press": {
+            "G": 29,
+            "R": 29,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "book_review": {
+            "G": 5,
+            "R": 5,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "car_racing": {
+            "G": 29,
+            "R": 29,
+            "affected": 0,
+            "extra": 0,
+            "n": 50
+          },
+          "car_road_race": {
+            "G": 24,
+            "R": 24,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "club_leader": {
+            "G": 5,
+            "R": 5,
+            "affected": 0,
+            "extra": 0,
+            "n": 17
+          },
+          "conference": {
+            "G": 34,
+            "R": 34,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "country_language": {
+            "G": 32,
+            "R": 32,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_Workflow": {
+            "G": 12,
+            "R": 12,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "cre_Doc_and_collections": {
+            "G": 65,
+            "R": 66,
+            "affected": 1,
+            "extra": 1,
+            "n": 80
+          },
+          "cre_Students_Information_Systems": {
+            "G": 51,
+            "R": 51,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "customers_and_orders": {
+            "G": 20,
+            "R": 20,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "district_spokesman": {
+            "G": 11,
+            "R": 11,
+            "affected": 0,
+            "extra": 0,
+            "n": 21
+          },
+          "e_commerce": {
+            "G": 66,
+            "R": 66,
+            "affected": 0,
+            "extra": 0,
+            "n": 80
+          },
+          "government_shift": {
+            "G": 34,
+            "R": 34,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "headphone_store": {
+            "G": 22,
+            "R": 22,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "institution_sports": {
+            "G": 20,
+            "R": 20,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "movie_2": {
+            "G": 14,
+            "R": 14,
+            "affected": 0,
+            "extra": 0,
+            "n": 52
+          },
+          "online_exams": {
+            "G": 10,
+            "R": 10,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "pilot_1": {
+            "G": 36,
+            "R": 36,
+            "affected": 0,
+            "extra": 0,
+            "n": 82
+          },
+          "planet_1": {
+            "G": 70,
+            "R": 70,
+            "affected": 0,
+            "extra": 0,
+            "n": 76
+          },
+          "real_estate_rentals": {
+            "G": 65,
+            "R": 65,
+            "affected": 0,
+            "extra": 0,
+            "n": 72
+          },
+          "region_building": {
+            "G": 4,
+            "R": 4,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "restaurant_bills": {
+            "G": 8,
+            "R": 8,
+            "affected": 0,
+            "extra": 0,
+            "n": 30
+          },
+          "sing_contest": {
+            "G": 16,
+            "R": 16,
+            "affected": 0,
+            "extra": 0,
+            "n": 20
+          },
+          "soccer_3": {
+            "G": 6,
+            "R": 6,
+            "affected": 0,
+            "extra": 0,
+            "n": 40
+          },
+          "tv_shows": {
+            "G": 7,
+            "R": 7,
+            "affected": 0,
+            "extra": 0,
+            "n": 15
+          },
+          "university_rank": {
+            "G": 14,
+            "R": 14,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "vehicle_driver": {
+            "G": 21,
+            "R": 21,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "vehicle_rent": {
+            "G": 21,
+            "R": 21,
+            "affected": 0,
+            "extra": 0,
+            "n": 44
+          },
+          "video_game": {
+            "G": 19,
+            "R": 19,
+            "affected": 0,
+            "extra": 0,
+            "n": 42
+          },
+          "warehouse_1": {
+            "G": 52,
+            "R": 52,
+            "affected": 0,
+            "extra": 0,
+            "n": 78
+          }
+        },
+        "ci95": [
+          0.0,
+          0.1488095238095238
+        ],
+        "extra": 1,
+        "hist": {
+          "0": 2146,
+          "1": 1
+        },
+        "per100": 0.04657661853749418,
+        "prepaid": 2147
+      }
+    },
+    "n": 2147
+  }
+}

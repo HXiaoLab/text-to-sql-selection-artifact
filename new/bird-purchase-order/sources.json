@@ -1,0 +1,75 @@
+{
+  "files": {
+    "dev.json": "630272f2b1c44d8cef2c3b246f623355cf0bbc1e832c81061df895530dfc2f06",
+    "dev_tables.json": "35e7f73f2bc3a3bc4def9466215f7617ff8b37e9b2837f03539a42c9e9c69d97",
+    "preds.json": "764b6847d49be797018dc8ed737bcd24c92502a8ece8f572fe1249531614588e"
+  },
+  "images": {
+    "california_schools": {
+      "bytes": 11116544,
+      "crc32": "3c14892d",
+      "member": "data/bird/dev_20240627/dev_databases/california_schools/california_schools.sqlite",
+      "sha256": "986817d793479801ed55133e55aa27e335422c0cd3866b54a3d6317b7c5f09c1"
+    },
+    "card_games": {
+      "bytes": 261820416,
+      "crc32": "8f918999",
+      "member": "data/bird/dev_20240627/dev_databases/card_games/card_games.sqlite",
+      "sha256": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227"
+    },
+    "codebase_community": {
+      "bytes": 481419264,
+      "crc32": "c46f191f",
+      "member": "data/bird/dev_20240627/dev_databases/codebase_community/codebase_community.sqlite",
+      "sha256": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d"
+    },
+    "debit_card_specializing": {
+      "bytes": 34635776,
+      "crc32": "f5f1b6bb",
+      "member": "data/bird/dev_20240627/dev_databases/debit_card_specializing/debit_card_specializing.sqlite",
+      "sha256": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691"
+    },
+    "european_football_2": {
+      "bytes": 597754880,
+      "crc32": "161a8c83",
+      "member": "data/bird/dev_20240627/dev_databases/european_football_2/european_football_2.sqlite",
+      "sha256": "e4d361dbeec6591a4b315877c0c481da05c8ff5a3d389b34d6e17b6f15bee4e0"
+    },
+    "financial": {
+      "bytes": 71294976,
+      "crc32": "1ac9f6af",
+      "member": "data/bird/dev_20240627/dev_databases/financial/financial.sqlite",
+      "sha256": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e"
+    },
+    "formula_1": {
+      "bytes": 22360064,
+      "crc32": "7b74a85c",
+      "member": "data/bird/dev_20240627/dev_databases/formula_1/formula_1.sqlite",
+      "sha256": "17185981cd747f6cdc374cb02a6096db3130e6ec2ddc582fe1686a28fb4c4c8a"
+    },
+    "student_club": {
+      "bytes": 2641920,
+      "crc32": "eb085afa",
+      "member": "data/bird/dev_20240627/dev_databases/student_club/student_club.sqlite",
+      "sha256": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77"
+    },
+    "superhero": {
+      "bytes": 237568,
+      "crc32": "81b0a9ae",
+      "member": "data/bird/dev_20240627/dev_databases/superhero/superhero.sqlite",
+      "sha256": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1"
+    },
+    "thrombosis_prediction": {
+      "bytes": 7327744,
+      "crc32": "1c6eb2e1",
+      "member": "data/bird/dev_20240627/dev_databases/thrombosis_prediction/thrombosis_prediction.sqlite",
+      "sha256": "e7e16d74b4731b4b8d33fdbe8c29cd5622620788ce8d1f335631f65fc7cf1db9"
+    },
+    "toxicology": {
+      "bytes": 2678784,
+      "crc32": "0284ed78",
+      "member": "data/bird/dev_20240627/dev_databases/toxicology/toxicology.sqlite",
+      "sha256": "f5fa7f21af1ad878ff8fef1b0582b8cb2d7ed63dbac65ff16d2ba05667650c5b"
+    }
+  }
+}

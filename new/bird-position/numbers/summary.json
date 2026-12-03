@@ -1,0 +1,4129 @@
+{
+  "guarded": {
+    "archived_key_price_sensitivity": {
+      "seconds": {
+        "bills": {
+          "last": "1676595000000070289/2500000000000000",
+          "singleton": "123032187500011787/312500000000000",
+          "source": "377053125000020373/625000000000000",
+          "uniform_all": "5335036470000160919321/8400000000000000000",
+          "uniform_nonfirst": "2699622080000062489163/4200000000000000000"
+        },
+        "control_minus_singleton": {
+          "last": "692337499999975993/2500000000000000",
+          "source": "130988749999996799/625000000000000",
+          "uniform_all": "2027931269999844084761/8400000000000000000",
+          "uniform_nonfirst": "1046069479999904071883/4200000000000000000"
+        },
+        "triggers_with_equal_key_prices": 0
+      },
+      "tokens": {
+        "bills": {
+          "last": 363500,
+          "singleton": 210822,
+          "source": 339705,
+          "uniform_all": "294957913/840",
+          "uniform_nonfirst": "49605903/140"
+        },
+        "control_minus_singleton": {
+          "last": 152678,
+          "source": 128883,
+          "uniform_all": "117867433/840",
+          "uniform_nonfirst": "20090823/140"
+        },
+        "triggers_with_equal_key_prices": 1
+      }
+    },
+    "independently_checked_trigger_orders": 414,
+    "last": {
+      "all": {
+        "arrivals": 1534,
+        "better": 39,
+        "control_on_triggers": 187,
+        "gain": 77,
+        "loss": 0,
+        "net": 77,
+        "per_100": "3850/767",
+        "per_trigger": "77/73",
+        "singleton_on_triggers": 110,
+        "tied": 1495,
+        "triggers": 73,
+        "worse": 0
+      },
+      "by_database": {
+        "california_schools": {
+          "arrivals": 89,
+          "better": 3,
+          "control_on_triggers": 11,
+          "gain": 6,
+          "loss": 0,
+          "net": 6,
+          "per_100": "600/89",
+          "per_trigger": "6/5",
+          "singleton_on_triggers": 5,
+          "tied": 86,
+          "triggers": 5,
+          "worse": 0
+        },
+        "card_games": {
+          "arrivals": 191,
+          "better": 3,
+          "control_on_triggers": 19,
+          "gain": 8,
+          "loss": 0,
+          "net": 8,
+          "per_100": "800/191",
+          "per_trigger": "8/7",
+          "singleton_on_triggers": 11,
+          "tied": 188,
+          "triggers": 7,
+          "worse": 0
+        },
+        "codebase_community": {
+          "arrivals": 186,
+          "better": 8,
+          "control_on_triggers": 41,
+          "gain": 14,
+          "loss": 0,
+          "net": 14,
+          "per_100": "700/93",
+          "per_trigger": "14/15",
+          "singleton_on_triggers": 27,
+          "tied": 178,
+          "triggers": 15,
+          "worse": 0
+        },
+        "debit_card_specializing": {
+          "arrivals": 64,
+          "better": 3,
+          "control_on_triggers": 12,
+          "gain": 4,
+          "loss": 0,
+          "net": 4,
+          "per_100": "25/4",
+          "per_trigger": "4/5",
+          "singleton_on_triggers": 8,
+          "tied": 61,
+          "triggers": 5,
+          "worse": 0
+        },
+        "european_football_2": {
+          "arrivals": 129,
+          "better": 1,
+          "control_on_triggers": 3,
+          "gain": 2,
+          "loss": 0,
+          "net": 2,
+          "per_100": "200/129",
+          "per_trigger": 2,
+          "singleton_on_triggers": 1,
+          "tied": 128,
+          "triggers": 1,
+          "worse": 0
+        },
+        "financial": {
+          "arrivals": 106,
+          "better": 3,
+          "control_on_triggers": 11,
+          "gain": 6,
+          "loss": 0,
+          "net": 6,
+          "per_100": "300/53",
+          "per_trigger": "6/5",
+          "singleton_on_triggers": 5,
+          "tied": 103,
+          "triggers": 5,
+          "worse": 0
+        },
+        "formula_1": {
+          "arrivals": 174,
+          "better": 3,
+          "control_on_triggers": 20,
+          "gain": 10,
+          "loss": 0,
+          "net": 10,
+          "per_100": "500/87",
+          "per_trigger": "5/4",
+          "singleton_on_triggers": 10,
+          "tied": 171,
+          "triggers": 8,
+          "worse": 0
+        },
+        "student_club": {
+          "arrivals": 158,
+          "better": 3,
+          "control_on_triggers": 15,
+          "gain": 4,
+          "loss": 0,
+          "net": 4,
+          "per_100": "200/79",
+          "per_trigger": "2/3",
+          "singleton_on_triggers": 11,
+          "tied": 155,
+          "triggers": 6,
+          "worse": 0
+        },
+        "superhero": {
+          "arrivals": 129,
+          "better": 3,
+          "control_on_triggers": 11,
+          "gain": 8,
+          "loss": 0,
+          "net": 8,
+          "per_100": "800/129",
+          "per_trigger": "8/3",
+          "singleton_on_triggers": 3,
+          "tied": 126,
+          "triggers": 3,
+          "worse": 0
+        },
+        "thrombosis_prediction": {
+          "arrivals": 163,
+          "better": 6,
+          "control_on_triggers": 30,
+          "gain": 9,
+          "loss": 0,
+          "net": 9,
+          "per_100": "900/163",
+          "per_trigger": "3/4",
+          "singleton_on_triggers": 21,
+          "tied": 157,
+          "triggers": 12,
+          "worse": 0
+        },
+        "toxicology": {
+          "arrivals": 145,
+          "better": 3,
+          "control_on_triggers": 14,
+          "gain": 6,
+          "loss": 0,
+          "net": 6,
+          "per_100": "120/29",
+          "per_trigger": 1,
+          "singleton_on_triggers": 8,
+          "tied": 142,
+          "triggers": 6,
+          "worse": 0
+        }
+      },
+      "by_trigger_stratum": {
+        "all_zero": {
+          "arrivals": 14,
+          "better": 9,
+          "control_on_triggers": 46,
+          "gain": 32,
+          "loss": 0,
+          "net": 32,
+          "per_100": "1600/7",
+          "per_trigger": "16/7",
+          "singleton_on_triggers": 14,
+          "tied": 5,
+          "triggers": 14,
+          "worse": 0
+        },
+        "equal_bills": {
+          "arrivals": 34,
+          "better": 0,
+          "control_on_triggers": 58,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 58,
+          "tied": 34,
+          "triggers": 34,
+          "worse": 0
+        },
+        "interior": {
+          "arrivals": 51,
+          "better": 39,
+          "control_on_triggers": 154,
+          "gain": 77,
+          "loss": 0,
+          "net": 77,
+          "per_100": "7700/51",
+          "per_trigger": "77/51",
+          "singleton_on_triggers": 77,
+          "tied": 12,
+          "triggers": 51,
+          "worse": 0
+        },
+        "interior_all_zero": {
+          "arrivals": 9,
+          "better": 9,
+          "control_on_triggers": 41,
+          "gain": 32,
+          "loss": 0,
+          "net": 32,
+          "per_100": "3200/9",
+          "per_trigger": "32/9",
+          "singleton_on_triggers": 9,
+          "tied": 0,
+          "triggers": 9,
+          "worse": 0
+        },
+        "interior_nonzero": {
+          "arrivals": 42,
+          "better": 30,
+          "control_on_triggers": 113,
+          "gain": 45,
+          "loss": 0,
+          "net": 45,
+          "per_100": "750/7",
+          "per_trigger": "15/14",
+          "singleton_on_triggers": 68,
+          "tied": 12,
+          "triggers": 42,
+          "worse": 0
+        },
+        "last": {
+          "arrivals": 22,
+          "better": 0,
+          "control_on_triggers": 33,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 33,
+          "tied": 22,
+          "triggers": 22,
+          "worse": 0
+        },
+        "last_all_zero": {
+          "arrivals": 5,
+          "better": 0,
+          "control_on_triggers": 5,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 5,
+          "tied": 5,
+          "triggers": 5,
+          "worse": 0
+        },
+        "last_nonzero": {
+          "arrivals": 17,
+          "better": 0,
+          "control_on_triggers": 28,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 28,
+          "tied": 17,
+          "triggers": 17,
+          "worse": 0
+        },
+        "nonzero": {
+          "arrivals": 59,
+          "better": 30,
+          "control_on_triggers": 141,
+          "gain": 45,
+          "loss": 0,
+          "net": 45,
+          "per_100": "4500/59",
+          "per_trigger": "45/59",
+          "singleton_on_triggers": 96,
+          "tied": 29,
+          "triggers": 59,
+          "worse": 0
+        },
+        "unequal_bills": {
+          "arrivals": 39,
+          "better": 39,
+          "control_on_triggers": 129,
+          "gain": 77,
+          "loss": 0,
+          "net": 77,
+          "per_100": "7700/39",
+          "per_trigger": "77/39",
+          "singleton_on_triggers": 52,
+          "tied": 0,
+          "triggers": 39,
+          "worse": 0
+        }
+      },
+      "db_bootstrap": {
+        "per_100": [
+          "6200/1573",
+          "8700/1433"
+        ],
+        "per_trigger": [
+          "67/75",
+          "21/16"
+        ],
+        "undefined": 0
+      },
+      "delete_one_largest": {
+        "delta": 6,
+        "q": [
+          951
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": 71,
+          "per_100": "7100/1533",
+          "per_trigger": "71/72",
+          "triggers": 72
+        }
+      },
+      "delete_one_smallest": {
+        "delta": 0,
+        "q": [
+          8,
+          12,
+          106,
+          113,
+          234,
+          238,
+          311,
+          371,
+          413,
+          416,
+          478,
+          555,
+          564,
+          644,
+          653,
+          661,
+          700,
+          709,
+          880,
+          882,
+          896,
+          926,
+          937,
+          1151,
+          1193,
+          1201,
+          1203,
+          1264,
+          1267,
+          1340,
+          1460,
+          1466,
+          1483,
+          1528
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": 77,
+          "per_100": "1100/219",
+          "per_trigger": "77/72",
+          "triggers": 72
+        }
+      },
+      "leave_one_database_out": {
+        "california_schools": {
+          "arrivals": 1445,
+          "net": 71,
+          "per_100": "1420/289",
+          "per_trigger": "71/68",
+          "triggers": 68
+        },
+        "card_games": {
+          "arrivals": 1343,
+          "net": 69,
+          "per_100": "6900/1343",
+          "per_trigger": "23/22",
+          "triggers": 66
+        },
+        "codebase_community": {
+          "arrivals": 1348,
+          "net": 63,
+          "per_100": "1575/337",
+          "per_trigger": "63/58",
+          "triggers": 58
+        },
+        "debit_card_specializing": {
+          "arrivals": 1470,
+          "net": 73,
+          "per_100": "730/147",
+          "per_trigger": "73/68",
+          "triggers": 68
+        },
+        "european_football_2": {
+          "arrivals": 1405,
+          "net": 75,
+          "per_100": "1500/281",
+          "per_trigger": "25/24",
+          "triggers": 72
+        },
+        "financial": {
+          "arrivals": 1428,
+          "net": 71,
+          "per_100": "1775/357",
+          "per_trigger": "71/68",
+          "triggers": 68
+        },
+        "formula_1": {
+          "arrivals": 1360,
+          "net": 67,
+          "per_100": "335/68",
+          "per_trigger": "67/65",
+          "triggers": 65
+        },
+        "student_club": {
+          "arrivals": 1376,
+          "net": 73,
+          "per_100": "1825/344",
+          "per_trigger": "73/67",
+          "triggers": 67
+        },
+        "superhero": {
+          "arrivals": 1405,
+          "net": 69,
+          "per_100": "1380/281",
+          "per_trigger": "69/70",
+          "triggers": 70
+        },
+        "thrombosis_prediction": {
+          "arrivals": 1371,
+          "net": 68,
+          "per_100": "6800/1371",
+          "per_trigger": "68/61",
+          "triggers": 61
+        },
+        "toxicology": {
+          "arrivals": 1389,
+          "net": 71,
+          "per_100": "7100/1389",
+          "per_trigger": "71/67",
+          "triggers": 67
+        }
+      },
+      "triggered": {
+        "arrivals": 73,
+        "better": 39,
+        "control_on_triggers": 187,
+        "gain": 77,
+        "loss": 0,
+        "net": 77,
+        "per_100": "7700/73",
+        "per_trigger": "77/73",
+        "singleton_on_triggers": 110,
+        "tied": 34,
+        "triggers": 73,
+        "worse": 0
+      }
+    },
+    "source": {
+      "all": {
+        "arrivals": 1534,
+        "better": 26,
+        "control_on_triggers": 167,
+        "gain": 73,
+        "loss": 16,
+        "net": 57,
+        "per_100": "2850/767",
+        "per_trigger": "57/73",
+        "singleton_on_triggers": 110,
+        "tied": 1492,
+        "triggers": 73,
+        "worse": 16
+      },
+      "by_database": {
+        "california_schools": {
+          "arrivals": 89,
+          "better": 3,
+          "control_on_triggers": 21,
+          "gain": 16,
+          "loss": 0,
+          "net": 16,
+          "per_100": "1600/89",
+          "per_trigger": "16/5",
+          "singleton_on_triggers": 5,
+          "tied": 86,
+          "triggers": 5,
+          "worse": 0
+        },
+        "card_games": {
+          "arrivals": 191,
+          "better": 2,
+          "control_on_triggers": 13,
+          "gain": 5,
+          "loss": 3,
+          "net": 2,
+          "per_100": "200/191",
+          "per_trigger": "2/7",
+          "singleton_on_triggers": 11,
+          "tied": 186,
+          "triggers": 7,
+          "worse": 3
+        },
+        "codebase_community": {
+          "arrivals": 186,
+          "better": 5,
+          "control_on_triggers": 36,
+          "gain": 11,
+          "loss": 2,
+          "net": 9,
+          "per_100": "150/31",
+          "per_trigger": "3/5",
+          "singleton_on_triggers": 27,
+          "tied": 179,
+          "triggers": 15,
+          "worse": 2
+        },
+        "debit_card_specializing": {
+          "arrivals": 64,
+          "better": 2,
+          "control_on_triggers": 10,
+          "gain": 3,
+          "loss": 1,
+          "net": 2,
+          "per_100": "25/8",
+          "per_trigger": "2/5",
+          "singleton_on_triggers": 8,
+          "tied": 61,
+          "triggers": 5,
+          "worse": 1
+        },
+        "european_football_2": {
+          "arrivals": 129,
+          "better": 1,
+          "control_on_triggers": 2,
+          "gain": 1,
+          "loss": 0,
+          "net": 1,
+          "per_100": "100/129",
+          "per_trigger": 1,
+          "singleton_on_triggers": 1,
+          "tied": 128,
+          "triggers": 1,
+          "worse": 0
+        },
+        "financial": {
+          "arrivals": 106,
+          "better": 2,
+          "control_on_triggers": 11,
+          "gain": 6,
+          "loss": 0,
+          "net": 6,
+          "per_100": "300/53",
+          "per_trigger": "6/5",
+          "singleton_on_triggers": 5,
+          "tied": 104,
+          "triggers": 5,
+          "worse": 0
+        },
+        "formula_1": {
+          "arrivals": 174,
+          "better": 3,
+          "control_on_triggers": 22,
+          "gain": 14,
+          "loss": 2,
+          "net": 12,
+          "per_100": "200/29",
+          "per_trigger": "3/2",
+          "singleton_on_triggers": 10,
+          "tied": 169,
+          "triggers": 8,
+          "worse": 2
+        },
+        "student_club": {
+          "arrivals": 158,
+          "better": 1,
+          "control_on_triggers": 9,
+          "gain": 1,
+          "loss": 3,
+          "net": -2,
+          "per_100": "-100/79",
+          "per_trigger": "-1/3",
+          "singleton_on_triggers": 11,
+          "tied": 154,
+          "triggers": 6,
+          "worse": 3
+        },
+        "superhero": {
+          "arrivals": 129,
+          "better": 2,
+          "control_on_triggers": 8,
+          "gain": 5,
+          "loss": 0,
+          "net": 5,
+          "per_100": "500/129",
+          "per_trigger": "5/3",
+          "singleton_on_triggers": 3,
+          "tied": 127,
+          "triggers": 3,
+          "worse": 0
+        },
+        "thrombosis_prediction": {
+          "arrivals": 163,
+          "better": 3,
+          "control_on_triggers": 26,
+          "gain": 8,
+          "loss": 3,
+          "net": 5,
+          "per_100": "500/163",
+          "per_trigger": "5/12",
+          "singleton_on_triggers": 21,
+          "tied": 157,
+          "triggers": 12,
+          "worse": 3
+        },
+        "toxicology": {
+          "arrivals": 145,
+          "better": 2,
+          "control_on_triggers": 9,
+          "gain": 3,
+          "loss": 2,
+          "net": 1,
+          "per_100": "20/29",
+          "per_trigger": "1/6",
+          "singleton_on_triggers": 8,
+          "tied": 141,
+          "triggers": 6,
+          "worse": 2
+        }
+      },
+      "by_trigger_stratum": {
+        "all_zero": {
+          "arrivals": 14,
+          "better": 14,
+          "control_on_triggers": 58,
+          "gain": 44,
+          "loss": 0,
+          "net": 44,
+          "per_100": "2200/7",
+          "per_trigger": "22/7",
+          "singleton_on_triggers": 14,
+          "tied": 0,
+          "triggers": 14,
+          "worse": 0
+        },
+        "equal_bills": {
+          "arrivals": 31,
+          "better": 0,
+          "control_on_triggers": 50,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 50,
+          "tied": 31,
+          "triggers": 31,
+          "worse": 0
+        },
+        "interior": {
+          "arrivals": 51,
+          "better": 18,
+          "control_on_triggers": 103,
+          "gain": 38,
+          "loss": 12,
+          "net": 26,
+          "per_100": "2600/51",
+          "per_trigger": "26/51",
+          "singleton_on_triggers": 77,
+          "tied": 21,
+          "triggers": 51,
+          "worse": 12
+        },
+        "interior_all_zero": {
+          "arrivals": 9,
+          "better": 9,
+          "control_on_triggers": 32,
+          "gain": 23,
+          "loss": 0,
+          "net": 23,
+          "per_100": "2300/9",
+          "per_trigger": "23/9",
+          "singleton_on_triggers": 9,
+          "tied": 0,
+          "triggers": 9,
+          "worse": 0
+        },
+        "interior_nonzero": {
+          "arrivals": 42,
+          "better": 9,
+          "control_on_triggers": 71,
+          "gain": 15,
+          "loss": 12,
+          "net": 3,
+          "per_100": "50/7",
+          "per_trigger": "1/14",
+          "singleton_on_triggers": 68,
+          "tied": 21,
+          "triggers": 42,
+          "worse": 12
+        },
+        "last": {
+          "arrivals": 22,
+          "better": 8,
+          "control_on_triggers": 64,
+          "gain": 35,
+          "loss": 4,
+          "net": 31,
+          "per_100": "1550/11",
+          "per_trigger": "31/22",
+          "singleton_on_triggers": 33,
+          "tied": 10,
+          "triggers": 22,
+          "worse": 4
+        },
+        "last_all_zero": {
+          "arrivals": 5,
+          "better": 5,
+          "control_on_triggers": 26,
+          "gain": 21,
+          "loss": 0,
+          "net": 21,
+          "per_100": 420,
+          "per_trigger": "21/5",
+          "singleton_on_triggers": 5,
+          "tied": 0,
+          "triggers": 5,
+          "worse": 0
+        },
+        "last_nonzero": {
+          "arrivals": 17,
+          "better": 3,
+          "control_on_triggers": 38,
+          "gain": 14,
+          "loss": 4,
+          "net": 10,
+          "per_100": "1000/17",
+          "per_trigger": "10/17",
+          "singleton_on_triggers": 28,
+          "tied": 10,
+          "triggers": 17,
+          "worse": 4
+        },
+        "nonzero": {
+          "arrivals": 59,
+          "better": 12,
+          "control_on_triggers": 109,
+          "gain": 29,
+          "loss": 16,
+          "net": 13,
+          "per_100": "1300/59",
+          "per_trigger": "13/59",
+          "singleton_on_triggers": 96,
+          "tied": 31,
+          "triggers": 59,
+          "worse": 16
+        },
+        "unequal_bills": {
+          "arrivals": 42,
+          "better": 26,
+          "control_on_triggers": 117,
+          "gain": 73,
+          "loss": 16,
+          "net": 57,
+          "per_100": "950/7",
+          "per_trigger": "19/14",
+          "singleton_on_triggers": 60,
+          "tied": 0,
+          "triggers": 42,
+          "worse": 16
+        }
+      },
+      "db_bootstrap": {
+        "per_100": [
+          "260/157",
+          "950/149"
+        ],
+        "per_trigger": [
+          "14/37",
+          "19/14"
+        ],
+        "undefined": 0
+      },
+      "delete_one_largest": {
+        "delta": 7,
+        "q": [
+          8,
+          880
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": 50,
+          "per_100": "5000/1533",
+          "per_trigger": "25/36",
+          "triggers": 72
+        }
+      },
+      "delete_one_smallest": {
+        "delta": -1,
+        "q": [
+          238,
+          311,
+          371,
+          413,
+          416,
+          661,
+          709,
+          896,
+          926,
+          1151,
+          1203,
+          1264,
+          1340,
+          1460,
+          1466,
+          1528
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": 58,
+          "per_100": "5800/1533",
+          "per_trigger": "29/36",
+          "triggers": 72
+        }
+      },
+      "leave_one_database_out": {
+        "california_schools": {
+          "arrivals": 1445,
+          "net": 41,
+          "per_100": "820/289",
+          "per_trigger": "41/68",
+          "triggers": 68
+        },
+        "card_games": {
+          "arrivals": 1343,
+          "net": 55,
+          "per_100": "5500/1343",
+          "per_trigger": "5/6",
+          "triggers": 66
+        },
+        "codebase_community": {
+          "arrivals": 1348,
+          "net": 48,
+          "per_100": "1200/337",
+          "per_trigger": "24/29",
+          "triggers": 58
+        },
+        "debit_card_specializing": {
+          "arrivals": 1470,
+          "net": 55,
+          "per_100": "550/147",
+          "per_trigger": "55/68",
+          "triggers": 68
+        },
+        "european_football_2": {
+          "arrivals": 1405,
+          "net": 56,
+          "per_100": "1120/281",
+          "per_trigger": "7/9",
+          "triggers": 72
+        },
+        "financial": {
+          "arrivals": 1428,
+          "net": 51,
+          "per_100": "25/7",
+          "per_trigger": "3/4",
+          "triggers": 68
+        },
+        "formula_1": {
+          "arrivals": 1360,
+          "net": 45,
+          "per_100": "225/68",
+          "per_trigger": "9/13",
+          "triggers": 65
+        },
+        "student_club": {
+          "arrivals": 1376,
+          "net": 59,
+          "per_100": "1475/344",
+          "per_trigger": "59/67",
+          "triggers": 67
+        },
+        "superhero": {
+          "arrivals": 1405,
+          "net": 52,
+          "per_100": "1040/281",
+          "per_trigger": "26/35",
+          "triggers": 70
+        },
+        "thrombosis_prediction": {
+          "arrivals": 1371,
+          "net": 52,
+          "per_100": "5200/1371",
+          "per_trigger": "52/61",
+          "triggers": 61
+        },
+        "toxicology": {
+          "arrivals": 1389,
+          "net": 56,
+          "per_100": "5600/1389",
+          "per_trigger": "56/67",
+          "triggers": 67
+        }
+      },
+      "triggered": {
+        "arrivals": 73,
+        "better": 26,
+        "control_on_triggers": 167,
+        "gain": 73,
+        "loss": 16,
+        "net": 57,
+        "per_100": "5700/73",
+        "per_trigger": "57/73",
+        "singleton_on_triggers": 110,
+        "tied": 31,
+        "triggers": 73,
+        "worse": 16
+      }
+    },
+    "status_counts": {
+      "structural_identical_order": 815,
+      "structural_zero_calls": 539,
+      "union_measured": 180
+    },
+    "uniform_all": {
+      "all": {
+        "arrivals": 1534,
+        "better": 50,
+        "control_on_triggers": "148021/840",
+        "gain": "31483/420",
+        "loss": "1469/168",
+        "net": "55621/840",
+        "per_100": "278105/64428",
+        "per_trigger": "55621/61320",
+        "singleton_on_triggers": 110,
+        "tied": 1468,
+        "triggers": 73,
+        "worse": 16
+      },
+      "by_database": {
+        "california_schools": {
+          "arrivals": 89,
+          "better": 5,
+          "control_on_triggers": "691/35",
+          "gain": "516/35",
+          "loss": 0,
+          "net": "516/35",
+          "per_100": "10320/623",
+          "per_trigger": "516/175",
+          "singleton_on_triggers": 5,
+          "tied": 84,
+          "triggers": 5,
+          "worse": 0
+        },
+        "card_games": {
+          "arrivals": 191,
+          "better": 3,
+          "control_on_triggers": "27/2",
+          "gain": "115/24",
+          "loss": "55/24",
+          "net": "5/2",
+          "per_100": "250/191",
+          "per_trigger": "5/14",
+          "singleton_on_triggers": 11,
+          "tied": 185,
+          "triggers": 7,
+          "worse": 3
+        },
+        "codebase_community": {
+          "arrivals": 186,
+          "better": 10,
+          "control_on_triggers": "15307/420",
+          "gain": "4723/420",
+          "loss": "9/5",
+          "net": "3967/420",
+          "per_100": "19835/3906",
+          "per_trigger": "3967/6300",
+          "singleton_on_triggers": 27,
+          "tied": 174,
+          "triggers": 15,
+          "worse": 2
+        },
+        "debit_card_specializing": {
+          "arrivals": 64,
+          "better": 4,
+          "control_on_triggers": "374/35",
+          "gain": "108/35",
+          "loss": "2/5",
+          "net": "94/35",
+          "per_100": "235/56",
+          "per_trigger": "94/175",
+          "singleton_on_triggers": 8,
+          "tied": 59,
+          "triggers": 5,
+          "worse": 1
+        },
+        "european_football_2": {
+          "arrivals": 129,
+          "better": 1,
+          "control_on_triggers": "13/6",
+          "gain": "7/6",
+          "loss": 0,
+          "net": "7/6",
+          "per_100": "350/387",
+          "per_trigger": "7/6",
+          "singleton_on_triggers": 1,
+          "tied": 128,
+          "triggers": 1,
+          "worse": 0
+        },
+        "financial": {
+          "arrivals": 106,
+          "better": 5,
+          "control_on_triggers": "1859/168",
+          "gain": "1019/168",
+          "loss": 0,
+          "net": "1019/168",
+          "per_100": "25475/4452",
+          "per_trigger": "1019/840",
+          "singleton_on_triggers": 5,
+          "tied": 101,
+          "triggers": 5,
+          "worse": 0
+        },
+        "formula_1": {
+          "arrivals": 174,
+          "better": 5,
+          "control_on_triggers": "6079/280",
+          "gain": "513/40",
+          "loss": "39/35",
+          "net": "3279/280",
+          "per_100": "5465/812",
+          "per_trigger": "3279/2240",
+          "singleton_on_triggers": 10,
+          "tied": 167,
+          "triggers": 8,
+          "worse": 2
+        },
+        "student_club": {
+          "arrivals": 158,
+          "better": 3,
+          "control_on_triggers": "341/28",
+          "gain": "9/4",
+          "loss": "15/14",
+          "net": "33/28",
+          "per_100": "825/1106",
+          "per_trigger": "11/56",
+          "singleton_on_triggers": 11,
+          "tied": 152,
+          "triggers": 6,
+          "worse": 3
+        },
+        "superhero": {
+          "arrivals": 129,
+          "better": 3,
+          "control_on_triggers": "1033/120",
+          "gain": "673/120",
+          "loss": 0,
+          "net": "673/120",
+          "per_100": "3365/774",
+          "per_trigger": "673/360",
+          "singleton_on_triggers": 3,
+          "tied": 126,
+          "triggers": 3,
+          "worse": 0
+        },
+        "thrombosis_prediction": {
+          "arrivals": 163,
+          "better": 8,
+          "control_on_triggers": "4103/140",
+          "gain": "269/28",
+          "loss": "13/10",
+          "net": "1163/140",
+          "per_100": "5815/1141",
+          "per_trigger": "1163/1680",
+          "singleton_on_triggers": 21,
+          "tied": 152,
+          "triggers": 12,
+          "worse": 3
+        },
+        "toxicology": {
+          "arrivals": 145,
+          "better": 3,
+          "control_on_triggers": "2269/210",
+          "gain": "25/7",
+          "loss": "23/30",
+          "net": "589/210",
+          "per_100": "1178/609",
+          "per_trigger": "589/1260",
+          "singleton_on_triggers": 8,
+          "tied": 140,
+          "triggers": 6,
+          "worse": 2
+        }
+      },
+      "by_trigger_stratum": {
+        "all_zero": {
+          "arrivals": 14,
+          "better": 14,
+          "control_on_triggers": "7569/140",
+          "gain": "5609/140",
+          "loss": 0,
+          "net": "5609/140",
+          "per_100": "28045/98",
+          "per_trigger": "5609/1960",
+          "singleton_on_triggers": 14,
+          "tied": 0,
+          "triggers": 14,
+          "worse": 0
+        },
+        "equal_bills": {
+          "arrivals": 7,
+          "better": 0,
+          "control_on_triggers": 13,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 13,
+          "tied": 7,
+          "triggers": 7,
+          "worse": 0
+        },
+        "interior": {
+          "arrivals": 51,
+          "better": 39,
+          "control_on_triggers": "4677/40",
+          "gain": "19133/420",
+          "loss": "4729/840",
+          "net": "1597/40",
+          "per_100": "7985/102",
+          "per_trigger": "1597/2040",
+          "singleton_on_triggers": 77,
+          "tied": 0,
+          "triggers": 51,
+          "worse": 12
+        },
+        "interior_all_zero": {
+          "arrivals": 9,
+          "better": 9,
+          "control_on_triggers": "26849/840",
+          "gain": "19289/840",
+          "loss": 0,
+          "net": "19289/840",
+          "per_100": "96445/378",
+          "per_trigger": "19289/7560",
+          "singleton_on_triggers": 9,
+          "tied": 0,
+          "triggers": 9,
+          "worse": 0
+        },
+        "interior_nonzero": {
+          "arrivals": 42,
+          "better": 30,
+          "control_on_triggers": "8921/105",
+          "gain": "2711/120",
+          "loss": "4729/840",
+          "net": "1781/105",
+          "per_100": "17810/441",
+          "per_trigger": "1781/4410",
+          "singleton_on_triggers": 68,
+          "tied": 0,
+          "triggers": 42,
+          "worse": 12
+        },
+        "last": {
+          "arrivals": 22,
+          "better": 11,
+          "control_on_triggers": "12451/210",
+          "gain": "1235/42",
+          "loss": "109/35",
+          "net": "5521/210",
+          "per_100": "27605/231",
+          "per_trigger": "5521/4620",
+          "singleton_on_triggers": 33,
+          "tied": 7,
+          "triggers": 22,
+          "worse": 4
+        },
+        "last_all_zero": {
+          "arrivals": 5,
+          "better": 5,
+          "control_on_triggers": "3713/168",
+          "gain": "2873/168",
+          "loss": 0,
+          "net": "2873/168",
+          "per_100": "14365/42",
+          "per_trigger": "2873/840",
+          "singleton_on_triggers": 5,
+          "tied": 0,
+          "triggers": 5,
+          "worse": 0
+        },
+        "last_nonzero": {
+          "arrivals": 17,
+          "better": 6,
+          "control_on_triggers": "10413/280",
+          "gain": "689/56",
+          "loss": "109/35",
+          "net": "2573/280",
+          "per_100": "12865/238",
+          "per_trigger": "2573/4760",
+          "singleton_on_triggers": 28,
+          "tied": 7,
+          "triggers": 17,
+          "worse": 4
+        },
+        "nonzero": {
+          "arrivals": 59,
+          "better": 36,
+          "control_on_triggers": "102607/840",
+          "gain": "3664/105",
+          "loss": "1469/168",
+          "net": "21967/840",
+          "per_100": "109835/2478",
+          "per_trigger": "21967/49560",
+          "singleton_on_triggers": 96,
+          "tied": 7,
+          "triggers": 59,
+          "worse": 16
+        },
+        "unequal_bills": {
+          "arrivals": 66,
+          "better": 50,
+          "control_on_triggers": "137101/840",
+          "gain": "31483/420",
+          "loss": "1469/168",
+          "net": "55621/840",
+          "per_100": "278105/2772",
+          "per_trigger": "55621/55440",
+          "singleton_on_triggers": 97,
+          "tied": 0,
+          "triggers": 66,
+          "worse": 16
+        }
+      },
+      "db_bootstrap": {
+        "per_100": [
+          "172435/67914",
+          "137495/20748"
+        ],
+        "per_trigger": [
+          "4418/7455",
+          "2263/1624"
+        ],
+        "undefined": 0
+      },
+      "delete_one_largest": {
+        "delta": "49/8",
+        "q": [
+          8,
+          880
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": "12619/210",
+          "per_100": "126190/32193",
+          "per_trigger": "12619/15120",
+          "triggers": 72
+        }
+      },
+      "delete_one_smallest": {
+        "delta": -1,
+        "q": [
+          371,
+          661
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": "56461/840",
+          "per_100": "282305/64386",
+          "per_trigger": "56461/60480",
+          "triggers": 72
+        }
+      },
+      "expected_draw_effects_on_triggers": {
+        "better": "24223/840",
+        "by_signed_delta": {
+          "-2": "16/21",
+          "-1": "1213/168",
+          "0": "3799/105",
+          "1": "2143/210",
+          "2": "857/140",
+          "3": "1807/280",
+          "4": "209/120",
+          "5": "35/24",
+          "6": "31/28",
+          "7": "7/4"
+        },
+        "gross_added": "1469/168",
+        "gross_saved": "31483/420",
+        "tied": "3799/105",
+        "worse": "447/56"
+      },
+      "leave_one_database_out": {
+        "california_schools": {
+          "arrivals": 1445,
+          "net": "43237/840",
+          "per_100": "43237/12138",
+          "per_trigger": "43237/57120",
+          "triggers": 68
+        },
+        "card_games": {
+          "arrivals": 1343,
+          "net": "53521/840",
+          "per_100": "267605/56406",
+          "per_trigger": "53521/55440",
+          "triggers": 66
+        },
+        "codebase_community": {
+          "arrivals": 1348,
+          "net": "47687/840",
+          "per_100": "238435/56616",
+          "per_trigger": "47687/48720",
+          "triggers": 58
+        },
+        "debit_card_specializing": {
+          "arrivals": 1470,
+          "net": "10673/168",
+          "per_100": "53365/12348",
+          "per_trigger": "10673/11424",
+          "triggers": 68
+        },
+        "european_football_2": {
+          "arrivals": 1405,
+          "net": "54641/840",
+          "per_100": "54641/11802",
+          "per_trigger": "54641/60480",
+          "triggers": 72
+        },
+        "financial": {
+          "arrivals": 1428,
+          "net": "1203/20",
+          "per_100": "2005/476",
+          "per_trigger": "1203/1360",
+          "triggers": 68
+        },
+        "formula_1": {
+          "arrivals": 1360,
+          "net": "5723/105",
+          "per_100": "5723/1428",
+          "per_trigger": "5723/6825",
+          "triggers": 65
+        },
+        "student_club": {
+          "arrivals": 1376,
+          "net": "54631/840",
+          "per_100": "273155/57792",
+          "per_trigger": "54631/56280",
+          "triggers": 67
+        },
+        "superhero": {
+          "arrivals": 1405,
+          "net": "1697/28",
+          "per_100": "8485/1967",
+          "per_trigger": "1697/1960",
+          "triggers": 70
+        },
+        "thrombosis_prediction": {
+          "arrivals": 1371,
+          "net": "6949/120",
+          "per_100": "34745/8226",
+          "per_trigger": "6949/7320",
+          "triggers": 61
+        },
+        "toxicology": {
+          "arrivals": 1389,
+          "net": "3551/56",
+          "per_100": "88775/19446",
+          "per_trigger": "53/56",
+          "triggers": 67
+        }
+      },
+      "triggered": {
+        "arrivals": 73,
+        "better": 50,
+        "control_on_triggers": "148021/840",
+        "gain": "31483/420",
+        "loss": "1469/168",
+        "net": "55621/840",
+        "per_100": "278105/3066",
+        "per_trigger": "55621/61320",
+        "singleton_on_triggers": 110,
+        "tied": 7,
+        "triggers": 73,
+        "worse": 16
+      }
+    },
+    "uniform_nonfirst": {
+      "all": {
+        "arrivals": 1534,
+        "better": 50,
+        "control_on_triggers": "18731/105",
+        "gain": "10553/140",
+        "loss": "587/84",
+        "net": "7181/105",
+        "per_100": "71810/16107",
+        "per_trigger": "7181/7665",
+        "singleton_on_triggers": 110,
+        "tied": 1472,
+        "triggers": 73,
+        "worse": 12
+      },
+      "by_database": {
+        "california_schools": {
+          "arrivals": 89,
+          "better": 5,
+          "control_on_triggers": "823/42",
+          "gain": "613/42",
+          "loss": 0,
+          "net": "613/42",
+          "per_100": "30650/1869",
+          "per_trigger": "613/210",
+          "singleton_on_triggers": 5,
+          "tied": 84,
+          "triggers": 5,
+          "worse": 0
+        },
+        "card_games": {
+          "arrivals": 191,
+          "better": 3,
+          "control_on_triggers": "137/10",
+          "gain": "341/70",
+          "loss": "76/35",
+          "net": "27/10",
+          "per_100": "270/191",
+          "per_trigger": "27/70",
+          "singleton_on_triggers": 11,
+          "tied": 185,
+          "triggers": 7,
+          "worse": 3
+        },
+        "codebase_community": {
+          "arrivals": 186,
+          "better": 10,
+          "control_on_triggers": "3055/84",
+          "gain": "467/42",
+          "loss": "7/4",
+          "net": "787/84",
+          "per_100": "19675/3906",
+          "per_trigger": "787/1260",
+          "singleton_on_triggers": 27,
+          "tied": 174,
+          "triggers": 15,
+          "worse": 2
+        },
+        "debit_card_specializing": {
+          "arrivals": 64,
+          "better": 4,
+          "control_on_triggers": "43/4",
+          "gain": 3,
+          "loss": "1/4",
+          "net": "11/4",
+          "per_100": "275/64",
+          "per_trigger": "11/20",
+          "singleton_on_triggers": 8,
+          "tied": 59,
+          "triggers": 5,
+          "worse": 1
+        },
+        "european_football_2": {
+          "arrivals": 129,
+          "better": 1,
+          "control_on_triggers": "11/5",
+          "gain": "6/5",
+          "loss": 0,
+          "net": "6/5",
+          "per_100": "40/43",
+          "per_trigger": "6/5",
+          "singleton_on_triggers": 1,
+          "tied": 128,
+          "triggers": 1,
+          "worse": 0
+        },
+        "financial": {
+          "arrivals": 106,
+          "better": 5,
+          "control_on_triggers": "155/14",
+          "gain": "85/14",
+          "loss": 0,
+          "net": "85/14",
+          "per_100": "2125/371",
+          "per_trigger": "17/14",
+          "singleton_on_triggers": 5,
+          "tied": 101,
+          "triggers": 5,
+          "worse": 0
+        },
+        "formula_1": {
+          "arrivals": 174,
+          "better": 5,
+          "control_on_triggers": "458/21",
+          "gain": "1069/84",
+          "loss": "11/12",
+          "net": "248/21",
+          "per_100": "12400/1827",
+          "per_trigger": "31/21",
+          "singleton_on_triggers": 10,
+          "tied": 167,
+          "triggers": 8,
+          "worse": 2
+        },
+        "student_club": {
+          "arrivals": 158,
+          "better": 3,
+          "control_on_triggers": 13,
+          "gain": "5/2",
+          "loss": "1/2",
+          "net": 2,
+          "per_100": "100/79",
+          "per_trigger": "1/3",
+          "singleton_on_triggers": 11,
+          "tied": 154,
+          "triggers": 6,
+          "worse": 1
+        },
+        "superhero": {
+          "arrivals": 129,
+          "better": 3,
+          "control_on_triggers": "611/70",
+          "gain": "401/70",
+          "loss": 0,
+          "net": "401/70",
+          "per_100": "4010/903",
+          "per_trigger": "401/210",
+          "singleton_on_triggers": 3,
+          "tied": 126,
+          "triggers": 3,
+          "worse": 0
+        },
+        "thrombosis_prediction": {
+          "arrivals": 163,
+          "better": 8,
+          "control_on_triggers": 30,
+          "gain": "99/10",
+          "loss": "9/10",
+          "net": 9,
+          "per_100": "900/163",
+          "per_trigger": "3/4",
+          "singleton_on_triggers": 21,
+          "tied": 153,
+          "triggers": 12,
+          "worse": 2
+        },
+        "toxicology": {
+          "arrivals": 145,
+          "better": 3,
+          "control_on_triggers": "67/6",
+          "gain": "11/3",
+          "loss": "1/2",
+          "net": "19/6",
+          "per_100": "190/87",
+          "per_trigger": "19/36",
+          "singleton_on_triggers": 8,
+          "tied": 141,
+          "triggers": 6,
+          "worse": 1
+        }
+      },
+      "by_trigger_stratum": {
+        "all_zero": {
+          "arrivals": 14,
+          "better": 14,
+          "control_on_triggers": "11111/210",
+          "gain": "8171/210",
+          "loss": 0,
+          "net": "8171/210",
+          "per_100": "40855/147",
+          "per_trigger": "8171/2940",
+          "singleton_on_triggers": 14,
+          "tied": 0,
+          "triggers": 14,
+          "worse": 0
+        },
+        "equal_bills": {
+          "arrivals": 11,
+          "better": 0,
+          "control_on_triggers": 21,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 21,
+          "tied": 11,
+          "triggers": 11,
+          "worse": 0
+        },
+        "interior": {
+          "arrivals": 51,
+          "better": 39,
+          "control_on_triggers": "16857/140",
+          "gain": "6647/140",
+          "loss": "57/14",
+          "net": "6077/140",
+          "per_100": "30385/357",
+          "per_trigger": "6077/7140",
+          "singleton_on_triggers": 77,
+          "tied": 4,
+          "triggers": 51,
+          "worse": 8
+        },
+        "interior_all_zero": {
+          "arrivals": 9,
+          "better": 9,
+          "control_on_triggers": "6701/210",
+          "gain": "4811/210",
+          "loss": 0,
+          "net": "4811/210",
+          "per_100": "48110/189",
+          "per_trigger": "4811/1890",
+          "singleton_on_triggers": 9,
+          "tied": 0,
+          "triggers": 9,
+          "worse": 0
+        },
+        "interior_nonzero": {
+          "arrivals": 42,
+          "better": 30,
+          "control_on_triggers": "37169/420",
+          "gain": "10319/420",
+          "loss": "57/14",
+          "net": "8609/420",
+          "per_100": "43045/882",
+          "per_trigger": "8609/17640",
+          "singleton_on_triggers": 68,
+          "tied": 4,
+          "triggers": 42,
+          "worse": 8
+        },
+        "last": {
+          "arrivals": 22,
+          "better": 11,
+          "control_on_triggers": "3479/60",
+          "gain": "279/10",
+          "loss": "35/12",
+          "net": "1499/60",
+          "per_100": "7495/66",
+          "per_trigger": "1499/1320",
+          "singleton_on_triggers": 33,
+          "tied": 7,
+          "triggers": 22,
+          "worse": 4
+        },
+        "last_all_zero": {
+          "arrivals": 5,
+          "better": 5,
+          "control_on_triggers": 21,
+          "gain": 16,
+          "loss": 0,
+          "net": 16,
+          "per_100": 320,
+          "per_trigger": "16/5",
+          "singleton_on_triggers": 5,
+          "tied": 0,
+          "triggers": 5,
+          "worse": 0
+        },
+        "last_nonzero": {
+          "arrivals": 17,
+          "better": 6,
+          "control_on_triggers": "2219/60",
+          "gain": "119/10",
+          "loss": "35/12",
+          "net": "539/60",
+          "per_100": "2695/51",
+          "per_trigger": "539/1020",
+          "singleton_on_triggers": 28,
+          "tied": 7,
+          "triggers": 17,
+          "worse": 4
+        },
+        "nonzero": {
+          "arrivals": 59,
+          "better": 36,
+          "control_on_triggers": "26351/210",
+          "gain": "15317/420",
+          "loss": "587/84",
+          "net": "6191/210",
+          "per_100": "61910/1239",
+          "per_trigger": "6191/12390",
+          "singleton_on_triggers": 96,
+          "tied": 11,
+          "triggers": 59,
+          "worse": 12
+        },
+        "unequal_bills": {
+          "arrivals": 62,
+          "better": 50,
+          "control_on_triggers": "16526/105",
+          "gain": "10553/140",
+          "loss": "587/84",
+          "net": "7181/105",
+          "per_100": "71810/651",
+          "per_trigger": "7181/6510",
+          "singleton_on_triggers": 89,
+          "tied": 0,
+          "triggers": 62,
+          "worse": 12
+        }
+      },
+      "db_bootstrap": {
+        "per_100": [
+          "11825/4347",
+          "29311/4368"
+        ],
+        "per_trigger": [
+          "2771/4380",
+          "5927/4200"
+        ],
+        "undefined": 0
+      },
+      "delete_one_largest": {
+        "delta": 6,
+        "q": [
+          8,
+          880
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": "6551/105",
+          "per_100": "131020/32193",
+          "per_trigger": "6551/7560",
+          "triggers": 72
+        }
+      },
+      "delete_one_smallest": {
+        "delta": -1,
+        "q": [
+          371,
+          661
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": "7286/105",
+          "per_100": "145720/32193",
+          "per_trigger": "3643/3780",
+          "triggers": 72
+        }
+      },
+      "expected_draw_effects_on_triggers": {
+        "better": "2073/70",
+        "by_signed_delta": {
+          "-2": 1,
+          "-1": "419/84",
+          "0": "15707/420",
+          "1": "4783/420",
+          "2": "598/105",
+          "3": "659/105",
+          "4": "41/20",
+          "5": "48/35",
+          "6": "47/42",
+          "7": "12/7"
+        },
+        "gross_added": "587/84",
+        "gross_saved": "10553/140",
+        "tied": "15707/420",
+        "worse": "503/84"
+      },
+      "leave_one_database_out": {
+        "california_schools": {
+          "arrivals": 1445,
+          "net": "11297/210",
+          "per_100": "22594/6069",
+          "per_trigger": "11297/14280",
+          "triggers": 68
+        },
+        "card_games": {
+          "arrivals": 1343,
+          "net": "2759/42",
+          "per_100": "137950/28203",
+          "per_trigger": "2759/2772",
+          "triggers": 66
+        },
+        "codebase_community": {
+          "arrivals": 1348,
+          "net": "8263/140",
+          "per_100": "41315/9436",
+          "per_trigger": "8263/8120",
+          "triggers": 58
+        },
+        "debit_card_specializing": {
+          "arrivals": 1470,
+          "net": "27569/420",
+          "per_100": "27569/6174",
+          "per_trigger": "27569/28560",
+          "triggers": 68
+        },
+        "european_football_2": {
+          "arrivals": 1405,
+          "net": "1411/21",
+          "per_100": "28220/5901",
+          "per_trigger": "1411/1512",
+          "triggers": 72
+        },
+        "financial": {
+          "arrivals": 1428,
+          "net": "13087/210",
+          "per_100": "65435/14994",
+          "per_trigger": "13087/14280",
+          "triggers": 68
+        },
+        "formula_1": {
+          "arrivals": 1360,
+          "net": "5941/105",
+          "per_100": "5941/1428",
+          "per_trigger": "457/525",
+          "triggers": 65
+        },
+        "student_club": {
+          "arrivals": 1376,
+          "net": "6971/105",
+          "per_100": "34855/7224",
+          "per_trigger": "6971/7035",
+          "triggers": 67
+        },
+        "superhero": {
+          "arrivals": 1405,
+          "net": "13159/210",
+          "per_100": "26318/5901",
+          "per_trigger": "13159/14700",
+          "triggers": 70
+        },
+        "thrombosis_prediction": {
+          "arrivals": 1371,
+          "net": "6236/105",
+          "per_100": "124720/28791",
+          "per_trigger": "6236/6405",
+          "triggers": 61
+        },
+        "toxicology": {
+          "arrivals": 1389,
+          "net": "13697/210",
+          "per_100": "136970/29169",
+          "per_trigger": "13697/14070",
+          "triggers": 67
+        }
+      },
+      "triggered": {
+        "arrivals": 73,
+        "better": 50,
+        "control_on_triggers": "18731/105",
+        "gain": "10553/140",
+        "loss": "587/84",
+        "net": "7181/105",
+        "per_100": "143620/1533",
+        "per_trigger": "7181/7665",
+        "singleton_on_triggers": 110,
+        "tied": 11,
+        "triggers": 73,
+        "worse": 12
+      }
+    }
+  },
+  "materialized": {
+    "archived_key_price_sensitivity": {
+      "seconds": {
+        "bills": {
+          "last": "15324270000000178689/10000000000000000",
+          "singleton": "70931484375004743/78125000000000",
+          "source": "13308810000000521543/10000000000000000",
+          "uniform_all": "2952696200000080625657/2100000000000000000",
+          "uniform_nonfirst": "142238239285717699231/100000000000000000"
+        },
+        "control_minus_singleton": {
+          "last": "1249007999999914317/2000000000000000",
+          "source": "4229579999999914439/10000000000000000",
+          "uniform_all": "1046057899999953133817/2100000000000000000",
+          "uniform_nonfirst": "51445939285711628191/100000000000000000"
+        },
+        "triggers_with_equal_key_prices": 0
+      },
+      "tokens": {
+        "bills": {
+          "last": 927514,
+          "singleton": 544706,
+          "source": 856899,
+          "uniform_all": "49401041/56",
+          "uniform_nonfirst": "62200263/70"
+        },
+        "control_minus_singleton": {
+          "last": 382808,
+          "source": 312193,
+          "uniform_all": "18897505/56",
+          "uniform_nonfirst": "24070843/70"
+        },
+        "triggers_with_equal_key_prices": 1
+      }
+    },
+    "independently_checked_trigger_orders": 914,
+    "last": {
+      "all": {
+        "arrivals": 1534,
+        "better": 88,
+        "control_on_triggers": 414,
+        "gain": 168,
+        "loss": 0,
+        "net": 168,
+        "per_100": "8400/767",
+        "per_trigger": 1,
+        "singleton_on_triggers": 246,
+        "tied": 1446,
+        "triggers": 168,
+        "worse": 0
+      },
+      "by_database": {
+        "california_schools": {
+          "arrivals": 89,
+          "better": 6,
+          "control_on_triggers": 20,
+          "gain": 9,
+          "loss": 0,
+          "net": 9,
+          "per_100": "900/89",
+          "per_trigger": "9/10",
+          "singleton_on_triggers": 11,
+          "tied": 83,
+          "triggers": 10,
+          "worse": 0
+        },
+        "card_games": {
+          "arrivals": 191,
+          "better": 9,
+          "control_on_triggers": 50,
+          "gain": 16,
+          "loss": 0,
+          "net": 16,
+          "per_100": "1600/191",
+          "per_trigger": "8/11",
+          "singleton_on_triggers": 34,
+          "tied": 182,
+          "triggers": 22,
+          "worse": 0
+        },
+        "codebase_community": {
+          "arrivals": 186,
+          "better": 12,
+          "control_on_triggers": 40,
+          "gain": 20,
+          "loss": 0,
+          "net": 20,
+          "per_100": "1000/93",
+          "per_trigger": "20/19",
+          "singleton_on_triggers": 20,
+          "tied": 174,
+          "triggers": 19,
+          "worse": 0
+        },
+        "debit_card_specializing": {
+          "arrivals": 64,
+          "better": 4,
+          "control_on_triggers": 22,
+          "gain": 5,
+          "loss": 0,
+          "net": 5,
+          "per_100": "125/16",
+          "per_trigger": "5/7",
+          "singleton_on_triggers": 17,
+          "tied": 60,
+          "triggers": 7,
+          "worse": 0
+        },
+        "european_football_2": {
+          "arrivals": 129,
+          "better": 9,
+          "control_on_triggers": 57,
+          "gain": 26,
+          "loss": 0,
+          "net": 26,
+          "per_100": "2600/129",
+          "per_trigger": "13/9",
+          "singleton_on_triggers": 31,
+          "tied": 120,
+          "triggers": 18,
+          "worse": 0
+        },
+        "financial": {
+          "arrivals": 106,
+          "better": 9,
+          "control_on_triggers": 39,
+          "gain": 19,
+          "loss": 0,
+          "net": 19,
+          "per_100": "950/53",
+          "per_trigger": "19/14",
+          "singleton_on_triggers": 20,
+          "tied": 97,
+          "triggers": 14,
+          "worse": 0
+        },
+        "formula_1": {
+          "arrivals": 174,
+          "better": 4,
+          "control_on_triggers": 36,
+          "gain": 12,
+          "loss": 0,
+          "net": 12,
+          "per_100": "200/29",
+          "per_trigger": "3/4",
+          "singleton_on_triggers": 24,
+          "tied": 170,
+          "triggers": 16,
+          "worse": 0
+        },
+        "student_club": {
+          "arrivals": 158,
+          "better": 7,
+          "control_on_triggers": 37,
+          "gain": 12,
+          "loss": 0,
+          "net": 12,
+          "per_100": "600/79",
+          "per_trigger": "2/3",
+          "singleton_on_triggers": 25,
+          "tied": 151,
+          "triggers": 18,
+          "worse": 0
+        },
+        "superhero": {
+          "arrivals": 129,
+          "better": 10,
+          "control_on_triggers": 36,
+          "gain": 17,
+          "loss": 0,
+          "net": 17,
+          "per_100": "1700/129",
+          "per_trigger": "17/12",
+          "singleton_on_triggers": 19,
+          "tied": 119,
+          "triggers": 12,
+          "worse": 0
+        },
+        "thrombosis_prediction": {
+          "arrivals": 163,
+          "better": 11,
+          "control_on_triggers": 46,
+          "gain": 18,
+          "loss": 0,
+          "net": 18,
+          "per_100": "1800/163",
+          "per_trigger": "18/19",
+          "singleton_on_triggers": 28,
+          "tied": 152,
+          "triggers": 19,
+          "worse": 0
+        },
+        "toxicology": {
+          "arrivals": 145,
+          "better": 7,
+          "control_on_triggers": 31,
+          "gain": 14,
+          "loss": 0,
+          "net": 14,
+          "per_100": "280/29",
+          "per_trigger": "14/13",
+          "singleton_on_triggers": 17,
+          "tied": 138,
+          "triggers": 13,
+          "worse": 0
+        }
+      },
+      "by_trigger_stratum": {
+        "all_zero": {
+          "arrivals": 37,
+          "better": 25,
+          "control_on_triggers": 115,
+          "gain": 78,
+          "loss": 0,
+          "net": 78,
+          "per_100": "7800/37",
+          "per_trigger": "78/37",
+          "singleton_on_triggers": 37,
+          "tied": 12,
+          "triggers": 37,
+          "worse": 0
+        },
+        "equal_bills": {
+          "arrivals": 80,
+          "better": 0,
+          "control_on_triggers": 142,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 142,
+          "tied": 80,
+          "triggers": 80,
+          "worse": 0
+        },
+        "interior": {
+          "arrivals": 115,
+          "better": 88,
+          "control_on_triggers": 338,
+          "gain": 168,
+          "loss": 0,
+          "net": 168,
+          "per_100": "3360/23",
+          "per_trigger": "168/115",
+          "singleton_on_triggers": 170,
+          "tied": 27,
+          "triggers": 115,
+          "worse": 0
+        },
+        "interior_all_zero": {
+          "arrivals": 25,
+          "better": 25,
+          "control_on_triggers": 103,
+          "gain": 78,
+          "loss": 0,
+          "net": 78,
+          "per_100": 312,
+          "per_trigger": "78/25",
+          "singleton_on_triggers": 25,
+          "tied": 0,
+          "triggers": 25,
+          "worse": 0
+        },
+        "interior_nonzero": {
+          "arrivals": 90,
+          "better": 63,
+          "control_on_triggers": 235,
+          "gain": 90,
+          "loss": 0,
+          "net": 90,
+          "per_100": 100,
+          "per_trigger": 1,
+          "singleton_on_triggers": 145,
+          "tied": 27,
+          "triggers": 90,
+          "worse": 0
+        },
+        "last": {
+          "arrivals": 53,
+          "better": 0,
+          "control_on_triggers": 76,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 76,
+          "tied": 53,
+          "triggers": 53,
+          "worse": 0
+        },
+        "last_all_zero": {
+          "arrivals": 12,
+          "better": 0,
+          "control_on_triggers": 12,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 12,
+          "tied": 12,
+          "triggers": 12,
+          "worse": 0
+        },
+        "last_nonzero": {
+          "arrivals": 41,
+          "better": 0,
+          "control_on_triggers": 64,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 64,
+          "tied": 41,
+          "triggers": 41,
+          "worse": 0
+        },
+        "nonzero": {
+          "arrivals": 131,
+          "better": 63,
+          "control_on_triggers": 299,
+          "gain": 90,
+          "loss": 0,
+          "net": 90,
+          "per_100": "9000/131",
+          "per_trigger": "90/131",
+          "singleton_on_triggers": 209,
+          "tied": 68,
+          "triggers": 131,
+          "worse": 0
+        },
+        "unequal_bills": {
+          "arrivals": 88,
+          "better": 88,
+          "control_on_triggers": 272,
+          "gain": 168,
+          "loss": 0,
+          "net": 168,
+          "per_100": "2100/11",
+          "per_trigger": "21/11",
+          "singleton_on_triggers": 104,
+          "tied": 0,
+          "triggers": 88,
+          "worse": 0
+        }
+      },
+      "db_bootstrap": {
+        "per_100": [
+          "15600/1741",
+          "4775/353"
+        ],
+        "per_trigger": [
+          "153/182",
+          "197/167"
+        ],
+        "undefined": 0
+      },
+      "delete_one_largest": {
+        "delta": 7,
+        "q": [
+          1036
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": 161,
+          "per_100": "2300/219",
+          "per_trigger": "161/167",
+          "triggers": 167
+        }
+      },
+      "delete_one_smallest": {
+        "delta": 0,
+        "q": [
+          4,
+          12,
+          68,
+          75,
+          106,
+          113,
+          119,
+          155,
+          183,
+          230,
+          234,
+          238,
+          311,
+          327,
+          329,
+          351,
+          371,
+          385,
+          390,
+          413,
+          416,
+          426,
+          444,
+          445,
+          448,
+          473,
+          476,
+          478,
+          543,
+          555,
+          613,
+          622,
+          644,
+          700,
+          709,
+          832,
+          837,
+          878,
+          880,
+          882,
+          888,
+          896,
+          926,
+          937,
+          944,
+          947,
+          950,
+          961,
+          1002,
+          1041,
+          1050,
+          1055,
+          1064,
+          1071,
+          1085,
+          1092,
+          1099,
+          1123,
+          1166,
+          1173,
+          1186,
+          1202,
+          1203,
+          1249,
+          1264,
+          1267,
+          1340,
+          1363,
+          1366,
+          1381,
+          1402,
+          1417,
+          1435,
+          1457,
+          1460,
+          1466,
+          1467,
+          1483,
+          1503,
+          1528
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": 168,
+          "per_100": "800/73",
+          "per_trigger": "168/167",
+          "triggers": 167
+        }
+      },
+      "leave_one_database_out": {
+        "california_schools": {
+          "arrivals": 1445,
+          "net": 159,
+          "per_100": "3180/289",
+          "per_trigger": "159/158",
+          "triggers": 158
+        },
+        "card_games": {
+          "arrivals": 1343,
+          "net": 152,
+          "per_100": "15200/1343",
+          "per_trigger": "76/73",
+          "triggers": 146
+        },
+        "codebase_community": {
+          "arrivals": 1348,
+          "net": 148,
+          "per_100": "3700/337",
+          "per_trigger": "148/149",
+          "triggers": 149
+        },
+        "debit_card_specializing": {
+          "arrivals": 1470,
+          "net": 163,
+          "per_100": "1630/147",
+          "per_trigger": "163/161",
+          "triggers": 161
+        },
+        "european_football_2": {
+          "arrivals": 1405,
+          "net": 142,
+          "per_100": "2840/281",
+          "per_trigger": "71/75",
+          "triggers": 150
+        },
+        "financial": {
+          "arrivals": 1428,
+          "net": 149,
+          "per_100": "3725/357",
+          "per_trigger": "149/154",
+          "triggers": 154
+        },
+        "formula_1": {
+          "arrivals": 1360,
+          "net": 156,
+          "per_100": "195/17",
+          "per_trigger": "39/38",
+          "triggers": 152
+        },
+        "student_club": {
+          "arrivals": 1376,
+          "net": 156,
+          "per_100": "975/86",
+          "per_trigger": "26/25",
+          "triggers": 150
+        },
+        "superhero": {
+          "arrivals": 1405,
+          "net": 151,
+          "per_100": "3020/281",
+          "per_trigger": "151/156",
+          "triggers": 156
+        },
+        "thrombosis_prediction": {
+          "arrivals": 1371,
+          "net": 150,
+          "per_100": "5000/457",
+          "per_trigger": "150/149",
+          "triggers": 149
+        },
+        "toxicology": {
+          "arrivals": 1389,
+          "net": 154,
+          "per_100": "15400/1389",
+          "per_trigger": "154/155",
+          "triggers": 155
+        }
+      },
+      "triggered": {
+        "arrivals": 168,
+        "better": 88,
+        "control_on_triggers": 414,
+        "gain": 168,
+        "loss": 0,
+        "net": 168,
+        "per_100": 100,
+        "per_trigger": 1,
+        "singleton_on_triggers": 246,
+        "tied": 80,
+        "triggers": 168,
+        "worse": 0
+      }
+    },
+    "source": {
+      "all": {
+        "arrivals": 1534,
+        "better": 62,
+        "control_on_triggers": 353,
+        "gain": 142,
+        "loss": 35,
+        "net": 107,
+        "per_100": "5350/767",
+        "per_trigger": "107/168",
+        "singleton_on_triggers": 246,
+        "tied": 1437,
+        "triggers": 168,
+        "worse": 35
+      },
+      "by_database": {
+        "california_schools": {
+          "arrivals": 89,
+          "better": 4,
+          "control_on_triggers": 25,
+          "gain": 15,
+          "loss": 1,
+          "net": 14,
+          "per_100": "1400/89",
+          "per_trigger": "7/5",
+          "singleton_on_triggers": 11,
+          "tied": 84,
+          "triggers": 10,
+          "worse": 1
+        },
+        "card_games": {
+          "arrivals": 191,
+          "better": 6,
+          "control_on_triggers": 41,
+          "gain": 13,
+          "loss": 6,
+          "net": 7,
+          "per_100": "700/191",
+          "per_trigger": "7/22",
+          "singleton_on_triggers": 34,
+          "tied": 179,
+          "triggers": 22,
+          "worse": 6
+        },
+        "codebase_community": {
+          "arrivals": 186,
+          "better": 6,
+          "control_on_triggers": 29,
+          "gain": 10,
+          "loss": 1,
+          "net": 9,
+          "per_100": "150/31",
+          "per_trigger": "9/19",
+          "singleton_on_triggers": 20,
+          "tied": 179,
+          "triggers": 19,
+          "worse": 1
+        },
+        "debit_card_specializing": {
+          "arrivals": 64,
+          "better": 2,
+          "control_on_triggers": 19,
+          "gain": 3,
+          "loss": 1,
+          "net": 2,
+          "per_100": "25/8",
+          "per_trigger": "2/7",
+          "singleton_on_triggers": 17,
+          "tied": 61,
+          "triggers": 7,
+          "worse": 1
+        },
+        "european_football_2": {
+          "arrivals": 129,
+          "better": 11,
+          "control_on_triggers": 61,
+          "gain": 31,
+          "loss": 1,
+          "net": 30,
+          "per_100": "1000/43",
+          "per_trigger": "5/3",
+          "singleton_on_triggers": 31,
+          "tied": 117,
+          "triggers": 18,
+          "worse": 1
+        },
+        "financial": {
+          "arrivals": 106,
+          "better": 6,
+          "control_on_triggers": 34,
+          "gain": 16,
+          "loss": 2,
+          "net": 14,
+          "per_100": "700/53",
+          "per_trigger": 1,
+          "singleton_on_triggers": 20,
+          "tied": 98,
+          "triggers": 14,
+          "worse": 2
+        },
+        "formula_1": {
+          "arrivals": 174,
+          "better": 6,
+          "control_on_triggers": 38,
+          "gain": 21,
+          "loss": 7,
+          "net": 14,
+          "per_100": "700/87",
+          "per_trigger": "7/8",
+          "singleton_on_triggers": 24,
+          "tied": 161,
+          "triggers": 16,
+          "worse": 7
+        },
+        "student_club": {
+          "arrivals": 158,
+          "better": 6,
+          "control_on_triggers": 27,
+          "gain": 8,
+          "loss": 6,
+          "net": 2,
+          "per_100": "100/79",
+          "per_trigger": "1/9",
+          "singleton_on_triggers": 25,
+          "tied": 146,
+          "triggers": 18,
+          "worse": 6
+        },
+        "superhero": {
+          "arrivals": 129,
+          "better": 4,
+          "control_on_triggers": 25,
+          "gain": 7,
+          "loss": 1,
+          "net": 6,
+          "per_100": "200/43",
+          "per_trigger": "1/2",
+          "singleton_on_triggers": 19,
+          "tied": 124,
+          "triggers": 12,
+          "worse": 1
+        },
+        "thrombosis_prediction": {
+          "arrivals": 163,
+          "better": 7,
+          "control_on_triggers": 33,
+          "gain": 10,
+          "loss": 5,
+          "net": 5,
+          "per_100": "500/163",
+          "per_trigger": "5/19",
+          "singleton_on_triggers": 28,
+          "tied": 151,
+          "triggers": 19,
+          "worse": 5
+        },
+        "toxicology": {
+          "arrivals": 145,
+          "better": 4,
+          "control_on_triggers": 21,
+          "gain": 8,
+          "loss": 4,
+          "net": 4,
+          "per_100": "80/29",
+          "per_trigger": "4/13",
+          "singleton_on_triggers": 17,
+          "tied": 137,
+          "triggers": 13,
+          "worse": 4
+        }
+      },
+      "by_trigger_stratum": {
+        "all_zero": {
+          "arrivals": 37,
+          "better": 37,
+          "control_on_triggers": 133,
+          "gain": 96,
+          "loss": 0,
+          "net": 96,
+          "per_100": "9600/37",
+          "per_trigger": "96/37",
+          "singleton_on_triggers": 37,
+          "tied": 0,
+          "triggers": 37,
+          "worse": 0
+        },
+        "equal_bills": {
+          "arrivals": 71,
+          "better": 0,
+          "control_on_triggers": 106,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 106,
+          "tied": 71,
+          "triggers": 71,
+          "worse": 0
+        },
+        "interior": {
+          "arrivals": 115,
+          "better": 42,
+          "control_on_triggers": 224,
+          "gain": 80,
+          "loss": 26,
+          "net": 54,
+          "per_100": "1080/23",
+          "per_trigger": "54/115",
+          "singleton_on_triggers": 170,
+          "tied": 47,
+          "triggers": 115,
+          "worse": 26
+        },
+        "interior_all_zero": {
+          "arrivals": 25,
+          "better": 25,
+          "control_on_triggers": 78,
+          "gain": 53,
+          "loss": 0,
+          "net": 53,
+          "per_100": 212,
+          "per_trigger": "53/25",
+          "singleton_on_triggers": 25,
+          "tied": 0,
+          "triggers": 25,
+          "worse": 0
+        },
+        "interior_nonzero": {
+          "arrivals": 90,
+          "better": 17,
+          "control_on_triggers": 146,
+          "gain": 27,
+          "loss": 26,
+          "net": 1,
+          "per_100": "10/9",
+          "per_trigger": "1/90",
+          "singleton_on_triggers": 145,
+          "tied": 47,
+          "triggers": 90,
+          "worse": 26
+        },
+        "last": {
+          "arrivals": 53,
+          "better": 20,
+          "control_on_triggers": 129,
+          "gain": 62,
+          "loss": 9,
+          "net": 53,
+          "per_100": 100,
+          "per_trigger": 1,
+          "singleton_on_triggers": 76,
+          "tied": 24,
+          "triggers": 53,
+          "worse": 9
+        },
+        "last_all_zero": {
+          "arrivals": 12,
+          "better": 12,
+          "control_on_triggers": 55,
+          "gain": 43,
+          "loss": 0,
+          "net": 43,
+          "per_100": "1075/3",
+          "per_trigger": "43/12",
+          "singleton_on_triggers": 12,
+          "tied": 0,
+          "triggers": 12,
+          "worse": 0
+        },
+        "last_nonzero": {
+          "arrivals": 41,
+          "better": 8,
+          "control_on_triggers": 74,
+          "gain": 19,
+          "loss": 9,
+          "net": 10,
+          "per_100": "1000/41",
+          "per_trigger": "10/41",
+          "singleton_on_triggers": 64,
+          "tied": 24,
+          "triggers": 41,
+          "worse": 9
+        },
+        "nonzero": {
+          "arrivals": 131,
+          "better": 25,
+          "control_on_triggers": 220,
+          "gain": 46,
+          "loss": 35,
+          "net": 11,
+          "per_100": "1100/131",
+          "per_trigger": "11/131",
+          "singleton_on_triggers": 209,
+          "tied": 71,
+          "triggers": 131,
+          "worse": 35
+        },
+        "unequal_bills": {
+          "arrivals": 97,
+          "better": 62,
+          "control_on_triggers": 247,
+          "gain": 142,
+          "loss": 35,
+          "net": 107,
+          "per_100": "10700/97",
+          "per_trigger": "107/97",
+          "singleton_on_triggers": 140,
+          "tied": 0,
+          "triggers": 97,
+          "worse": 35
+        }
+      },
+      "db_bootstrap": {
+        "per_100": [
+          "6400/1603",
+          "4100/367"
+        ],
+        "per_trigger": [
+          "29/78",
+          "143/147"
+        ],
+        "undefined": 0
+      },
+      "delete_one_largest": {
+        "delta": 7,
+        "q": [
+          880,
+          1041
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": 100,
+          "per_100": "10000/1533",
+          "per_trigger": "100/167",
+          "triggers": 167
+        }
+      },
+      "delete_one_smallest": {
+        "delta": -1,
+        "q": [
+          68,
+          155,
+          183,
+          230,
+          238,
+          311,
+          329,
+          371,
+          413,
+          416,
+          444,
+          445,
+          448,
+          709,
+          837,
+          878,
+          888,
+          896,
+          926,
+          947,
+          950,
+          961,
+          1085,
+          1166,
+          1173,
+          1202,
+          1203,
+          1264,
+          1340,
+          1381,
+          1457,
+          1460,
+          1466,
+          1467,
+          1528
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": 108,
+          "per_100": "3600/511",
+          "per_trigger": "108/167",
+          "triggers": 167
+        }
+      },
+      "leave_one_database_out": {
+        "california_schools": {
+          "arrivals": 1445,
+          "net": 93,
+          "per_100": "1860/289",
+          "per_trigger": "93/158",
+          "triggers": 158
+        },
+        "card_games": {
+          "arrivals": 1343,
+          "net": 100,
+          "per_100": "10000/1343",
+          "per_trigger": "50/73",
+          "triggers": 146
+        },
+        "codebase_community": {
+          "arrivals": 1348,
+          "net": 98,
+          "per_100": "2450/337",
+          "per_trigger": "98/149",
+          "triggers": 149
+        },
+        "debit_card_specializing": {
+          "arrivals": 1470,
+          "net": 105,
+          "per_100": "50/7",
+          "per_trigger": "15/23",
+          "triggers": 161
+        },
+        "european_football_2": {
+          "arrivals": 1405,
+          "net": 77,
+          "per_100": "1540/281",
+          "per_trigger": "77/150",
+          "triggers": 150
+        },
+        "financial": {
+          "arrivals": 1428,
+          "net": 93,
+          "per_100": "775/119",
+          "per_trigger": "93/154",
+          "triggers": 154
+        },
+        "formula_1": {
+          "arrivals": 1360,
+          "net": 93,
+          "per_100": "465/68",
+          "per_trigger": "93/152",
+          "triggers": 152
+        },
+        "student_club": {
+          "arrivals": 1376,
+          "net": 105,
+          "per_100": "2625/344",
+          "per_trigger": "7/10",
+          "triggers": 150
+        },
+        "superhero": {
+          "arrivals": 1405,
+          "net": 101,
+          "per_100": "2020/281",
+          "per_trigger": "101/156",
+          "triggers": 156
+        },
+        "thrombosis_prediction": {
+          "arrivals": 1371,
+          "net": 102,
+          "per_100": "3400/457",
+          "per_trigger": "102/149",
+          "triggers": 149
+        },
+        "toxicology": {
+          "arrivals": 1389,
+          "net": 103,
+          "per_100": "10300/1389",
+          "per_trigger": "103/155",
+          "triggers": 155
+        }
+      },
+      "triggered": {
+        "arrivals": 168,
+        "better": 62,
+        "control_on_triggers": 353,
+        "gain": 142,
+        "loss": 35,
+        "net": 107,
+        "per_100": "2675/42",
+        "per_trigger": "107/168",
+        "singleton_on_triggers": 246,
+        "tied": 71,
+        "triggers": 168,
+        "worse": 35
+      }
+    },
+    "status_counts": {
+      "structural_identical_order": 502,
+      "structural_zero_calls": 852,
+      "union_measured": 180
+    },
+    "uniform_all": {
+      "all": {
+        "arrivals": 1534,
+        "better": 114,
+        "control_on_triggers": "39451/105",
+        "gain": "125189/840",
+        "loss": "5407/280",
+        "net": "13621/105",
+        "per_100": "136210/16107",
+        "per_trigger": "13621/17640",
+        "singleton_on_triggers": 246,
+        "tied": 1385,
+        "triggers": 168,
+        "worse": 35
+      },
+      "by_database": {
+        "california_schools": {
+          "arrivals": 89,
+          "better": 9,
+          "control_on_triggers": "2563/105",
+          "gain": "1483/105",
+          "loss": "5/7",
+          "net": "1408/105",
+          "per_100": "28160/1869",
+          "per_trigger": "704/525",
+          "singleton_on_triggers": 11,
+          "tied": 79,
+          "triggers": 10,
+          "worse": 1
+        },
+        "card_games": {
+          "arrivals": 191,
+          "better": 11,
+          "control_on_triggers": "2623/60",
+          "gain": "1637/120",
+          "loss": "157/40",
+          "net": "583/60",
+          "per_100": "2915/573",
+          "per_trigger": "53/120",
+          "singleton_on_triggers": 34,
+          "tied": 174,
+          "triggers": 22,
+          "worse": 6
+        },
+        "codebase_community": {
+          "arrivals": 186,
+          "better": 14,
+          "control_on_triggers": "4469/140",
+          "gain": "1781/140",
+          "loss": "4/5",
+          "net": "1669/140",
+          "per_100": "8345/1302",
+          "per_trigger": "1669/2660",
+          "singleton_on_triggers": 20,
+          "tied": 171,
+          "triggers": 19,
+          "worse": 1
+        },
+        "debit_card_specializing": {
+          "arrivals": 64,
+          "better": 5,
+          "control_on_triggers": "696/35",
+          "gain": "23/7",
+          "loss": "2/5",
+          "net": "101/35",
+          "per_100": "505/112",
+          "per_trigger": "101/245",
+          "singleton_on_triggers": 17,
+          "tied": 58,
+          "triggers": 7,
+          "worse": 1
+        },
+        "european_football_2": {
+          "arrivals": 129,
+          "better": 14,
+          "control_on_triggers": "872/15",
+          "gain": "1673/60",
+          "loss": "3/4",
+          "net": "407/15",
+          "per_100": "8140/387",
+          "per_trigger": "407/270",
+          "singleton_on_triggers": 31,
+          "tied": 114,
+          "triggers": 18,
+          "worse": 1
+        },
+        "financial": {
+          "arrivals": 106,
+          "better": 12,
+          "control_on_triggers": "2013/56",
+          "gain": "123/7",
+          "loss": "13/8",
+          "net": "893/56",
+          "per_100": "22325/1484",
+          "per_trigger": "893/784",
+          "singleton_on_triggers": 20,
+          "tied": 92,
+          "triggers": 14,
+          "worse": 2
+        },
+        "formula_1": {
+          "arrivals": 174,
+          "better": 8,
+          "control_on_triggers": "2383/60",
+          "gain": "16193/840",
+          "loss": "997/280",
+          "net": "943/60",
+          "per_100": "4715/522",
+          "per_trigger": "943/960",
+          "singleton_on_triggers": 24,
+          "tied": 159,
+          "triggers": 16,
+          "worse": 7
+        },
+        "student_club": {
+          "arrivals": 158,
+          "better": 9,
+          "control_on_triggers": "4231/140",
+          "gain": "1191/140",
+          "loss": "23/7",
+          "net": "731/140",
+          "per_100": "3655/1106",
+          "per_trigger": "731/2520",
+          "singleton_on_triggers": 25,
+          "tied": 143,
+          "triggers": 18,
+          "worse": 6
+        },
+        "superhero": {
+          "arrivals": 129,
+          "better": 10,
+          "control_on_triggers": "1629/56",
+          "gain": "1807/168",
+          "loss": "2/3",
+          "net": "565/56",
+          "per_100": "14125/1806",
+          "per_trigger": "565/672",
+          "singleton_on_triggers": 19,
+          "tied": 118,
+          "triggers": 12,
+          "worse": 1
+        },
+        "thrombosis_prediction": {
+          "arrivals": 163,
+          "better": 14,
+          "control_on_triggers": "15961/420",
+          "gain": "251/21",
+          "loss": "39/20",
+          "net": "4201/420",
+          "per_100": "21005/3423",
+          "per_trigger": "4201/7980",
+          "singleton_on_triggers": 28,
+          "tied": 144,
+          "triggers": 19,
+          "worse": 5
+        },
+        "toxicology": {
+          "arrivals": 145,
+          "better": 8,
+          "control_on_triggers": "5183/210",
+          "gain": "326/35",
+          "loss": "49/30",
+          "net": "1613/210",
+          "per_100": "3226/609",
+          "per_trigger": "1613/2730",
+          "singleton_on_triggers": 17,
+          "tied": 133,
+          "triggers": 13,
+          "worse": 4
+        }
+      },
+      "by_trigger_stratum": {
+        "all_zero": {
+          "arrivals": 37,
+          "better": 37,
+          "control_on_triggers": "20785/168",
+          "gain": "14569/168",
+          "loss": 0,
+          "net": "14569/168",
+          "per_100": "364225/1554",
+          "per_trigger": "14569/6216",
+          "singleton_on_triggers": 37,
+          "tied": 0,
+          "triggers": 37,
+          "worse": 0
+        },
+        "equal_bills": {
+          "arrivals": 19,
+          "better": 0,
+          "control_on_triggers": 38,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 38,
+          "tied": 19,
+          "triggers": 19,
+          "worse": 0
+        },
+        "interior": {
+          "arrivals": 115,
+          "better": 88,
+          "control_on_triggers": "17931/70",
+          "gain": "82799/840",
+          "loss": "10427/840",
+          "net": "6031/70",
+          "per_100": "12062/161",
+          "per_trigger": "6031/8050",
+          "singleton_on_triggers": 170,
+          "tied": 1,
+          "triggers": 115,
+          "worse": 26
+        },
+        "interior_all_zero": {
+          "arrivals": 25,
+          "better": 25,
+          "control_on_triggers": "32677/420",
+          "gain": "22177/420",
+          "loss": 0,
+          "net": "22177/420",
+          "per_100": "22177/105",
+          "per_trigger": "22177/10500",
+          "singleton_on_triggers": 25,
+          "tied": 0,
+          "triggers": 25,
+          "worse": 0
+        },
+        "interior_nonzero": {
+          "arrivals": 90,
+          "better": 63,
+          "control_on_triggers": "74909/420",
+          "gain": "2563/56",
+          "loss": "10427/840",
+          "net": "14009/420",
+          "per_100": "14009/378",
+          "per_trigger": "14009/37800",
+          "singleton_on_triggers": 145,
+          "tied": 1,
+          "triggers": 90,
+          "worse": 26
+        },
+        "last": {
+          "arrivals": 53,
+          "better": 26,
+          "control_on_triggers": "3587/30",
+          "gain": "1413/28",
+          "loss": "2897/420",
+          "net": "1307/30",
+          "per_100": "13070/159",
+          "per_trigger": "1307/1590",
+          "singleton_on_triggers": 76,
+          "tied": 18,
+          "triggers": 53,
+          "worse": 9
+        },
+        "last_all_zero": {
+          "arrivals": 12,
+          "better": 12,
+          "control_on_triggers": "12857/280",
+          "gain": "9497/280",
+          "loss": 0,
+          "net": "9497/280",
+          "per_100": "47485/168",
+          "per_trigger": "9497/3360",
+          "singleton_on_triggers": 12,
+          "tied": 0,
+          "triggers": 12,
+          "worse": 0
+        },
+        "last_nonzero": {
+          "arrivals": 41,
+          "better": 14,
+          "control_on_triggers": "12373/168",
+          "gain": "4633/280",
+          "loss": "2897/420",
+          "net": "1621/168",
+          "per_100": "40525/1722",
+          "per_trigger": "1621/6888",
+          "singleton_on_triggers": 64,
+          "tied": 18,
+          "triggers": 41,
+          "worse": 9
+        },
+        "nonzero": {
+          "arrivals": 131,
+          "better": 77,
+          "control_on_triggers": "70561/280",
+          "gain": "2181/35",
+          "loss": "5407/280",
+          "net": "12041/280",
+          "per_100": "60205/1834",
+          "per_trigger": "12041/36680",
+          "singleton_on_triggers": 209,
+          "tied": 19,
+          "triggers": 131,
+          "worse": 35
+        },
+        "unequal_bills": {
+          "arrivals": 149,
+          "better": 114,
+          "control_on_triggers": "35461/105",
+          "gain": "125189/840",
+          "loss": "5407/280",
+          "net": "13621/105",
+          "per_100": "272420/3129",
+          "per_trigger": "13621/15645",
+          "singleton_on_triggers": 208,
+          "tied": 0,
+          "triggers": 149,
+          "worse": 35
+        }
+      },
+      "db_bootstrap": {
+        "per_100": [
+          "403225/67452",
+          "47800/4053"
+        ],
+        "per_trigger": [
+          "29133/52360",
+          "12501/12110"
+        ],
+        "undefined": 0
+      },
+      "delete_one_largest": {
+        "delta": "49/8",
+        "q": [
+          880,
+          1041
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": "103823/840",
+          "per_100": "519115/64386",
+          "per_trigger": "103823/140280",
+          "triggers": 167
+        }
+      },
+      "delete_one_smallest": {
+        "delta": "-9/8",
+        "q": [
+          947
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": "109913/840",
+          "per_100": "549565/64386",
+          "per_trigger": "109913/140280",
+          "triggers": 167
+        }
+      },
+      "expected_draw_effects_on_triggers": {
+        "better": "11047/168",
+        "by_signed_delta": {
+          "-3": "5/12",
+          "-2": "221/140",
+          "-1": "4173/280",
+          "0": "7169/84",
+          "1": "929/35",
+          "2": "15649/840",
+          "3": "521/56",
+          "4": "787/168",
+          "5": "481/168",
+          "6": "13/7",
+          "7": "15/8"
+        },
+        "gross_added": "5407/280",
+        "gross_saved": "125189/840",
+        "tied": "7169/84",
+        "worse": "2839/168"
+      },
+      "leave_one_database_out": {
+        "california_schools": {
+          "arrivals": 1445,
+          "net": "4071/35",
+          "per_100": "16284/2023",
+          "per_trigger": "4071/5530",
+          "triggers": 158
+        },
+        "card_games": {
+          "arrivals": 1343,
+          "net": "16801/140",
+          "per_100": "84005/9401",
+          "per_trigger": "16801/20440",
+          "triggers": 146
+        },
+        "codebase_community": {
+          "arrivals": 1348,
+          "net": "49477/420",
+          "per_100": "247385/28308",
+          "per_trigger": "49477/62580",
+          "triggers": 149
+        },
+        "debit_card_specializing": {
+          "arrivals": 1470,
+          "net": "13318/105",
+          "per_100": "26636/3087",
+          "per_trigger": "13318/16905",
+          "triggers": 161
+        },
+        "european_football_2": {
+          "arrivals": 1405,
+          "net": "10772/105",
+          "per_100": "43088/5901",
+          "per_trigger": "5386/7875",
+          "triggers": 150
+        },
+        "financial": {
+          "arrivals": 1428,
+          "net": "95573/840",
+          "per_100": "477865/59976",
+          "per_trigger": "95573/129360",
+          "triggers": 154
+        },
+        "formula_1": {
+          "arrivals": 1360,
+          "net": "15961/140",
+          "per_100": "15961/1904",
+          "per_trigger": "15961/21280",
+          "triggers": 152
+        },
+        "student_club": {
+          "arrivals": 1376,
+          "net": "52291/420",
+          "per_100": "261455/28896",
+          "per_trigger": "52291/63000",
+          "triggers": 150
+        },
+        "superhero": {
+          "arrivals": 1405,
+          "net": "100493/840",
+          "per_100": "100493/11802",
+          "per_trigger": "100493/131040",
+          "triggers": 156
+        },
+        "thrombosis_prediction": {
+          "arrivals": 1371,
+          "net": "16761/140",
+          "per_100": "27935/3199",
+          "per_trigger": "16761/20860",
+          "triggers": 149
+        },
+        "toxicology": {
+          "arrivals": 1389,
+          "net": "8543/70",
+          "per_100": "85430/9723",
+          "per_trigger": "8543/10850",
+          "triggers": 155
+        }
+      },
+      "triggered": {
+        "arrivals": 168,
+        "better": 114,
+        "control_on_triggers": "39451/105",
+        "gain": "125189/840",
+        "loss": "5407/280",
+        "net": "13621/105",
+        "per_100": "68105/882",
+        "per_trigger": "13621/17640",
+        "singleton_on_triggers": 246,
+        "tied": 19,
+        "triggers": 168,
+        "worse": 35
+      }
+    },
+    "uniform_nonfirst": {
+      "all": {
+        "arrivals": 1534,
+        "better": 113,
+        "control_on_triggers": "26641/70",
+        "gain": "1051/7",
+        "loss": "1089/70",
+        "net": "9421/70",
+        "per_100": "47105/5369",
+        "per_trigger": "9421/11760",
+        "singleton_on_triggers": 246,
+        "tied": 1395,
+        "triggers": 168,
+        "worse": 26
+      },
+      "by_database": {
+        "california_schools": {
+          "arrivals": 89,
+          "better": 8,
+          "control_on_triggers": "341/14",
+          "gain": "589/42",
+          "loss": "2/3",
+          "net": "187/14",
+          "per_100": "9350/623",
+          "per_trigger": "187/140",
+          "singleton_on_triggers": 11,
+          "tied": 80,
+          "triggers": 10,
+          "worse": 1
+        },
+        "card_games": {
+          "arrivals": 191,
+          "better": 11,
+          "control_on_triggers": "667/15",
+          "gain": "2927/210",
+          "loss": "243/70",
+          "net": "157/15",
+          "per_100": "3140/573",
+          "per_trigger": "157/330",
+          "singleton_on_triggers": 34,
+          "tied": 175,
+          "triggers": 22,
+          "worse": 5
+        },
+        "codebase_community": {
+          "arrivals": 186,
+          "better": 14,
+          "control_on_triggers": "389/12",
+          "gain": "79/6",
+          "loss": "3/4",
+          "net": "149/12",
+          "per_100": "3725/558",
+          "per_trigger": "149/228",
+          "singleton_on_triggers": 20,
+          "tied": 171,
+          "triggers": 19,
+          "worse": 1
+        },
+        "debit_card_specializing": {
+          "arrivals": 64,
+          "better": 5,
+          "control_on_triggers": 20,
+          "gain": "13/4",
+          "loss": "1/4",
+          "net": 3,
+          "per_100": "75/16",
+          "per_trigger": "3/7",
+          "singleton_on_triggers": 17,
+          "tied": 58,
+          "triggers": 7,
+          "worse": 1
+        },
+        "european_football_2": {
+          "arrivals": 129,
+          "better": 14,
+          "control_on_triggers": "8083/140",
+          "gain": "11509/420",
+          "loss": "2/3",
+          "net": "3743/140",
+          "per_100": "18715/903",
+          "per_trigger": "3743/2520",
+          "singleton_on_triggers": 31,
+          "tied": 114,
+          "triggers": 18,
+          "worse": 1
+        },
+        "financial": {
+          "arrivals": 106,
+          "better": 12,
+          "control_on_triggers": "7583/210",
+          "gain": "3713/210",
+          "loss": "11/7",
+          "net": "3383/210",
+          "per_100": "16915/1113",
+          "per_trigger": "3383/2940",
+          "singleton_on_triggers": 20,
+          "tied": 92,
+          "triggers": 14,
+          "worse": 2
+        },
+        "formula_1": {
+          "arrivals": 174,
+          "better": 8,
+          "control_on_triggers": "845/21",
+          "gain": "1601/84",
+          "loss": "79/28",
+          "net": "341/21",
+          "per_100": "17050/1827",
+          "per_trigger": "341/336",
+          "singleton_on_triggers": 24,
+          "tied": 161,
+          "triggers": 16,
+          "worse": 5
+        },
+        "student_club": {
+          "arrivals": 158,
+          "better": 9,
+          "control_on_triggers": "154/5",
+          "gain": "251/30",
+          "loss": "77/30",
+          "net": "29/5",
+          "per_100": "290/79",
+          "per_trigger": "29/90",
+          "singleton_on_triggers": 25,
+          "tied": 145,
+          "triggers": 18,
+          "worse": 4
+        },
+        "superhero": {
+          "arrivals": 129,
+          "better": 10,
+          "control_on_triggers": "12647/420",
+          "gain": "4877/420",
+          "loss": "1/2",
+          "net": "4667/420",
+          "per_100": "23335/2709",
+          "per_trigger": "4667/5040",
+          "singleton_on_triggers": 19,
+          "tied": 118,
+          "triggers": 12,
+          "worse": 1
+        },
+        "thrombosis_prediction": {
+          "arrivals": 163,
+          "better": 14,
+          "control_on_triggers": "16327/420",
+          "gain": "73/6",
+          "loss": "181/140",
+          "net": "4567/420",
+          "per_100": "22835/3423",
+          "per_trigger": "4567/7980",
+          "singleton_on_triggers": 28,
+          "tied": 146,
+          "triggers": 19,
+          "worse": 3
+        },
+        "toxicology": {
+          "arrivals": 145,
+          "better": 8,
+          "control_on_triggers": "535/21",
+          "gain": "199/21",
+          "loss": 1,
+          "net": "178/21",
+          "per_100": "3560/609",
+          "per_trigger": "178/273",
+          "singleton_on_triggers": 17,
+          "tied": 135,
+          "triggers": 13,
+          "worse": 2
+        }
+      },
+      "by_trigger_stratum": {
+        "all_zero": {
+          "arrivals": 37,
+          "better": 37,
+          "control_on_triggers": "25367/210",
+          "gain": "17597/210",
+          "loss": 0,
+          "net": "17597/210",
+          "per_100": "175970/777",
+          "per_trigger": "17597/7770",
+          "singleton_on_triggers": 37,
+          "tied": 0,
+          "triggers": 37,
+          "worse": 0
+        },
+        "equal_bills": {
+          "arrivals": 29,
+          "better": 0,
+          "control_on_triggers": 57,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": 0,
+          "per_trigger": 0,
+          "singleton_on_triggers": 57,
+          "tied": 29,
+          "triggers": 29,
+          "worse": 0
+        },
+        "interior": {
+          "arrivals": 115,
+          "better": 88,
+          "control_on_triggers": "55397/210",
+          "gain": "7213/70",
+          "loss": "971/105",
+          "net": "19697/210",
+          "per_100": "39394/483",
+          "per_trigger": "19697/24150",
+          "singleton_on_triggers": 170,
+          "tied": 10,
+          "triggers": 115,
+          "worse": 17
+        },
+        "interior_all_zero": {
+          "arrivals": 25,
+          "better": 25,
+          "control_on_triggers": "16337/210",
+          "gain": "11087/210",
+          "loss": 0,
+          "net": "11087/210",
+          "per_100": "22174/105",
+          "per_trigger": "11087/5250",
+          "singleton_on_triggers": 25,
+          "tied": 0,
+          "triggers": 25,
+          "worse": 0
+        },
+        "interior_nonzero": {
+          "arrivals": 90,
+          "better": 63,
+          "control_on_triggers": 186,
+          "gain": "5276/105",
+          "loss": "971/105",
+          "net": 41,
+          "per_100": "410/9",
+          "per_trigger": "41/90",
+          "singleton_on_triggers": 145,
+          "tied": 10,
+          "triggers": 90,
+          "worse": 17
+        },
+        "last": {
+          "arrivals": 53,
+          "better": 25,
+          "control_on_triggers": "12263/105",
+          "gain": "471/10",
+          "loss": "265/42",
+          "net": "4283/105",
+          "per_100": "85660/1113",
+          "per_trigger": "4283/5565",
+          "singleton_on_triggers": 76,
+          "tied": 19,
+          "triggers": 53,
+          "worse": 9
+        },
+        "last_all_zero": {
+          "arrivals": 12,
+          "better": 12,
+          "control_on_triggers": 43,
+          "gain": 31,
+          "loss": 0,
+          "net": 31,
+          "per_100": "775/3",
+          "per_trigger": "31/12",
+          "singleton_on_triggers": 12,
+          "tied": 0,
+          "triggers": 12,
+          "worse": 0
+        },
+        "last_nonzero": {
+          "arrivals": 41,
+          "better": 13,
+          "control_on_triggers": "7748/105",
+          "gain": "161/10",
+          "loss": "265/42",
+          "net": "1028/105",
+          "per_100": "20560/861",
+          "per_trigger": "1028/4305",
+          "singleton_on_triggers": 64,
+          "tied": 19,
+          "triggers": 41,
+          "worse": 9
+        },
+        "nonzero": {
+          "arrivals": 131,
+          "better": 76,
+          "control_on_triggers": "27278/105",
+          "gain": "13933/210",
+          "loss": "1089/70",
+          "net": "5333/105",
+          "per_100": "106660/2751",
+          "per_trigger": "5333/13755",
+          "singleton_on_triggers": 209,
+          "tied": 29,
+          "triggers": 131,
+          "worse": 26
+        },
+        "unequal_bills": {
+          "arrivals": 139,
+          "better": 113,
+          "control_on_triggers": "22651/70",
+          "gain": "1051/7",
+          "loss": "1089/70",
+          "net": "9421/70",
+          "per_100": "94210/973",
+          "per_trigger": "9421/9730",
+          "singleton_on_triggers": 189,
+          "tied": 0,
+          "triggers": 139,
+          "worse": 26
+        }
+      },
+      "db_bootstrap": {
+        "per_100": [
+          "206740/32403",
+          "190885/15939"
+        ],
+        "per_trigger": [
+          "47323/79800",
+          "33517/31920"
+        ],
+        "undefined": 0
+      },
+      "delete_one_largest": {
+        "delta": 6,
+        "q": [
+          880,
+          1041
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": "9001/70",
+          "per_100": "90010/10731",
+          "per_trigger": "9001/11690",
+          "triggers": 167
+        }
+      },
+      "delete_one_smallest": {
+        "delta": "-8/7",
+        "q": [
+          947
+        ],
+        "remaining": {
+          "arrivals": 1533,
+          "net": "9501/70",
+          "per_100": "31670/3577",
+          "per_trigger": "9501/11690",
+          "triggers": 167
+        }
+      },
+      "expected_draw_effects_on_triggers": {
+        "better": "9263/140",
+        "by_signed_delta": {
+          "-3": "17/35",
+          "-2": "40/21",
+          "-1": "2161/210",
+          "0": "7489/84",
+          "1": "3679/140",
+          "2": "8063/420",
+          "3": "3931/420",
+          "4": "24/5",
+          "5": "298/105",
+          "6": "11/6",
+          "7": "13/7"
+        },
+        "gross_added": "1089/70",
+        "gross_saved": "1051/7",
+        "tied": "7489/84",
+        "worse": "2663/210"
+      },
+      "leave_one_database_out": {
+        "california_schools": {
+          "arrivals": 1445,
+          "net": "4243/35",
+          "per_100": "16972/2023",
+          "per_trigger": "4243/5530",
+          "triggers": 158
+        },
+        "card_games": {
+          "arrivals": 1343,
+          "net": "5213/42",
+          "per_100": "260650/28203",
+          "per_trigger": "5213/6132",
+          "triggers": 146
+        },
+        "codebase_community": {
+          "arrivals": 1348,
+          "net": "51311/420",
+          "per_100": "256555/28308",
+          "per_trigger": "51311/62580",
+          "triggers": 149
+        },
+        "debit_card_specializing": {
+          "arrivals": 1470,
+          "net": "9211/70",
+          "per_100": "9211/1029",
+          "per_trigger": "9211/11270",
+          "triggers": 161
+        },
+        "european_football_2": {
+          "arrivals": 1405,
+          "net": "2157/20",
+          "per_100": "2157/281",
+          "per_trigger": "719/1000",
+          "triggers": 150
+        },
+        "financial": {
+          "arrivals": 1428,
+          "net": "2488/21",
+          "per_100": "62200/7497",
+          "per_trigger": "1244/1617",
+          "triggers": 154
+        },
+        "formula_1": {
+          "arrivals": 1360,
+          "net": "24853/210",
+          "per_100": "24853/2856",
+          "per_trigger": "24853/31920",
+          "triggers": 152
+        },
+        "student_club": {
+          "arrivals": 1376,
+          "net": "1803/14",
+          "per_100": "45075/4816",
+          "per_trigger": "601/700",
+          "triggers": 150
+        },
+        "superhero": {
+          "arrivals": 1405,
+          "net": "51859/420",
+          "per_100": "51859/5901",
+          "per_trigger": "51859/65520",
+          "triggers": 156
+        },
+        "thrombosis_prediction": {
+          "arrivals": 1371,
+          "net": "51959/420",
+          "per_100": "259795/28791",
+          "per_trigger": "51959/62580",
+          "triggers": 149
+        },
+        "toxicology": {
+          "arrivals": 1389,
+          "net": "26483/210",
+          "per_100": "264830/29169",
+          "per_trigger": "26483/32550",
+          "triggers": 155
+        }
+      },
+      "triggered": {
+        "arrivals": 168,
+        "better": 113,
+        "control_on_triggers": "26641/70",
+        "gain": "1051/7",
+        "loss": "1089/70",
+        "net": "9421/70",
+        "per_100": "47105/588",
+        "per_trigger": "9421/11760",
+        "singleton_on_triggers": 246,
+        "tied": 29,
+        "triggers": 168,
+        "worse": 26
+      }
+    }
+  },
+  "method": {
+    "contrasts": "control minus singleton",
+    "draws": 10000,
+    "seed": 20261202,
+    "units": "database"
+  },
+  "shared_trigger_source_bill_strata": {
+    "equal": {
+      "guarded": {
+        "last": {
+          "arrivals": 61,
+          "better": 34,
+          "control_on_triggers": 150,
+          "gain": 72,
+          "loss": 0,
+          "net": 72,
+          "per_100": "7200/61",
+          "per_trigger": "72/61",
+          "singleton_on_triggers": 78,
+          "tied": 27,
+          "triggers": 61,
+          "worse": 0
+        },
+        "source": {
+          "arrivals": 61,
+          "better": 23,
+          "control_on_triggers": 122,
+          "gain": 58,
+          "loss": 14,
+          "net": 44,
+          "per_100": "4400/61",
+          "per_trigger": "44/61",
+          "singleton_on_triggers": 78,
+          "tied": 24,
+          "triggers": 61,
+          "worse": 14
+        },
+        "uniform_all": {
+          "arrivals": 61,
+          "better": 42,
+          "control_on_triggers": "22055/168",
+          "gain": "12689/210",
+          "loss": "6001/840",
+          "net": "8951/168",
+          "per_100": "223775/2562",
+          "per_trigger": "8951/10248",
+          "singleton_on_triggers": 78,
+          "tied": 5,
+          "triggers": 61,
+          "worse": 14
+        },
+        "uniform_nonfirst": {
+          "arrivals": 61,
+          "better": 42,
+          "control_on_triggers": "9339/70",
+          "gain": "25579/420",
+          "loss": "461/84",
+          "net": "3879/70",
+          "per_100": "38790/427",
+          "per_trigger": "3879/4270",
+          "singleton_on_triggers": 78,
+          "tied": 9,
+          "triggers": 61,
+          "worse": 10
+        }
+      },
+      "materialized": {
+        "last": {
+          "arrivals": 61,
+          "better": 34,
+          "control_on_triggers": 150,
+          "gain": 72,
+          "loss": 0,
+          "net": 72,
+          "per_100": "7200/61",
+          "per_trigger": "72/61",
+          "singleton_on_triggers": 78,
+          "tied": 27,
+          "triggers": 61,
+          "worse": 0
+        },
+        "source": {
+          "arrivals": 61,
+          "better": 23,
+          "control_on_triggers": 122,
+          "gain": 58,
+          "loss": 14,
+          "net": 44,
+          "per_100": "4400/61",
+          "per_trigger": "44/61",
+          "singleton_on_triggers": 78,
+          "tied": 24,
+          "triggers": 61,
+          "worse": 14
+        },
+        "uniform_all": {
+          "arrivals": 61,
+          "better": 42,
+          "control_on_triggers": "22055/168",
+          "gain": "12689/210",
+          "loss": "6001/840",
+          "net": "8951/168",
+          "per_100": "223775/2562",
+          "per_trigger": "8951/10248",
+          "singleton_on_triggers": 78,
+          "tied": 5,
+          "triggers": 61,
+          "worse": 14
+        },
+        "uniform_nonfirst": {
+          "arrivals": 61,
+          "better": 42,
+          "control_on_triggers": "9339/70",
+          "gain": "25579/420",
+          "loss": "461/84",
+          "net": "3879/70",
+          "per_100": "38790/427",
+          "per_trigger": "3879/4270",
+          "singleton_on_triggers": 78,
+          "tied": 9,
+          "triggers": 61,
+          "worse": 10
+        }
+      }
+    },
+    "unequal": {
+      "guarded": {
+        "last": {
+          "arrivals": 0,
+          "better": 0,
+          "control_on_triggers": 0,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": null,
+          "per_trigger": null,
+          "singleton_on_triggers": 0,
+          "tied": 0,
+          "triggers": 0,
+          "worse": 0
+        },
+        "source": {
+          "arrivals": 0,
+          "better": 0,
+          "control_on_triggers": 0,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": null,
+          "per_trigger": null,
+          "singleton_on_triggers": 0,
+          "tied": 0,
+          "triggers": 0,
+          "worse": 0
+        },
+        "uniform_all": {
+          "arrivals": 0,
+          "better": 0,
+          "control_on_triggers": 0,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": null,
+          "per_trigger": null,
+          "singleton_on_triggers": 0,
+          "tied": 0,
+          "triggers": 0,
+          "worse": 0
+        },
+        "uniform_nonfirst": {
+          "arrivals": 0,
+          "better": 0,
+          "control_on_triggers": 0,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": null,
+          "per_trigger": null,
+          "singleton_on_triggers": 0,
+          "tied": 0,
+          "triggers": 0,
+          "worse": 0
+        }
+      },
+      "materialized": {
+        "last": {
+          "arrivals": 0,
+          "better": 0,
+          "control_on_triggers": 0,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": null,
+          "per_trigger": null,
+          "singleton_on_triggers": 0,
+          "tied": 0,
+          "triggers": 0,
+          "worse": 0
+        },
+        "source": {
+          "arrivals": 0,
+          "better": 0,
+          "control_on_triggers": 0,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": null,
+          "per_trigger": null,
+          "singleton_on_triggers": 0,
+          "tied": 0,
+          "triggers": 0,
+          "worse": 0
+        },
+        "uniform_all": {
+          "arrivals": 0,
+          "better": 0,
+          "control_on_triggers": 0,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": null,
+          "per_trigger": null,
+          "singleton_on_triggers": 0,
+          "tied": 0,
+          "triggers": 0,
+          "worse": 0
+        },
+        "uniform_nonfirst": {
+          "arrivals": 0,
+          "better": 0,
+          "control_on_triggers": 0,
+          "gain": 0,
+          "loss": 0,
+          "net": 0,
+          "per_100": null,
+          "per_trigger": null,
+          "singleton_on_triggers": 0,
+          "tied": 0,
+          "triggers": 0,
+          "worse": 0
+        }
+      }
+    }
+  }
+}

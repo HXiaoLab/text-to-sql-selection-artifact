@@ -1,0 +1,69 @@
+"""Verify archived inputs, rerun the decision policies and reanalyze the measured clocks."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+from time import monotonic
+
+import replay
+
+
+HERE = Path(__file__).resolve().parent
+
+
+def verify(folder, manifest):
+    for line in manifest.read_text().splitlines():
+        checksum, name = line.split('  ', 1)
+        if hashlib.sha256((folder / name).read_bytes()).hexdigest() != checksum:
+            raise ValueError(f'Checksum mismatch in {name}')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', required=True, type=Path, help='empty output directory')
+    parser.add_argument('--upstream-candidates-only', '--public-sources-only', action='store_true',
+                        help='historical policy replay restricted to publisher-released candidate strings')
+    args = parser.parse_args()
+    args.output.mkdir(parents=True, exist_ok=True)
+    if any(args.output.iterdir()):
+        parser.error('choose an empty output directory')
+    observed = HERE / 'measurements'
+    if not observed.is_dir():
+        observed = HERE.parent / 'preprint' / 'anc'
+    if (HERE/'SHA256SUMS').is_file():
+        verify(HERE,HERE/'SHA256SUMS')
+    verify(observed, observed / 'SHA256SUMS')
+    verify(HERE, HERE / 'TAPE_SHA256SUMS')
+    started = monotonic()
+    print('Replaying observed pools and comparing every operation bill ...', flush=True)
+    result = replay.run(observed, upstream_only=args.upstream_candidates_only)
+    (args.output/'replayed-bills.json').write_text(json.dumps(result,indent=2,sort_keys=True)+'\n')
+    if args.upstream_candidates_only:
+        print(json.dumps(result, indent=2, sort_keys=True))
+        print('Historical policy bills for upstream-released candidate pools only.')
+        return
+    print('Recomputing reported statistics, full-cache score minima and service clocks ...', flush=True)
+    with (args.output/'summary.json').open('w') as f:
+        subprocess.run([sys.executable, str(observed/'reproduce.py')],stdout=f,check=True)
+    for name in ['lever-cuda', 'gradesql', 'gradesql-7b', 'lever-5080', 'spider2-extension', 'tableqa-extension', 'third-vote', 'bird-purchase-order', 'bird-position', 'lever-cache-purchase', 'bird-vote-transfer', 'dpc-cross-generator']:
+        folder = HERE/'new'/name
+        if folder.exists():
+            destination = args.output/name
+            destination.mkdir()
+            print(f'Running {name} ...', flush=True)
+            subprocess.run([sys.executable,str(folder/'review.py'),'--output',str(destination.resolve())],
+                           cwd=folder,check=True)
+    proof = HERE / 'math' / 'check_source_order.py'
+    if not proof.is_file():
+        proof = HERE.parent / 'math' / 'check_source_order.py'
+    if proof.is_file():
+        print('Checking the source-order proposition and its 120 historical requests ...', flush=True)
+        subprocess.run([sys.executable, str(proof), '--output', str(args.output/'source-order.json')], check=True)
+    print(json.dumps(result,indent=2,sort_keys=True))
+    print(f'Completed in {monotonic()-started:.1f} s; JSON written to {args.output}.')
+
+
+if __name__ == '__main__':
+    main()

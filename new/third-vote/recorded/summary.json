@@ -1,0 +1,921 @@
+{
+  "cells": {
+    "lexical/native/G/freq-source": {
+      "any_different_paid_trace": 7,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "interval": [
+          -6.25,
+          0.0
+        ],
+        "loo_range": [
+          -2.2222222222222223,
+          0.0
+        ],
+        "negative": 1,
+        "per100": -2.0833333333333335,
+        "positive": 0
+      },
+      "different_length": 1,
+      "different_next_paid": 7
+    },
+    "lexical/native/R/freq-source": {
+      "any_different_paid_trace": 7,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "interval": [
+          -6.25,
+          0.0
+        ],
+        "loo_range": [
+          -2.2222222222222223,
+          0.0
+        ],
+        "negative": 1,
+        "per100": -2.0833333333333335,
+        "positive": 0
+      },
+      "different_length": 1,
+      "different_next_paid": 7
+    },
+    "lexical/native/freq": {
+      "G": 60,
+      "R": 60,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 0,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "lexical/native/source": {
+      "G": 61,
+      "R": 61,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 0,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "lexical/strict_attempt/G/freq-source": {
+      "any_different_paid_trace": 7,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "interval": [
+          -10.416666666666666,
+          0.0
+        ],
+        "loo_range": [
+          -4.444444444444445,
+          -2.2222222222222223
+        ],
+        "negative": 2,
+        "per100": -4.166666666666667,
+        "positive": 0
+      },
+      "different_length": 2,
+      "different_next_paid": 7
+    },
+    "lexical/strict_attempt/R/freq-source": {
+      "any_different_paid_trace": 7,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "interval": [
+          -10.416666666666666,
+          0.0
+        ],
+        "loo_range": [
+          -4.444444444444445,
+          -2.2222222222222223
+        ],
+        "negative": 2,
+        "per100": -4.166666666666667,
+        "positive": 0
+      },
+      "different_length": 2,
+      "different_next_paid": 7
+    },
+    "lexical/strict_attempt/freq": {
+      "G": 75,
+      "R": 75,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 24,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "lexical/strict_attempt/source": {
+      "G": 77,
+      "R": 77,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 24,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "lexical/strict_free_blanks/G/freq-source": {
+      "any_different_paid_trace": 1,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          -6.25,
+          0.0
+        ],
+        "loo_range": [
+          -2.2222222222222223,
+          0.0
+        ],
+        "negative": 1,
+        "per100": -2.0833333333333335,
+        "positive": 0
+      },
+      "different_length": 1,
+      "different_next_paid": 1
+    },
+    "lexical/strict_free_blanks/R/freq-source": {
+      "any_different_paid_trace": 1,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          -6.25,
+          0.0
+        ],
+        "loo_range": [
+          -2.2222222222222223,
+          0.0
+        ],
+        "negative": 1,
+        "per100": -2.0833333333333335,
+        "positive": 0
+      },
+      "different_length": 1,
+      "different_next_paid": 1
+    },
+    "lexical/strict_free_blanks/freq": {
+      "G": 28,
+      "R": 28,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 24,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "lexical/strict_free_blanks/source": {
+      "G": 29,
+      "R": 29,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 24,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "literal/native/G/freq-source": {
+      "any_different_paid_trace": 8,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "interval": [
+          -6.25,
+          6.25
+        ],
+        "loo_range": [
+          -2.2222222222222223,
+          2.2222222222222223
+        ],
+        "negative": 1,
+        "per100": 0.0,
+        "positive": 1
+      },
+      "different_length": 2,
+      "different_next_paid": 8
+    },
+    "literal/native/R/freq-source": {
+      "any_different_paid_trace": 8,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "interval": [
+          -6.25,
+          6.25
+        ],
+        "loo_range": [
+          -2.2222222222222223,
+          2.2222222222222223
+        ],
+        "negative": 1,
+        "per100": 0.0,
+        "positive": 1
+      },
+      "different_length": 2,
+      "different_next_paid": 8
+    },
+    "literal/native/freq": {
+      "G": 62,
+      "R": 62,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 0,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "literal/native/source": {
+      "G": 62,
+      "R": 62,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 0,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "literal/strict_attempt/G/freq-source": {
+      "any_different_paid_trace": 8,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "interval": [
+          -8.333333333333334,
+          4.166666666666667
+        ],
+        "loo_range": [
+          -4.444444444444445,
+          0.0
+        ],
+        "negative": 2,
+        "per100": -2.0833333333333335,
+        "positive": 1
+      },
+      "different_length": 3,
+      "different_next_paid": 8
+    },
+    "literal/strict_attempt/R/freq-source": {
+      "any_different_paid_trace": 8,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "interval": [
+          -8.333333333333334,
+          4.166666666666667
+        ],
+        "loo_range": [
+          -4.444444444444445,
+          0.0
+        ],
+        "negative": 2,
+        "per100": -2.0833333333333335,
+        "positive": 1
+      },
+      "different_length": 3,
+      "different_next_paid": 8
+    },
+    "literal/strict_attempt/freq": {
+      "G": 77,
+      "R": 77,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 24,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "literal/strict_attempt/source": {
+      "G": 78,
+      "R": 78,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 24,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "literal/strict_free_blanks/G/freq-source": {
+      "any_different_paid_trace": 1,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          -6.25,
+          0.0
+        ],
+        "loo_range": [
+          -2.2222222222222223,
+          0.0
+        ],
+        "negative": 1,
+        "per100": -2.0833333333333335,
+        "positive": 0
+      },
+      "different_length": 1,
+      "different_next_paid": 1
+    },
+    "literal/strict_free_blanks/R/freq-source": {
+      "any_different_paid_trace": 1,
+      "delta": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          -6.25,
+          0.0
+        ],
+        "loo_range": [
+          -2.2222222222222223,
+          0.0
+        ],
+        "negative": 1,
+        "per100": -2.0833333333333335,
+        "positive": 0
+      },
+      "different_length": 1,
+      "different_next_paid": 1
+    },
+    "literal/strict_free_blanks/freq": {
+      "G": 29,
+      "R": 29,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 24,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    },
+    "literal/strict_free_blanks/source": {
+      "G": 30,
+      "R": 30,
+      "different_delivered_sql": 0,
+      "no_positive_vote": 24,
+      "text_minus_result": {
+        "family_totals": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "loo_range": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "per100": 0.0,
+        "positive": 0
+      }
+    }
+  },
+  "counts": {
+    "all_failed_or_no_deliverable": 24,
+    "cap_and_empty_extraction": 332,
+    "competing_positive_width_native": 2,
+    "draws": 384,
+    "dynamic_guard": 0,
+    "empty_extractions": 338,
+    "input_tokens_per_prompt": 13548,
+    "multiple_slot_frequencies": 24,
+    "output_tokens": 78727,
+    "shared_lexical_saves_distinct_key": 1,
+    "terminal_token_missing_slots": 338,
+    "valid_distinct_sql_sharing_complete_result": 6
+  },
+  "distribution": {
+    "native_competing_positive_width_classes": {
+      "0": 24,
+      "1": 22,
+      "2": 2
+    },
+    "positive_width_distinct_sql": {
+      "0": 24,
+      "1": 15,
+      "2": 6,
+      "3": 2,
+      "4": 1
+    },
+    "successful_full_classes": {
+      "0": 24,
+      "1": 21,
+      "2": 3
+    }
+  },
+  "families": 16,
+  "fk_both_columns_resolve": 41,
+  "fk_hints": 41,
+  "independent_differences": [],
+  "independent_reads": 88,
+  "n": 48,
+  "rows": 315,
+  "tables": 63
+}

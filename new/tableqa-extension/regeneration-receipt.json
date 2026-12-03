@@ -1,0 +1,142 @@
+{
+  "completion_matches": 24,
+  "n": 3,
+  "rows": [
+    {
+      "completion_matches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "completion_sha": [
+        "c4b9f111b5f0cc84f994c3fa3743189e1aa5ba4898a99d4f6ba66f21bada0159",
+        "b12191747d8118c2aa89ae224fdb57ea9e2c1574aa8c7cf0a191306b803ff2a1",
+        "da4f428f6aa845d33bbb1b09f3c9be8e6faebdcb1612e87299c53a519bb6bb13",
+        "1fe8091e2d9113945e74e9f76047dedd89e81010c98d3e5203d4820bf1421536",
+        "f655f6ecd71b4f8bf9bf0877dbdd1f6c6edf7a92cb39b7536d6223654dc65676",
+        "82f2654742eff78c65f7df4f09a8828f61df7f68b45a48d79c76c289f9548753",
+        "8138faf05343591dbe7710585ab936bd434683a94c0d736c699ee0d10d54b4d9",
+        "4178565552ee1bb1718a866cc0ba5fa9150d205a37ff63718314e707c1338f07"
+      ],
+      "id": 3894,
+      "sql_matches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "sql_sha": [
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "5b0f8a3165b26384dfe87c81093420e3bb4ffde86577b3a10d02ef1c0d63cb09",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "7377692252d8a8ff9c7c4265cf332d218fc0a4b3dd7765ecaf6b01ea6b6590c4",
+        "b6eab469fc6fa31a41166c18194074d442e2fb6380425fa46899d471e78b0fba"
+      ],
+      "stratum": "1-2",
+      "token_hash_match": true
+    },
+    {
+      "completion_matches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "completion_sha": [
+        "a6e982c866498058e9446b7b591667ffaaf63f3300ee5441703fd8b4faa85568",
+        "b23066f024e041860386b397b29e21cee7943ffa4af16bab20869835c87d0b34",
+        "b3ffd060c5eac4a08b79e49060bdb218827dba4c8f5455fc2e8c5bb6c2462de5",
+        "c4826aabd71d139b475fbafcb596f1e7808d49188d66051167e178aa070c64f2",
+        "8bec4628a97bba7f74ade2150ab0c29944ddac58ac9b209cee89500fa64ea694",
+        "8281320458b6f71c85658241a1d8cd8c08440df9f6a371a4385c582d3809e264",
+        "91aa82c1a8b0d27ef562697ef7723faecacb8199fbde580550a663422ce30d24",
+        "bf25d422b5da18a1e6e835d95b4e32b0d91542ae5c65415019b0419534917b5f"
+      ],
+      "id": 3515,
+      "sql_matches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "sql_sha": [
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "6828baeb4c0b3546044f65fa60472e7c0670c742c8af41db6a0740032cb852f5",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      ],
+      "stratum": "3-4",
+      "token_hash_match": true
+    },
+    {
+      "completion_matches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "completion_sha": [
+        "ace57c75b0f02232d9d785d46330dd324c1619beaf3d6b52ec263bd2a6ce16bb",
+        "ace57c75b0f02232d9d785d46330dd324c1619beaf3d6b52ec263bd2a6ce16bb",
+        "a549b2341837ffc288435e5bdb4835a573a7396424e9282f945836fe8e9dcfd0",
+        "9b8b87f1d2867b2e49d531ba6b0aa2563e3a2358e05cd6e280cd7ffb3bb1686d",
+        "ace57c75b0f02232d9d785d46330dd324c1619beaf3d6b52ec263bd2a6ce16bb",
+        "9c71f391b418b10639469844dcd503960269d8ed906cb0e6e638c10d08e493a3",
+        "0b4348061bef7676f7ea9d79d39667ac433a6da6397e6648809584da86fe8a12",
+        "a94ddf58115bd455b3d20bf664eb222ef5773c3a45f9e679ee11cbb85d5988f3"
+      ],
+      "id": 1024,
+      "sql_matches": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "sql_sha": [
+        "3288fd0ed1080ec4e30056147328f0946c494896898dd133944274cfda09ccd1",
+        "3288fd0ed1080ec4e30056147328f0946c494896898dd133944274cfda09ccd1",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "3288fd0ed1080ec4e30056147328f0946c494896898dd133944274cfda09ccd1",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "a6e90a4a4395f4b6041cb3fa242317c6dc46525e0235d150ef2f46879f37a2a5",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      ],
+      "stratum": "5+",
+      "token_hash_match": true
+    }
+  ],
+  "sql_matches": 24
+}

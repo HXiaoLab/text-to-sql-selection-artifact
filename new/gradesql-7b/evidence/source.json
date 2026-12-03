@@ -1,0 +1,322 @@
+[
+  {
+    "base_rows": 242907,
+    "base_tables": 5,
+    "bytes": 17154048,
+    "family": "aan_1",
+    "requests": 90,
+    "sha256": "54c45e431f0f654bfac741cf69e66ca34dacf42a0d0abbde6fd426a7a1e60c4b"
+  },
+  {
+    "base_rows": 184,
+    "base_tables": 3,
+    "bytes": 20480,
+    "family": "address_1",
+    "requests": 80,
+    "sha256": "5445559b7dfd1779cefb0198047cfb1de380a394e90ea33d1bc6c4d3a94e12f7"
+  },
+  {
+    "base_rows": 105,
+    "base_tables": 7,
+    "bytes": 32768,
+    "family": "advertising_agencies",
+    "requests": 90,
+    "sha256": "4f7fd1fd606b3bb1f4a988f8557e9dc393e3fc1f9bf097bb79cff07df5d680b7"
+  },
+  {
+    "base_rows": 23,
+    "base_tables": 3,
+    "bytes": 8192,
+    "family": "art_1",
+    "requests": 114,
+    "sha256": "ccfd00de54bbe9a7ce57f226e9634e8c4693520299795fb8da834017fc55d735"
+  },
+  {
+    "base_rows": 817,
+    "base_tables": 4,
+    "bytes": 57344,
+    "family": "bakery_1",
+    "requests": 104,
+    "sha256": "8ab55eb34c0ea8cbe29f9651ec3deae620ba8558e03b0e7740daa871e4eba025"
+  },
+  {
+    "base_rows": 37,
+    "base_tables": 4,
+    "bytes": 36864,
+    "family": "bbc_channels",
+    "requests": 16,
+    "sha256": "1b9a7e6de6706734736e869180334b35420de138b1ee47b0b0f7822758cbf01a"
+  },
+  {
+    "base_rows": 28,
+    "base_tables": 3,
+    "bytes": 28672,
+    "family": "bike_racing",
+    "requests": 17,
+    "sha256": "5d485e48c937b87f80c4e2bcc588d88042b1f52b8596b1f47afa33da674c8a5d"
+  },
+  {
+    "base_rows": 10,
+    "base_tables": 3,
+    "bytes": 16384,
+    "family": "boat_1",
+    "requests": 78,
+    "sha256": "b9305054e2a29c18cdbfbe2306a27c15ba01c67085e1b72745e7e01e5336a98c"
+  },
+  {
+    "base_rows": 44,
+    "base_tables": 6,
+    "bytes": 53248,
+    "family": "book_1",
+    "requests": 78,
+    "sha256": "ab0fcc505f150d8904d62f639cfcbd01497ef755bb5926ed2acff3152eb662a2"
+  },
+  {
+    "base_rows": 27,
+    "base_tables": 3,
+    "bytes": 28672,
+    "family": "book_press",
+    "requests": 44,
+    "sha256": "c8748351b418fb213f3e4871471f8b923011323df6d341fb96796bb36f466acb"
+  },
+  {
+    "base_rows": 9,
+    "base_tables": 2,
+    "bytes": 20480,
+    "family": "book_review",
+    "requests": 21,
+    "sha256": "ed22389124512c73025037cf2e5546e1225e78a6f5a9db052a3aa635b93fba31"
+  },
+  {
+    "base_rows": 38,
+    "base_tables": 4,
+    "bytes": 36864,
+    "family": "car_racing",
+    "requests": 50,
+    "sha256": "b10a7888db067f3c1a397616447e9e5bcc7a2506940f8b63d7e3cbf66ee7a404"
+  },
+  {
+    "base_rows": 20,
+    "base_tables": 2,
+    "bytes": 20480,
+    "family": "car_road_race",
+    "requests": 44,
+    "sha256": "0047c3f95b20793e6e6669aa9396424366c3f98e37bd5f844333d66ea2f22543"
+  },
+  {
+    "base_rows": 28,
+    "base_tables": 3,
+    "bytes": 28672,
+    "family": "club_leader",
+    "requests": 17,
+    "sha256": "a863548152196d5ab4291c7393bc2fa814f020b0bbd7057a25e9ddaa7ab5e9cb"
+  },
+  {
+    "base_rows": 32,
+    "base_tables": 4,
+    "bytes": 36864,
+    "family": "conference",
+    "requests": 44,
+    "sha256": "8dbb6c370365ed4ad459b35223a75d8c5d721bd56482027d33d7f44049ec1b98"
+  },
+  {
+    "base_rows": 31,
+    "base_tables": 3,
+    "bytes": 20480,
+    "family": "country_language",
+    "requests": 40,
+    "sha256": "c805b8c455299dc5c9ea8ae62a14cc575d0039c7806081d522e3fd20976480d6"
+  },
+  {
+    "base_rows": 77,
+    "base_tables": 9,
+    "bytes": 65536,
+    "family": "cre_Doc_Workflow",
+    "requests": 40,
+    "sha256": "c9ac6c214f1b149929f50d5b7357e776e09ee3091c5072db838fd337b26d2d35"
+  },
+  {
+    "base_rows": 38,
+    "base_tables": 7,
+    "bytes": 45056,
+    "family": "cre_Doc_and_collections",
+    "requests": 80,
+    "sha256": "36de22b49bded0edb54ca8d9ee02fef38e522c8cca4f6487d89009ef57991cd6"
+  },
+  {
+    "base_rows": 184,
+    "base_tables": 15,
+    "bytes": 90112,
+    "family": "cre_Students_Information_Systems",
+    "requests": 76,
+    "sha256": "16a779c92da4c0e1542a8dd2baf1511940501c3c3b89c085bc45f8d1d05a6504"
+  },
+  {
+    "base_rows": 75,
+    "base_tables": 5,
+    "bytes": 24576,
+    "family": "customers_and_orders",
+    "requests": 82,
+    "sha256": "061d322d229fc3d0057da9f75096285a817e3f464e7023263297161256e4b5b0"
+  },
+  {
+    "base_rows": 23,
+    "base_tables": 3,
+    "bytes": 28672,
+    "family": "district_spokesman",
+    "requests": 21,
+    "sha256": "c2be10f9693220a9d6e06ccaf941135842fd1973192d698103b58597a9520394"
+  },
+  {
+    "base_rows": 106,
+    "base_tables": 8,
+    "bytes": 40960,
+    "family": "e_commerce",
+    "requests": 80,
+    "sha256": "5fc39a43d1eb5da15b3a18701579cbdd2420e4fd266a1286416941ea7a70b856"
+  },
+  {
+    "base_rows": 92,
+    "base_tables": 7,
+    "bytes": 32768,
+    "family": "government_shift",
+    "requests": 40,
+    "sha256": "36c5fe0697df772c72bcd7dc48c2cac0d098dc0ea148f1f017a7a153d978b0b9"
+  },
+  {
+    "base_rows": 28,
+    "base_tables": 3,
+    "bytes": 28672,
+    "family": "headphone_store",
+    "requests": 44,
+    "sha256": "1c4205dfc12b9bdb8971a6ebdb8617413694b0b217f4d5991ddbfdc3cc7e0dce"
+  },
+  {
+    "base_rows": 9,
+    "base_tables": 2,
+    "bytes": 20480,
+    "family": "institution_sports",
+    "requests": 40,
+    "sha256": "66acbb7925409f9a9ea567828f22215a3b4dbc6ec63dc3a10fc9dc4596447f7e"
+  },
+  {
+    "base_rows": 14,
+    "base_tables": 2,
+    "bytes": 12288,
+    "family": "movie_2",
+    "requests": 52,
+    "sha256": "cd406c1f421f4ad76369620ed31e0d708786930a1b1622929a77dc09a7ebad48"
+  },
+  {
+    "base_rows": 90,
+    "base_tables": 7,
+    "bytes": 40960,
+    "family": "online_exams",
+    "requests": 40,
+    "sha256": "b0d96a122899e69bd546640a3e644afd340823eeab07fafa9a80eeb331fa3927"
+  },
+  {
+    "base_rows": 17,
+    "base_tables": 2,
+    "bytes": 20480,
+    "family": "pilot_1",
+    "requests": 82,
+    "sha256": "4d85b0e80c4d0602167a44592404f3c11fccd7609d1530e8e32162144b767443"
+  },
+  {
+    "base_rows": 49,
+    "base_tables": 6,
+    "bytes": 36864,
+    "family": "planet_1",
+    "requests": 76,
+    "sha256": "620b0235ccf2b12b0ae6f112e0cd0362706cae963ff165ddeea69fa25a4e9f89"
+  },
+  {
+    "base_rows": 138,
+    "base_tables": 13,
+    "bytes": 81920,
+    "family": "real_estate_rentals",
+    "requests": 72,
+    "sha256": "9c8bf5b0de09d48b6f73e82e404b221741e9f8ec40020b83f666e9f5f470a45f"
+  },
+  {
+    "base_rows": 19,
+    "base_tables": 2,
+    "bytes": 20480,
+    "family": "region_building",
+    "requests": 40,
+    "sha256": "7015a54bcc7ad6e3dcda629a195166c4634d8ac09e7b8644a1fecb8975688875"
+  },
+  {
+    "base_rows": 24,
+    "base_tables": 3,
+    "bytes": 28672,
+    "family": "restaurant_bills",
+    "requests": 30,
+    "sha256": "184e038302f9a1e424dff7aea92f1a26ce61d6e424094dadcc50102805c8dbfb"
+  },
+  {
+    "base_rows": 40,
+    "base_tables": 3,
+    "bytes": 28672,
+    "family": "sing_contest",
+    "requests": 20,
+    "sha256": "40bd51331a9056664cb86d3be37678037700ac1b284b01aa5a268adb0cdf1478"
+  },
+  {
+    "base_rows": 14,
+    "base_tables": 2,
+    "bytes": 20480,
+    "family": "soccer_3",
+    "requests": 40,
+    "sha256": "ecdb8ede7aa481b51a1453fa16df746cc4532a90267796b75ad4c514d2a4fe56"
+  },
+  {
+    "base_rows": 51,
+    "base_tables": 5,
+    "bytes": 45056,
+    "family": "tv_shows",
+    "requests": 15,
+    "sha256": "b424fc295c5d2dbc7582fd8f0a744d82bfa14141008387c568f51d375db3231a"
+  },
+  {
+    "base_rows": 39,
+    "base_tables": 4,
+    "bytes": 36864,
+    "family": "university_rank",
+    "requests": 44,
+    "sha256": "1f6a890b0c55582f0e836d173116e7bbcb190a29fc9653f10e9838924f011e9f"
+  },
+  {
+    "base_rows": 23,
+    "base_tables": 3,
+    "bytes": 28672,
+    "family": "vehicle_driver",
+    "requests": 42,
+    "sha256": "98aafdbdde3905b9061d49803d095d04a913c772af1fcdc6c2592818decb6982"
+  },
+  {
+    "base_rows": 24,
+    "base_tables": 4,
+    "bytes": 36864,
+    "family": "vehicle_rent",
+    "requests": 44,
+    "sha256": "d5d33cb6e5bf6b013fc568505586ebd1b74eed21963ed58c83d28f21d277611f"
+  },
+  {
+    "base_rows": 44,
+    "base_tables": 4,
+    "bytes": 36864,
+    "family": "video_game",
+    "requests": 42,
+    "sha256": "9439739974c550719f9d5a003c61b48c9e79df1fe5499eb3bd93907a9363a76f"
+  },
+  {
+    "base_rows": 16,
+    "base_tables": 2,
+    "bytes": 16384,
+    "family": "warehouse_1",
+    "requests": 78,
+    "sha256": "c246f802423368bf0428e9e588fe0041b9ac0edd48593974f9ec2638266208fd"
+  }
+]

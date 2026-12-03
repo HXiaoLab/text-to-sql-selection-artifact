@@ -1,0 +1,2970 @@
+[
+  {
+    "panel": "DuSQL-8",
+    "question": 3583,
+    "cluster": 0,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1058,
+    "cluster": 0,
+    "slots": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "status": [
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      0,
+      0
+    ],
+    "full": [
+      0,
+      1,
+      0
+    ],
+    "nweak": [
+      0,
+      0,
+      0
+    ],
+    "nrows": [
+      0,
+      0,
+      0
+    ],
+    "width": [
+      1,
+      0,
+      1
+    ],
+    "shape": [
+      [
+        1,
+        false,
+        true
+      ],
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      1
+    ],
+    "lexical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 3718,
+    "cluster": 0,
+    "slots": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "status": [
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      0,
+      0
+    ],
+    "full": [
+      0,
+      1,
+      0
+    ],
+    "nweak": [
+      0,
+      0,
+      0
+    ],
+    "nrows": [
+      0,
+      0,
+      0
+    ],
+    "width": [
+      1,
+      0,
+      1
+    ],
+    "shape": [
+      [
+        1,
+        false,
+        false
+      ],
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      1
+    ],
+    "lexical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2548,
+    "cluster": 1,
+    "slots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      5
+    ],
+    "nrows": [
+      0,
+      5
+    ],
+    "width": [
+      0,
+      2
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      true
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1745,
+    "cluster": 1,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      5
+    ],
+    "nrows": [
+      0,
+      5
+    ],
+    "width": [
+      0,
+      1
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": true,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2274,
+    "cluster": 1,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 583,
+    "cluster": 2,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1592,
+    "cluster": 2,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 519,
+    "cluster": 2,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1906,
+    "cluster": 3,
+    "slots": [
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1
+    ],
+    "status": [
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1,
+      1
+    ],
+    "full": [
+      0,
+      1,
+      1
+    ],
+    "nweak": [
+      0,
+      1,
+      1
+    ],
+    "nrows": [
+      0,
+      1,
+      1
+    ],
+    "width": [
+      0,
+      1,
+      1
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        true,
+        true
+      ],
+      [
+        1,
+        true,
+        true
+      ]
+    ],
+    "order_sensitive": true,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1314,
+    "cluster": 3,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2643,
+    "cluster": 3,
+    "slots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      0
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      0
+    ],
+    "nrows": [
+      0,
+      0
+    ],
+    "width": [
+      0,
+      1
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1337,
+    "cluster": 4,
+    "slots": [
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "error",
+      "ok"
+    ],
+    "weak": [
+      0,
+      -1,
+      1
+    ],
+    "full": [
+      0,
+      -1,
+      1
+    ],
+    "nweak": [
+      0,
+      0,
+      3
+    ],
+    "nrows": [
+      0,
+      0,
+      3
+    ],
+    "width": [
+      0,
+      0,
+      1
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": true,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2595,
+    "cluster": 4,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1364,
+    "cluster": 4,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 3224,
+    "cluster": 5,
+    "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      4,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "full": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "nweak": [
+      0,
+      5,
+      5,
+      5,
+      5
+    ],
+    "nrows": [
+      0,
+      5,
+      5,
+      5,
+      5
+    ],
+    "width": [
+      0,
+      3,
+      3,
+      3,
+      3
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        3,
+        false,
+        false
+      ],
+      [
+        3,
+        false,
+        false
+      ],
+      [
+        3,
+        false,
+        false
+      ],
+      [
+        3,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 3060,
+    "cluster": 5,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 909,
+    "cluster": 5,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      5
+    ],
+    "nrows": [
+      0,
+      5
+    ],
+    "width": [
+      0,
+      3
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        3,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": true,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 423,
+    "cluster": 6,
+    "slots": [
+      0,
+      1,
+      2,
+      2,
+      3,
+      2,
+      2,
+      2
+    ],
+    "status": [
+      "error",
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      -1,
+      0,
+      1,
+      2
+    ],
+    "full": [
+      -1,
+      0,
+      1,
+      2
+    ],
+    "nweak": [
+      0,
+      3,
+      0,
+      3
+    ],
+    "nrows": [
+      0,
+      3,
+      0,
+      3
+    ],
+    "width": [
+      0,
+      2,
+      0,
+      2
+    ],
+    "shape": [
+      [
+        2,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        false
+      ],
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": true,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      2
+    ],
+    "lexical": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2045,
+    "cluster": 6,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1283,
+    "cluster": 6,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1570,
+    "cluster": 7,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      5
+    ],
+    "nrows": [
+      0,
+      5
+    ],
+    "width": [
+      0,
+      1
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        true
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 3348,
+    "cluster": 7,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1437,
+    "cluster": 7,
+    "slots": [
+      0,
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1,
+      2
+    ],
+    "nweak": [
+      0,
+      0,
+      3
+    ],
+    "nrows": [
+      0,
+      0,
+      3
+    ],
+    "width": [
+      0,
+      1,
+      1
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1882,
+    "cluster": 8,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2789,
+    "cluster": 8,
+    "slots": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok",
+      "error"
+    ],
+    "weak": [
+      0,
+      1,
+      -1
+    ],
+    "full": [
+      0,
+      1,
+      -1
+    ],
+    "nweak": [
+      0,
+      5,
+      0
+    ],
+    "nrows": [
+      0,
+      5,
+      0
+    ],
+    "width": [
+      0,
+      2,
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        true
+      ]
+    ],
+    "order_sensitive": true,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1305,
+    "cluster": 8,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 3716,
+    "cluster": 9,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      4
+    ],
+    "nrows": [
+      0,
+      4
+    ],
+    "width": [
+      0,
+      2
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2108,
+    "cluster": 9,
+    "slots": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      1
+    ],
+    "nrows": [
+      0,
+      1
+    ],
+    "width": [
+      0,
+      2
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        2,
+        true,
+        true
+      ]
+    ],
+    "order_sensitive": true,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 3396,
+    "cluster": 9,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2457,
+    "cluster": 10,
+    "slots": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      3,
+      2,
+      2
+    ],
+    "status": [
+      "ok",
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "full": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "nweak": [
+      5,
+      5,
+      0,
+      5
+    ],
+    "nrows": [
+      5,
+      5,
+      0,
+      5
+    ],
+    "width": [
+      2,
+      2,
+      0,
+      2
+    ],
+    "shape": [
+      [
+        2,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        false
+      ],
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": true,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      2
+    ],
+    "lexical": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2703,
+    "cluster": 10,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 106,
+    "cluster": 10,
+    "slots": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      2,
+      3,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "full": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "nweak": [
+      5,
+      5,
+      0,
+      5
+    ],
+    "nrows": [
+      5,
+      5,
+      0,
+      5
+    ],
+    "width": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "shape": [
+      [
+        1,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ],
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      2
+    ],
+    "lexical": [
+      0,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1101,
+    "cluster": 11,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 810,
+    "cluster": 11,
+    "slots": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      5
+    ],
+    "nrows": [
+      0,
+      5
+    ],
+    "width": [
+      0,
+      1
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2266,
+    "cluster": 11,
+    "slots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      5
+    ],
+    "nrows": [
+      0,
+      5
+    ],
+    "width": [
+      0,
+      1
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        true
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1329,
+    "cluster": 12,
+    "slots": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      2,
+      0
+    ],
+    "nrows": [
+      5,
+      0
+    ],
+    "width": [
+      1,
+      0
+    ],
+    "shape": [
+      [
+        1,
+        false,
+        false
+      ],
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      1
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 3593,
+    "cluster": 12,
+    "slots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      0
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      0
+    ],
+    "nrows": [
+      0,
+      0
+    ],
+    "width": [
+      0,
+      1
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1555,
+    "cluster": 12,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1451,
+    "cluster": 13,
+    "slots": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "status": [
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      0,
+      0
+    ],
+    "full": [
+      0,
+      1,
+      2
+    ],
+    "nweak": [
+      0,
+      0,
+      0
+    ],
+    "nrows": [
+      0,
+      0,
+      0
+    ],
+    "width": [
+      2,
+      1,
+      0
+    ],
+    "shape": [
+      [
+        2,
+        true,
+        true
+      ],
+      [
+        1,
+        true,
+        true
+      ],
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": true,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false,
+      false
+    ],
+    "blank": [
+      2
+    ],
+    "lexical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2071,
+    "cluster": 13,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2803,
+    "cluster": 13,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 1472,
+    "cluster": 14,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2888,
+    "cluster": 14,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      1
+    ],
+    "nrows": [
+      0,
+      1
+    ],
+    "width": [
+      0,
+      2
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        2,
+        false,
+        true
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 2303,
+    "cluster": 14,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 3677,
+    "cluster": 15,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 174,
+    "cluster": 15,
+    "slots": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok"
+    ],
+    "weak": [
+      0
+    ],
+    "full": [
+      0
+    ],
+    "nweak": [
+      0
+    ],
+    "nrows": [
+      0
+    ],
+    "width": [
+      0
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": false,
+    "dynamic": false,
+    "numeric": [
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0
+    ]
+  },
+  {
+    "panel": "DuSQL-8",
+    "question": 3579,
+    "cluster": 15,
+    "slots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      "ok",
+      "ok"
+    ],
+    "weak": [
+      0,
+      1
+    ],
+    "full": [
+      0,
+      1
+    ],
+    "nweak": [
+      0,
+      5
+    ],
+    "nrows": [
+      0,
+      5
+    ],
+    "width": [
+      0,
+      1
+    ],
+    "shape": [
+      [
+        0,
+        false,
+        false
+      ],
+      [
+        1,
+        false,
+        false
+      ]
+    ],
+    "order_sensitive": true,
+    "dynamic": false,
+    "numeric": [
+      false,
+      false
+    ],
+    "blank": [
+      0
+    ],
+    "lexical": [
+      0,
+      1
+    ]
+  }
+]

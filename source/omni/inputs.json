@@ -1,0 +1,100 @@
+{
+  "archive_bytes": 83113469,
+  "members": {
+    "OmniSQL_eval_results/OmniSQL-14B_test_spider/greedy_search__pred_greedy_search_sqls.json": {
+      "compressed": 33677,
+      "sha256": "19234eab9817e1bdeede8bf337b4a6771fc90b1613e1907e4686a6de393fe3f1",
+      "size": 288932
+    },
+    "OmniSQL_eval_results/OmniSQL-14B_test_spider/sampling_.json": {
+      "compressed": 4162438,
+      "sha256": "220ced84c2442d48e17eb124987d2ebd663a51ce3af57c40213222dd24b16338",
+      "size": 49181291
+    },
+    "OmniSQL_eval_results/OmniSQL-14B_test_spider/sampling__pred_major_voting_sqls.json": {
+      "compressed": 36575,
+      "sha256": "894d21934b25f08cf0859da6b8036108b6a6b677eed594ed2e18f1c92742a9c5",
+      "size": 288594
+    },
+    "OmniSQL_eval_results/OmniSQL-32B_test_spider/greedy_search__pred_greedy_search_sqls.json": {
+      "compressed": 33750,
+      "sha256": "b5e715f9748022f012faa1bf2cf54072882cc051aa43929228963676551caca5",
+      "size": 288583
+    },
+    "OmniSQL_eval_results/OmniSQL-32B_test_spider/sampling_.json": {
+      "compressed": 4126657,
+      "sha256": "da4daa285f75e2d54901c08f1d7f4e0dbaa1babc1d271be4578da39b181cc919",
+      "size": 48957605
+    },
+    "OmniSQL_eval_results/OmniSQL-32B_test_spider/sampling__pred_major_voting_sqls.json": {
+      "compressed": 37092,
+      "sha256": "7842d71732036f3880edf8e6bb1f94d54aa2c858249c28cbb7430c7a389ed486",
+      "size": 290519
+    },
+    "OmniSQL_eval_results/OmniSQL-7B_test_spider/greedy_search__pred_greedy_search_sqls.json": {
+      "compressed": 33756,
+      "sha256": "42c4595595ab9baa51d2a0b10d33ac6ee4bf1b785493cc3e5cb6fdee995e17c9",
+      "size": 287032
+    },
+    "OmniSQL_eval_results/OmniSQL-7B_test_spider/sampling_.json": {
+      "compressed": 3914853,
+      "sha256": "e810d558baaeb275d4065ef537f88eedeea50cc24ecc7ad22e7a90617f8f8c40",
+      "size": 48797358
+    },
+    "OmniSQL_eval_results/OmniSQL-7B_test_spider/sampling__pred_major_voting_sqls.json": {
+      "compressed": 35999,
+      "sha256": "e75059e46e7787c40b74014999047dd2e3bd1b55ea64775828ea3aa9c6436712",
+      "size": 287165
+    }
+  },
+  "projections": {
+    "14": "3a08c92140580901e78f8289738a1b7d5d679289f29e3b9aa0dde89fb41c11bb",
+    "32": "a9214ffce9ec5752c18b2e09f8d6a62e738b931ded12a245c03c9e39d9044f68",
+    "7": "a54cff6de47eda7601575194a22a40b20898c2b89d2f6ee6b606a6ebfa8f14ef"
+  },
+  "split": {
+    "aan_1": "engineering",
+    "address_1": "engineering",
+    "advertising_agencies": "primary",
+    "art_1": "confirm",
+    "bakery_1": "engineering",
+    "bbc_channels": "engineering",
+    "bike_racing": "confirm",
+    "boat_1": "primary",
+    "book_1": "primary",
+    "book_press": "primary",
+    "book_review": "primary",
+    "car_racing": "confirm",
+    "car_road_race": "primary",
+    "club_leader": "primary",
+    "conference": "confirm",
+    "country_language": "engineering",
+    "cre_Doc_Workflow": "confirm",
+    "cre_Doc_and_collections": "confirm",
+    "cre_Students_Information_Systems": "confirm",
+    "customers_and_orders": "engineering",
+    "district_spokesman": "confirm",
+    "e_commerce": "primary",
+    "government_shift": "engineering",
+    "headphone_store": "engineering",
+    "institution_sports": "confirm",
+    "movie_2": "primary",
+    "online_exams": "primary",
+    "pilot_1": "confirm",
+    "planet_1": "primary",
+    "real_estate_rentals": "engineering",
+    "region_building": "primary",
+    "restaurant_bills": "confirm",
+    "sing_contest": "primary",
+    "soccer_3": "confirm",
+    "tv_shows": "primary",
+    "university_rank": "engineering",
+    "vehicle_driver": "confirm",
+    "vehicle_rent": "primary",
+    "video_game": "confirm",
+    "warehouse_1": "confirm"
+  },
+  "unique_db_question": 2147,
+  "unique_normalized_db_question": 2147,
+  "yale_sha256": "00636695dabed6b5f4b8328a16b13e069a2f16591d5efcce57660669c85b121b"
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "family": 0,
+    "fk_hints": 2,
+    "both_columns_resolve": 2,
+    "missing_hint_columns": 0,
+    "actual_table_count": 3,
+    "integrity_ok": true
+  },
+  {
+    "family": 1,
+    "fk_hints": 2,
+    "both_columns_resolve": 2,
+    "missing_hint_columns": 0,
+    "actual_table_count": 3,
+    "integrity_ok": true
+  },
+  {
+    "family": 2,
+    "fk_hints": 0,
+    "both_columns_resolve": 0,
+    "missing_hint_columns": 0,
+    "actual_table_count": 3,
+    "integrity_ok": true
+  },
+  {
+    "family": 3,
+    "fk_hints": 3,
+    "both_columns_resolve": 3,
+    "missing_hint_columns": 0,
+    "actual_table_count": 4,
+    "integrity_ok": true
+  },
+  {
+    "family": 4,
+    "fk_hints": 0,
+    "both_columns_resolve": 0,
+    "missing_hint_columns": 0,
+    "actual_table_count": 4,
+    "integrity_ok": true
+  },
+  {
+    "family": 5,
+    "fk_hints": 2,
+    "both_columns_resolve": 2,
+    "missing_hint_columns": 0,
+    "actual_table_count": 3,
+    "integrity_ok": true
+  },
+  {
+    "family": 6,
+    "fk_hints": 2,
+    "both_columns_resolve": 2,
+    "missing_hint_columns": 0,
+    "actual_table_count": 3,
+    "integrity_ok": true
+  },
+  {
+    "family": 7,
+    "fk_hints": 3,
+    "both_columns_resolve": 3,
+    "missing_hint_columns": 0,
+    "actual_table_count": 4,
+    "integrity_ok": true
+  },
+  {
+    "family": 8,
+    "fk_hints": 2,
+    "both_columns_resolve": 2,
+    "missing_hint_columns": 0,
+    "actual_table_count": 6,
+    "integrity_ok": true
+  },
+  {
+    "family": 9,
+    "fk_hints": 6,
+    "both_columns_resolve": 6,
+    "missing_hint_columns": 0,
+    "actual_table_count": 6,
+    "integrity_ok": true
+  },
+  {
+    "family": 10,
+    "fk_hints": 2,
+    "both_columns_resolve": 2,
+    "missing_hint_columns": 0,
+    "actual_table_count": 4,
+    "integrity_ok": true
+  },
+  {
+    "family": 11,
+    "fk_hints": 2,
+    "both_columns_resolve": 2,
+    "missing_hint_columns": 0,
+    "actual_table_count": 4,
+    "integrity_ok": true
+  },
+  {
+    "family": 12,
+    "fk_hints": 2,
+    "both_columns_resolve": 2,
+    "missing_hint_columns": 0,
+    "actual_table_count": 3,
+    "integrity_ok": true
+  },
+  {
+    "family": 13,
+    "fk_hints": 2,
+    "both_columns_resolve": 2,
+    "missing_hint_columns": 0,
+    "actual_table_count": 3,
+    "integrity_ok": true
+  },
+  {
+    "family": 14,
+    "fk_hints": 8,
+    "both_columns_resolve": 8,
+    "missing_hint_columns": 0,
+    "actual_table_count": 6,
+    "integrity_ok": true
+  },
+  {
+    "family": 15,
+    "fk_hints": 3,
+    "both_columns_resolve": 3,
+    "missing_hint_columns": 0,
+    "actual_table_count": 4,
+    "integrity_ok": true
+  }
+]

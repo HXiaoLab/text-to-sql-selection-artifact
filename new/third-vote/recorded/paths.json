@@ -1,0 +1,8658 @@
+{
+  "lexical/native/freq": [
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          2,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          2,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    }
+  ],
+  "lexical/native/source": [
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    }
+  ],
+  "lexical/strict_attempt/freq": [
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          4,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          4,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          2,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          2,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    }
+  ],
+  "lexical/strict_attempt/source": [
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    }
+  ],
+  "lexical/strict_free_blanks/freq": [
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          4,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          4,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    }
+  ],
+  "lexical/strict_free_blanks/source": [
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1,
+          2,
+          3
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    }
+  ],
+  "literal/native/freq": [
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          2,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          2,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    }
+  ],
+  "literal/native/source": [
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    }
+  ],
+  "literal/strict_attempt/freq": [
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          4,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          4,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          2,
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          1,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          2,
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          2,
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    }
+  ],
+  "literal/strict_attempt/source": [
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1,
+          2
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": -1,
+        "reads": [
+          0
+        ]
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    }
+  ],
+  "literal/strict_free_blanks/freq": [
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          4,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          4,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    }
+  ],
+  "literal/strict_free_blanks/source": [
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 2,
+        "reads": [
+          1,
+          2
+        ]
+      },
+      "R": {
+        "choice": 2,
+        "reads": [
+          1,
+          2
+        ]
+      },
+      "reference": 2
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1,
+          2,
+          3
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1,
+          2,
+          3
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0,
+          1
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "R": {
+        "choice": 0,
+        "reads": [
+          0
+        ]
+      },
+      "reference": 0
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": -1,
+        "reads": []
+      },
+      "R": {
+        "choice": -1,
+        "reads": []
+      },
+      "reference": -1
+    },
+    {
+      "G": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "R": {
+        "choice": 1,
+        "reads": [
+          1
+        ]
+      },
+      "reference": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "remote_heads": 109,
+  "union_heads": 126,
+  "source_blobs": 7882,
+  "decoded_bytes": 380675611,
+  "metadata_strings": 19904,
+  "matches": {},
+  "heads_digest": "190e9b51295f2b0bb1b870af349c60a249d0050f36edb8cdea0fe38b312f90c9",
+  "count_accession_files": 1
+}

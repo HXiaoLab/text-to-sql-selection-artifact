@@ -1,0 +1,253 @@
+[
+  {
+    "blank": [
+      2
+    ],
+    "cells": {
+      "lexical/native/freq": {
+        "G": {
+          "choice": 1,
+          "reads": [
+            1,
+            2
+          ]
+        },
+        "R": {
+          "choice": 0,
+          "reads": [
+            1,
+            2,
+            0
+          ]
+        },
+        "exhaustive": 0
+      },
+      "lexical/strict_attempt/freq": {
+        "G": {
+          "choice": 1,
+          "reads": [
+            1,
+            2
+          ]
+        },
+        "R": {
+          "choice": 0,
+          "reads": [
+            1,
+            2,
+            0
+          ]
+        },
+        "exhaustive": 0
+      },
+      "lexical/strict_free_blanks/freq": {
+        "G": {
+          "choice": 1,
+          "reads": [
+            1
+          ]
+        },
+        "R": {
+          "choice": 0,
+          "reads": [
+            1,
+            0
+          ]
+        },
+        "exhaustive": 0
+      }
+    },
+    "dynamic": false,
+    "full_group_by_literal": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "lexical_key_by_literal": [
+      0,
+      1,
+      2,
+      1,
+      3,
+      1
+    ],
+    "literal_multiplicities": {
+      "0": 1,
+      "1": 2,
+      "2": 2,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "native_group_by_literal": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "slots": [
+      0,
+      1,
+      2,
+      3,
+      1,
+      4,
+      5,
+      2
+    ],
+    "source_id": 3432,
+    "status": [
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "table_cluster": "3d455ba421b3ae66f1f91655c9cffae005e300d5136ca054976e68422836bfa6",
+    "width": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "blank": [
+      1
+    ],
+    "cells": {
+      "lexical/strict_attempt/freq": {
+        "G": {
+          "choice": 2,
+          "reads": [
+            1,
+            2
+          ]
+        },
+        "R": {
+          "choice": 0,
+          "reads": [
+            1,
+            2,
+            0
+          ]
+        },
+        "exhaustive": 0
+      },
+      "lexical/strict_free_blanks/freq": {
+        "G": {
+          "choice": 2,
+          "reads": [
+            2
+          ]
+        },
+        "R": {
+          "choice": 0,
+          "reads": [
+            2,
+            0
+          ]
+        },
+        "exhaustive": 0
+      },
+      "literal/strict_attempt/freq": {
+        "G": {
+          "choice": 2,
+          "reads": [
+            1,
+            2
+          ]
+        },
+        "R": {
+          "choice": 0,
+          "reads": [
+            1,
+            2,
+            0
+          ]
+        },
+        "exhaustive": 0
+      },
+      "literal/strict_free_blanks/freq": {
+        "G": {
+          "choice": 2,
+          "reads": [
+            2
+          ]
+        },
+        "R": {
+          "choice": 0,
+          "reads": [
+            2,
+            0
+          ]
+        },
+        "exhaustive": 0
+      }
+    },
+    "dynamic": false,
+    "full_group_by_literal": [
+      0,
+      1,
+      0
+    ],
+    "lexical_key_by_literal": [
+      0,
+      1,
+      2
+    ],
+    "literal_multiplicities": {
+      "0": 1,
+      "1": 5,
+      "2": 2
+    },
+    "native_group_by_literal": [
+      0,
+      0,
+      0
+    ],
+    "rows": [
+      0,
+      0,
+      0
+    ],
+    "slots": [
+      0,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    "source_id": 2668,
+    "status": [
+      "ok",
+      "ok",
+      "ok"
+    ],
+    "table_cluster": "798d19e3731c71d3a0e3d1df6b0fc3e4610a20c80015238948826d4baea2a9ae",
+    "width": [
+      1,
+      0,
+      1
+    ]
+  }
+]

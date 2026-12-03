@@ -1,0 +1,770 @@
+[
+  {
+    "cluster": "dd1b9ac76bdbaddc8d111318f9ac68ef1c6b38b0de6e3f86b22086949e72251f",
+    "db": "0155fb21351311e9aae2542696d6e445",
+    "id": 1019,
+    "prompt_sha": "2eb8218dd7a7e14513a6e49a0799422aa4cb261cd341429d7e99fb35f5310025",
+    "seed": 246480324,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "524052981d231a3bd68971ba58664335e34cf1fb4e2506180785ee5f51f0666b",
+    "db": "2530da2b302e11e9a43b542696d6e445",
+    "id": 1191,
+    "prompt_sha": "94bb855cf1f770ed26a640367d09229bf93dfb7c9753baf462f9eaa41e729ac9",
+    "seed": 944668872,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "4a6a2af2f80c22453500bd054fcc01b65f49cc0e98b367efa3dd06a5eb18993c",
+    "db": "a963e32e3b0611e9a642f40f24344a08",
+    "id": 4031,
+    "prompt_sha": "96b09616de65a836d2f228ccdd2298e31bc4647a0baec79d329450b5031646fa",
+    "seed": 4246731438,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "6fbc8922a257a9f95c268ea427cd842f743ce656b072df8a0afd93c729d29d8b",
+    "db": "abbd0df83b0611e9a87ff40f24344a08",
+    "id": 2330,
+    "prompt_sha": "00664af7b9e6efad44bfa916f81887506643bb2e60ebc35305b0a58e4c96662c",
+    "seed": 1998837661,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "dc928b1d86c0a249c76bc4806f4576cf3e4aa7e509974bf3f1428bee30ba2514",
+    "db": "43af76a31d7111e98e78f40f24344a08",
+    "id": 302,
+    "prompt_sha": "d83e8cc056c3b7d1d50ffc880c76667093de1c093d18a84a34151eb8f8beeb93",
+    "seed": 1612530669,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "4418791de7195ec2c1867eef1e8ffc51cad8ccf7fb558b07a080230cab04b64a",
+    "db": "ab255de63b0611e984e6f40f24344a08",
+    "id": 2223,
+    "prompt_sha": "a07e163ac326d641fab90acafac4d1e9f8253816a1bbf79add2e08d1e9fe0bd2",
+    "seed": 3483256849,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "61d9579368b01ef067b6c36a204b5b380f6586aec26fdfd630204f813be22cb8",
+    "db": "ef8e3c28453d11e9b458f40f24344a08",
+    "id": 3210,
+    "prompt_sha": "a4da8fb8de462828f991b6d4a24c2d95fc766d43e387612c4c1cca7762bd517e",
+    "seed": 2162113052,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "2d631a332b9eb224fadd7c3ba6c76ee2891b2448943052c47a3406487d1b79f7",
+    "db": "c98c2ca1332111e99c14542696d6e445",
+    "id": 1487,
+    "prompt_sha": "ebad404a64eacc5238b9073767eefcb67c5fb9cb136d9105d185347d6e6b69ff",
+    "seed": 2901147953,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "e1116cbed25b1c36de37e70473bd4c5ac4b85d866e6a03b6073e969777c51c1f",
+    "db": "69d3339c334311e99941542696d6e445",
+    "id": 1562,
+    "prompt_sha": "29a1cf6e7ba3d189a5ba0b02e18ef4cb1c4a779077dac55dd0bfcbb8be99f76c",
+    "seed": 2688136641,
+    "stratum": "1-2"
+  },
+  {
+    "cluster": "a1439deaecab409fcb99caf77de97b47d36423b5321a3f484eb2480506887cfe",
+    "db": "69d2e7c0334311e98dcf542696d6e445",
+    "id": 47,
+    "prompt_sha": "cf71ca8c59890753679cb862f75a0b013ae41313ff74f7af46c2576e5cc24884",
+    "seed": 867889952,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "9b3c748db2ac09f44739dfc21d296e3cce7dbb5fca982fd93ae20df04b84eb4a",
+    "db": "69cf5a2e334311e9a575542696d6e445",
+    "id": 9,
+    "prompt_sha": "665a253db7ec0c804872d314ff700ec9718627ae1831ecc0c83d63f41ac49ccb",
+    "seed": 1106839199,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "a41dbefe58c78e61de927b14d9bc5ebf7b06cb02cda5356281355c3c0f91ce30",
+    "db": "ed220d97453d11e99201f40f24344a08",
+    "id": 2803,
+    "prompt_sha": "10140a72bade23a19e74ba513079e9e92f8021ae96e848d08bc2ac0a404faf76",
+    "seed": 3389718663,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "6e380caf911b8c300d3c0d38b8a4cefb888f4bd88eef9c0f675016954e5e560e",
+    "db": "c98c7759332111e982c8542696d6e445",
+    "id": 845,
+    "prompt_sha": "af04978f6418f8914f832b59fa27202f29606d20f4845ffe9a730e054a02172f",
+    "seed": 1964430517,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "c685fe124a8cf8d61b68c65885b2adc7c607343769de9df2c1b97c1e4059743a",
+    "db": "aaa0ff233b0611e9b11df40f24344a08",
+    "id": 3942,
+    "prompt_sha": "aee2343aadddd786073cca42e6f098ad159eb32cee2666ca0e83d3279c63571e",
+    "seed": 66300442,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "47cd23c1a36442611c42fb9035e35b75881315e6e25f67c4e285c359ed22491b",
+    "db": "4d2a2fe83aaa11e99004f40f24344a08",
+    "id": 635,
+    "prompt_sha": "ef698fd6dd155922645f1dbdf2d7735fd9e7f36c830dd04d6e26e240afc7bc02",
+    "seed": 1432723705,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "4d5262ea3f249115c3ae157c2265e65f04c1ca3bcfa266ef8c6195ad63f1e239",
+    "db": "4d2930973aaa11e98627f40f24344a08",
+    "id": 1442,
+    "prompt_sha": "980c702ffecbd8d98f5b2020d70fa06ac1e7d1fd1a048fc3c7ac165a09d678ec",
+    "seed": 1550306396,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "85f897f074beac225727de583fb54ec4cb263e5ca14c3e4c161e841f5da928a1",
+    "db": "a9c862ae3b0611e98fa7f40f24344a08",
+    "id": 3395,
+    "prompt_sha": "dde3719011cd836ff9888b21526f21313740c328b21968eb1bed197c499c48e6",
+    "seed": 3464825334,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "13b20ba17cc8a117d47b19338a8f8134a05914aaada1e0312ca565568233fdbb",
+    "db": "a7baefae3b0611e9a879f40f24344a08",
+    "id": 3413,
+    "prompt_sha": "40554a2dcc5045805a9d9df7c5b1ddbea5611c7c915c220edd61734ff816c645",
+    "seed": 909048928,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "18548162263a5384a40993f398f4d5ce42ccd266a2e49ac57171e1d1741ff014",
+    "db": "abae65c03b0611e993c1f40f24344a08",
+    "id": 3706,
+    "prompt_sha": "9257461f120eb2f2fefe143d44cab30070433d91106621241aef97712d9eb953",
+    "seed": 492359258,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "2bfc7cb2cdde1b343dd494dd255c66c015b04d5310965b3386418ee2e1d4198c",
+    "db": "f638d394453d11e9b019f40f24344a08",
+    "id": 3411,
+    "prompt_sha": "5c0ce40c84e5ac3ad5826a94e20d8a79599521f19caf4ac786def69c15de7e2a",
+    "seed": 2492735794,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "8d578423b753b4a3a2c6b8a8068ffb9119966de825fe081e970e83893d640ac1",
+    "db": "252f257d302e11e9b9e7542696d6e445",
+    "id": 1135,
+    "prompt_sha": "ffcb5dffad44f9902cb5ec8f7bdba3eec7425874f2390518dd472e9302143604",
+    "seed": 1040452850,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "d75bb6294a05eba8eb113ecdad93872a4887ba86d96574d37bcdf9ab4e68cac0",
+    "db": "a9cd2d473b0611e984b4f40f24344a08",
+    "id": 1885,
+    "prompt_sha": "b12911a588ce2fc3e1378beefbd57573f344d544ce9d8895a54c83fba95499c2",
+    "seed": 3092384467,
+    "stratum": "1-2"
+  },
+  {
+    "cluster": "92a03bb574a54717bcff360bdf53c90b1b866f32d58c1d51b59bc2d55d9a4c82",
+    "db": "5a4f2a9e312b11e9b02e542696d6e445",
+    "id": 1072,
+    "prompt_sha": "f15512a16b6b494724dbcdc688a975310dc8238de014c049577a24e1ac71e8db",
+    "seed": 2649169080,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "17caa77d07c1c7c134b14dce20dfbd645c08c3395f2a47deef1d8389cc0de803",
+    "db": "a8659bd43b0611e98825f40f24344a08",
+    "id": 3261,
+    "prompt_sha": "59201f4eee427e1bfdeb24c1029336d3a619aa4b471ca85916d134785983bd1a",
+    "seed": 679857771,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "3d455ba421b3ae66f1f91655c9cffae005e300d5136ca054976e68422836bfa6",
+    "db": "f5316ef0453d11e9b6ccf40f24344a08",
+    "id": 3432,
+    "prompt_sha": "9ca31a044c145f5dda166f7e865bb873e215731257b250517b6b008907e201ea",
+    "seed": 1703940514,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "b95d7a6009400381f4f368a33afdd02d55c95b96b505693bca19fb1025892c41",
+    "db": "0156b826351311e9be65542696d6e445",
+    "id": 766,
+    "prompt_sha": "f9db892e031cd54c506e2a748b9679883e4f909747e6a2169e1fed2fe808b562",
+    "seed": 922284141,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "8d46483ed28378bf9f53e1d58e490295fb45f85ba0cf9dcf668c0936aa125d05",
+    "db": "efcd4f94453d11e98b42f40f24344a08",
+    "id": 2188,
+    "prompt_sha": "a13e522567c387ee3b6330fa2103277c6e39df5bf373c323e521140dea3e32ae",
+    "seed": 2243386593,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "bec3227a9ce64b8a3bbf31304ac6803e1de7cc904519be7dc8af66fc4822cfda",
+    "db": "f5f76a38453d11e98370f40f24344a08",
+    "id": 2526,
+    "prompt_sha": "457cef67af4c7150cc6cf34bc20907e18874178b844d027ac65f9bbdad579dd7",
+    "seed": 3997057013,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "65c2531f710a915e072d8802e19510fd4bf92080f2775938e252071122eb2e44",
+    "db": "ab7d23f83b0611e9900ef40f24344a08",
+    "id": 2506,
+    "prompt_sha": "d5e372008a93f72a6a8f238d7f2dc545c03c6631da29691573cd52c040bbe0d2",
+    "seed": 2917652335,
+    "stratum": "1-2"
+  },
+  {
+    "cluster": "ac752beb8f20cc8bc4bc44e673441d61cf0fb4b0960b404518f02f984f48b492",
+    "db": "ab3057283b0611e99dc7f40f24344a08",
+    "id": 3614,
+    "prompt_sha": "b0269b43ab4f428c2f617c710d4dee83dffbf0fd3e03a56784ccb1af0efe2674",
+    "seed": 2193009354,
+    "stratum": "1-2"
+  },
+  {
+    "cluster": "56558bc56c04b3ae2a65629f728a69da889acc4131753cf9f032de7f45688643",
+    "db": "a90dca7a3b0611e9b94af40f24344a08",
+    "id": 3570,
+    "prompt_sha": "c4279d0a9670c45292371b1ff2877fc9109af03ec97536a419723e5c53e6a44a",
+    "seed": 1932103261,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "ff0e741c184f6332e142ba136ecf06f5fc3a8d1310aeae457d0b03998098287e",
+    "db": "a84cd61c3b0611e9ba2af40f24344a08",
+    "id": 1854,
+    "prompt_sha": "89b0ddd11d77c522716f378dad3088d26c3aa83092181f85ca601177b3359d48",
+    "seed": 3302876365,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "b40fc849dfee510a7f312161ad15c6b0468b882c21212fac4781fd4bdd08b111",
+    "db": "4d24ae573aaa11e9b499f40f24344a08",
+    "id": 1573,
+    "prompt_sha": "9f82f681a363ae07f82e78f3a46e07469d3ee588f2b0a9ddb56a8d95a27a3bf8",
+    "seed": 1707331658,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "40f7a73899e27682567afb37ecd06209f200a936b127fe2377fffd6d7f81fa74",
+    "db": "ed305a38453d11e988fcf40f24344a08",
+    "id": 3515,
+    "prompt_sha": "341382069558abc8ad519c06504677e7ebc230e09b01eaa4d4bcc55e1a9266e2",
+    "seed": 2522474993,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "557852a9b02771e3f2b63ab9137ad891f9b1894492e3faf85bdd8dffb7e0609f",
+    "db": "f162a7b5453d11e9849cf40f24344a08",
+    "id": 2370,
+    "prompt_sha": "02c196cba30c6ac9f394a0362cfb0a540bfd4d3e761fef9e71ab7068547bf9c3",
+    "seed": 2657731992,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "439f464cdb2477bc8a1acbb345f6d4eb16972130b9e38bd85b217cb10ac513b5",
+    "db": "a8ed4f783b0611e992fef40f24344a08",
+    "id": 3306,
+    "prompt_sha": "407e3b9a3e87a5696a3a7021caf67631a159d955ab8dc458d973435a82bea7e0",
+    "seed": 1125451694,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "2d1e73ddafde80cfabb9dbc82f8413188f93d78e39fc0b01ee193a60514f1b4b",
+    "db": "5a508d61312b11e985a1542696d6e445",
+    "id": 1417,
+    "prompt_sha": "ba4eab2bf1d44ae83c7e89c344330c54525264c9843c6289ff2f03f800181f5e",
+    "seed": 2678777182,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "dc6d5abe784db28dadecd52b5dfef259708c3230536b30240074a32fbf35fa33",
+    "db": "0de66261351311e99658542696d6e445",
+    "id": 842,
+    "prompt_sha": "0b94bb8f1cf14caba4009ad44cdfc55c8ecf0688bee60c759acd090ae84f4341",
+    "seed": 3333556818,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "e3986febe0a87152c8cb7ae05bc25292eafc720961d71c2de0069d6e66512cb6",
+    "db": "f1d80342453d11e9a9c4f40f24344a08",
+    "id": 3962,
+    "prompt_sha": "91bcdeebbe82db0b95634cbd2dbb8692158928e1ae233071e873f2149b70ab41",
+    "seed": 3503638941,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "2e9f9b480dc968525e1662a537b8ae81dff8757c4e5cc41ef6c47c2973ebd9cf",
+    "db": "aacac9423b0611e9ad8ef40f24344a08",
+    "id": 2578,
+    "prompt_sha": "c923cfaeeb449d95a05792c38081aefff13dd4bb9c07aa18f8e960944457a8fa",
+    "seed": 2627875746,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "3685575264fe322919f80e13a36f1e73c3a7bed083fad776d5db42547072477b",
+    "db": "f1b86aab453d11e98684f40f24344a08",
+    "id": 3217,
+    "prompt_sha": "5e6633382b8089cca29988700a3ac7ede4d90304348de10d1c41870e9e22eae9",
+    "seed": 4271059336,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "1e57ff51f7f81b07b46e925d0e0b06c25c5ac1e08d9048eb5f58454f5156074f",
+    "db": "aa01af303b0611e9b3e1f40f24344a08",
+    "id": 3465,
+    "prompt_sha": "5609df62fb8159a2430d4aba149c61feb71a28b2bb93bc59ce8cc6b198f54fa3",
+    "seed": 2915853918,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "942ed3439c10fc482590be11be160554b03cfdffb54e6b3c4dbe4e75ef97878a",
+    "db": "a96f25e83b0611e98a46f40f24344a08",
+    "id": 2682,
+    "prompt_sha": "1565f777c6ac1d946fc05e32cf01e10d1b72b3ec5fc1e964e49ddc4980c6b5f4",
+    "seed": 2961389911,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "fa82476e47f751475142d753e0f897a6262079609ddcf89ac085192689bccd57",
+    "db": "733d489434c611e9ab84542696d6e445",
+    "id": 1047,
+    "prompt_sha": "800ba55699dfd867ce038a8530c622945b16ad84f098e5442e52900d60595369",
+    "seed": 2693394113,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "86e8db60d39d8ec078f18968098feafe2e927257c064ada709af0361b7834acc",
+    "db": "733cfe6634c611e98996542696d6e445",
+    "id": 926,
+    "prompt_sha": "d53f18dbb4c93df344a5b7953af6933e81d67e9f5f1e2c34c9e03b6ba3d2825c",
+    "seed": 3813378779,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "a6943d9fed50a8e0556ed45eea60670d2d6d1873fcdec869561ac319496414e8",
+    "db": "f5624c3d453d11e9a234f40f24344a08",
+    "id": 2007,
+    "prompt_sha": "496cdd71a332bc2fde8ebd4beea93f60deafff98a963b5df4e0e928782f5faeb",
+    "seed": 1695681371,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "6861fd716529d63645417c68102bfa5e2f2878ddf215c3f8cbd70d5334233252",
+    "db": "ed320cb5453d11e9b9ccf40f24344a08",
+    "id": 3773,
+    "prompt_sha": "2044154d6a4b490c5a5ba17022c750ae4cbdaf0028f80803c1714e3c0cb9f2e1",
+    "seed": 2139888970,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "c538b07183772b61c4eef26db6294c3fa9b6dc7b25511b4bd99b74cbf9a1263f",
+    "db": "a95cc7193b0611e99576f40f24344a08",
+    "id": 2647,
+    "prompt_sha": "e77fc57f4f9357662a2836bcadddd43a2d504878612473cfac5dbc13ae07df96",
+    "seed": 560087620,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "49c699a00fe00ad7ce0baa57775da9a42f341d469ac991a8ac3b423f95309fc5",
+    "db": "a7b4435c3b0611e98874f40f24344a08",
+    "id": 4085,
+    "prompt_sha": "a4834f9798e3e61a484c7a7c2b3abe1a7e702544ef4b9a2e6a09b2a0c6a26278",
+    "seed": 2681241026,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "4e6f78ff5c98175c233e19e3d089d5a3d886dd13f6717241164822a60d2fd86b",
+    "db": "43b0a2f31d7111e9b86df40f24344a08",
+    "id": 728,
+    "prompt_sha": "4f4a52b5e9bf8986850dd9363ea85c8f3e20a6086498ab9840e01c59370fe789",
+    "seed": 2320117639,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "e221ba901765129ae7b45955cd6b4ebad41aec406c25714ba406811ae773c847",
+    "db": "a98c050a3b0611e98600f40f24344a08",
+    "id": 3732,
+    "prompt_sha": "574cc7e973bdcd3ac9433869bf969faf2a98d1ecc9cccef833cdfce5264a6b89",
+    "seed": 2132482689,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "1fac2e56833cd9f2d5002a607447f04eae7a40cc6b1879d2df97c977c4763e3c",
+    "db": "ef828735453d11e9b24ff40f24344a08",
+    "id": 2052,
+    "prompt_sha": "c9a37b6eb825e56200c1a4fbe1a395c139cfbab1c18d29b564a1eac6124e6532",
+    "seed": 121961316,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "52272619325935e2f86e9133a983014b9a7d8eaa466b30451bb39acf2be37711",
+    "db": "e0ad794a333a11e99f2c542696d6e445",
+    "id": 1186,
+    "prompt_sha": "9475e3be79005ca36c3d79be375fd135ef889634cbdbe1f9a4ae92788a73d837",
+    "seed": 222999453,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "dfe2b309f5875084efdd7a2fe4b2458df9a74d462a0cf745aa304da730ef2f23",
+    "db": "463e7e59351411e994e3542696d6e445",
+    "id": 944,
+    "prompt_sha": "48654b33f472bbcbf22b5c3f4fb8b4d4efe6dfbadf1af5c13d6f4ba2d6025124",
+    "seed": 1009000590,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "1cd9e4152faca62621bbedc8018f837a5ddcd6427917a542c13670ceec1c0ce5",
+    "db": "abe9e7e13b0611e9a90df40f24344a08",
+    "id": 2089,
+    "prompt_sha": "73dd9d2d6573e0d5b3547bb1f415109c23451c1c047cd190f6042da033f14f74",
+    "seed": 1960541016,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "b536dc68b614a548388bc91a17612cb51844feff8caa95c677b17a46177d7143",
+    "db": "4d23dd1e3aaa11e98794f40f24344a08",
+    "id": 541,
+    "prompt_sha": "6409feaf05bae68d4553d5b3448f66745d7094a1d9dea7c121e4eac61cb959c8",
+    "seed": 836556118,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "972b796cb8935c1ca149ab71417210cfbb68d14a663ea0d6fb760fff7d809c01",
+    "db": "a9302f3d3b0611e9ae5cf40f24344a08",
+    "id": 3018,
+    "prompt_sha": "597a4d7b6b68299e1d8cc90a3b639d250969bdc8adeed29e5f5886629297f715",
+    "seed": 3154815622,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "a8b1fb6064ad982d6aa0a08dd91be1a007267c87c4fcc4068020d801443cdbb9",
+    "db": "ab707d613b0611e996e5f40f24344a08",
+    "id": 1740,
+    "prompt_sha": "17526ed8642bb9000e319c501cc18b40db99e37b12ec385ecdbeb9afb59eb457",
+    "seed": 1914185649,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "cb39edc56a196495385cdea469bcb07c51581086827859ef0fef7b7dbc29d0ff",
+    "db": "e0aecbae333a11e99e03542696d6e445",
+    "id": 183,
+    "prompt_sha": "9af4f3e2a9062003af744cedd335a2473bafafa4983483e981aa39ee9c87027e",
+    "seed": 2917989978,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "71f422d5ec1e114ce531bf58ecd8387183479e5cadd2f5a981251b23396431b3",
+    "db": "e0ae4abd333a11e9be3d542696d6e445",
+    "id": 1024,
+    "prompt_sha": "6ad8cb57bb8d0ae02385be5ee7e4ef1da354e2416faf7b3b31ec35e86bf190d1",
+    "seed": 649529100,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "9272fcdd7b4e3f6cc93f26da30558c678c88328c21424db682c4d3c9107671e1",
+    "db": "a94cc2663b0611e98fdbf40f24344a08",
+    "id": 3239,
+    "prompt_sha": "e50af5dbb2427289ab1f7c533092ee657fcaa2c3b96201ca907e8e1093d20c20",
+    "seed": 1603705742,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "67b8962ad04e64acddb43ef07c9f4a6a79189895a8545491ef6f5dfd49b62e63",
+    "db": "a9713e783b0611e98beff40f24344a08",
+    "id": 2618,
+    "prompt_sha": "9777e17721a9b4ba643a1fcc771f2b7f4d1302d56a30d1c764916837a01918de",
+    "seed": 2132328486,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "b02c416ff5e735cce95e5de050c40636651083fdb260685c1fe01f6cc2a27c65",
+    "db": "f64c2566453d11e9a5ddf40f24344a08",
+    "id": 3304,
+    "prompt_sha": "088c3ba8e313da4fe4a317783fe4ee0aca67b349d153708dde1c34683df92068",
+    "seed": 3148385489,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "0f23e4c4e73896f266011c81d41b5e9e868ed90e3b702dc3277b026390dc8041",
+    "db": "4d25be873aaa11e98623f40f24344a08",
+    "id": 1408,
+    "prompt_sha": "a4a9499b39ce0616ea027f61b8a9a24438dfe9dc688d041fbde29affb0f58078",
+    "seed": 3196563198,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "5828a61461943bd44b50a62f38b3c4082658626e80abac17fc6ce3d1c92b9594",
+    "db": "f40b8e70453d11e9bca2f40f24344a08",
+    "id": 1795,
+    "prompt_sha": "5af3ea0639f8691457049430532477ca90d7429fc8c1694373b6bbee83c77741",
+    "seed": 4222849581,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "d91b99fb7f1b8d2bd4dbfc8d0182884a030e0e08e24ae6817cfd29a40cc9e0ad",
+    "db": "a89b9cfd3b0611e99140f40f24344a08",
+    "id": 3618,
+    "prompt_sha": "a571e6cade96d7a8ec60810952fc5ca410946a640554bf2428495364bd19aa89",
+    "seed": 2465466079,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "8b1454e3b948e51fd1e5ddadcbac6fe6d0203de370f6ffba8e7442396a21b94f",
+    "db": "a895cd5e3b0611e9a36df40f24344a08",
+    "id": 3123,
+    "prompt_sha": "d8b0791e1b6100be915de91c2c415597233f18070c24ff0fb88ddf9eef4f7a4d",
+    "seed": 1089549525,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "650b23bb6da4d3eac76496cec6466694fa94b69ca60a40ec41539a57b0769e32",
+    "db": "4d2702b33aaa11e98410f40f24344a08",
+    "id": 513,
+    "prompt_sha": "70377dab1b5d37066159eb48f8ef1b702462ad95d09f6d5f3837ca28bddd96a1",
+    "seed": 4171472010,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "573b1d1fc1fcca62a9b33758d3ab75d207ae4486b76dd2bb139bb7f0856764e0",
+    "db": "f219c191453d11e99e24f40f24344a08",
+    "id": 3717,
+    "prompt_sha": "e734fa7b88aa647e969c41c29d897e2eedd4216ce58eeaefebb69807a000ea5a",
+    "seed": 130128935,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "b44f993fc58a9eecc2a9f172dc4dc653bd502329ff54372a7951bb37fe2de46f",
+    "db": "c989f50f332111e9aa5e542696d6e445",
+    "id": 1611,
+    "prompt_sha": "dcdb9b3983b87839558c32302cd13b8a3092191628ccf0777b6fe434862d5386",
+    "seed": 916993424,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "f2b4abd12ed6acbae629b9c512ba923553d964e1b4166aabcd547e68a7612600",
+    "db": "a9bccf513b0611e99efef40f24344a08",
+    "id": 2183,
+    "prompt_sha": "58bf266222f76950c27a6dfa1f424c4f616cac915bcd6477a16c43bb2ed289ef",
+    "seed": 2831426012,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "3266646cb260027398345c5a4402c5dd528de98ecc4a562b857553ffde02e4c2",
+    "db": "aa5dfeeb3b0611e9a642f40f24344a08",
+    "id": 3591,
+    "prompt_sha": "49caf5dd14ca5f286ac6b7f77a385cd8aa1c4574e46517427e7120fa1607a4e1",
+    "seed": 2962003203,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "2151be1fe64e25bde7644df9e969f7a362f0d6cd4e2974a0f03a01bcc282f4e2",
+    "db": "abe303003b0611e9afa4f40f24344a08",
+    "id": 3902,
+    "prompt_sha": "d5c4ea25a1bfb06c1d91eac02aef330c946cf8fd622bf26617194f6fb91ccbcd",
+    "seed": 258882608,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "c0da54e790cc7fa464fb1b1d91edd322a04eda577eac7e6c92e0d711151030d7",
+    "db": "edbc6028453d11e9ac56f40f24344a08",
+    "id": 3734,
+    "prompt_sha": "3347e453033c6ccd05ea1f5b4acac973ee4349da0ef2abcb488f92f7fa6d8f18",
+    "seed": 487041230,
+    "stratum": "1-2"
+  },
+  {
+    "cluster": "53dea2bbd7e25e131602b017fcb0a76b2a2c5ca52c3ad36724f23cb38d9f61ca",
+    "db": "aac6e9c73b0611e9b344f40f24344a08",
+    "id": 3106,
+    "prompt_sha": "92217a8bc108d80d35793fbe3b6ffd359bbbc05a91afb5bb822cfb81fc619f7b",
+    "seed": 3404177493,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "747838346032232672204e75e4271319f42a10e049c2474ac7e830eadcefbbba",
+    "db": "ef07fbb8453d11e98ff9f40f24344a08",
+    "id": 3894,
+    "prompt_sha": "cf53a9f1138dc66b2dd6ed201d2d2c67df7572cc9df17b17f34ea84ca401063d",
+    "seed": 3756466256,
+    "stratum": "1-2"
+  },
+  {
+    "cluster": "9f1f0afb9e32471500432f71eacb4f270ee18da69644e5998d3051a08ec311f9",
+    "db": "a8c5fe473b0611e9bdcff40f24344a08",
+    "id": 3693,
+    "prompt_sha": "a74c00c2f5ca042416c7f91159d895c58b028216c7fe04d6412a0c142e159d31",
+    "seed": 299776806,
+    "stratum": "1-2"
+  },
+  {
+    "cluster": "d60dfcd0d68faebea393d3622949bdc086c9b273d69f5c6a3a51db9d1fe74b92",
+    "db": "a99c46cf3b0611e9b51df40f24344a08",
+    "id": 1868,
+    "prompt_sha": "c4432d9ba710d23238002d3866c1905ca261ec6d2f91ebeb9eb0c2b325374313",
+    "seed": 3995935159,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "3d210841b4c03881835cdb7c13272574fb81d7e65acd2b2c86f3d98a288fd1f6",
+    "db": "a8c4def03b0611e9a24ef40f24344a08",
+    "id": 2275,
+    "prompt_sha": "e5e97c9874a130f066608dc33d42f8c7f26e2acd7e5d65075af6e3a6e80705fc",
+    "seed": 1287369780,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "446d0d6c8f03c35d1e6c98e24d8d8ebbfddef0e4a3d3639a536f5c838a396fcd",
+    "db": "f168e899453d11e99315f40f24344a08",
+    "id": 3723,
+    "prompt_sha": "ab1ec57a9c339b237ed9fef369cf50d0ea705539431f10e3edc4f86bb6b61d37",
+    "seed": 2949725664,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "6580a8a60bcfed8bb2772a263fa5f71aef95acdfdad71858ed2a28c47ed9c592",
+    "db": "5a4fe330312b11e99eaf542696d6e445",
+    "id": 1360,
+    "prompt_sha": "74a93fd69d11f213e3f8780cacb299b0f38908ac4a95ae9555ba65b955967ac0",
+    "seed": 2374754975,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "893a8a33f24b4566ee2b66b6b41e333c4ecf4ef9a7187de463753ea127cb1add",
+    "db": "f6b7f62e453d11e9b594f40f24344a08",
+    "id": 1689,
+    "prompt_sha": "9321f772f3699df760f60b049a2da595234d5ca7af32e052b6a75a24f67dfdd0",
+    "seed": 3671089614,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "b748f3b709eed8ae699f54ce5057cec387bf1e846775c7e77261e9b0056a7e8e",
+    "db": "e0ae5a85333a11e99411542696d6e445",
+    "id": 1222,
+    "prompt_sha": "1a88b92cff20c3983afc083020d1d5ce5436f41359a1d5dff155a6a72b9b6d6a",
+    "seed": 3897044887,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "07a3df05ccf819f55d2e858889653ce60daa606a2b584cf70b709d7dd5a2293b",
+    "db": "43ae8f941d7111e98e72f40f24344a08",
+    "id": 783,
+    "prompt_sha": "23d0153b3e9c2424b37715032a62b652a192d9e03ae49cbd6352cb23ff6e1660",
+    "seed": 652359737,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "f4c9f10bbd018efdb2f5fba15a25ff917a6ff09b87f067c6f867c1d1fbbc1cc9",
+    "db": "aa7a50eb3b0611e9b40bf40f24344a08",
+    "id": 2120,
+    "prompt_sha": "1705e5d86c8aa92943a8d668e9a0de97492ce6a135b7d90dbcbc00a369e1d6be",
+    "seed": 3274721835,
+    "stratum": "1-2"
+  },
+  {
+    "cluster": "32f839d051bbe01bec75ac9c329bc7ee238135170ae7ca136d3c24f863cb4bf3",
+    "db": "f40fcc07453d11e9aa2df40f24344a08",
+    "id": 4004,
+    "prompt_sha": "de72c91a7bd114a8d018df1b196c4443fe36a9ef79c4c7fdfd2a726611252313",
+    "seed": 9638134,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "597deb18bfeb6e50afd34be133ecbe0725f24f5946a5e99f0273266df9446c1d",
+    "db": "ed07b8f8453d11e99bc8f40f24344a08",
+    "id": 1924,
+    "prompt_sha": "dcd3b719b12442a87a95bd053c3b5fe7b3e6fbd8b9ec26c369b827b89e38d877",
+    "seed": 2478229266,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "8ef83adb71c29d374de768a153ec751705f00da5ca10fe758d1985f41641aa7e",
+    "db": "4d25b71c3aaa11e9961bf40f24344a08",
+    "id": 1446,
+    "prompt_sha": "a2113836148b9a8a891dc22912248aa31eaaa5fe859e56627bab8ceef2e67982",
+    "seed": 4278306948,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "8e5e404d73a9fe2bdac77136d462a7e4e4fb85b96e926fe938faec308a742da6",
+    "db": "f68a6acf453d11e9a7a5f40f24344a08",
+    "id": 2559,
+    "prompt_sha": "29b16f518edb0b4c74c130af231d8a67801649c2cb6a62b33ddb10c3e80e3c94",
+    "seed": 308165902,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "f10559c7a1297358ef2a890672c12cd2ced63278ed8db18c570360c8d2f7d040",
+    "db": "69d3faa1334311e9a5bf542696d6e445",
+    "id": 1460,
+    "prompt_sha": "0c09e550bf6d2cf0490d0e0a1fd26d2106574d0f8b2473d226489fc96f702de8",
+    "seed": 422031944,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "5a309b4ecedeb6fbe1d1ecee42376bdb6f12fd2185ed1d28e97176504bff9439",
+    "db": "ee7c473a453d11e9b4c0f40f24344a08",
+    "id": 3292,
+    "prompt_sha": "ce0206d69fa6eeb496ca887d0d35c09292b67d0f4d8266eb7d4f2f2e09604b01",
+    "seed": 3454761209,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "beb1e557e290de87f484e93050a1668ebe65685880ea4aea95c8680edff7e3c5",
+    "db": "a9aa896e3b0611e99d53f40f24344a08",
+    "id": 2515,
+    "prompt_sha": "af545db17d670394ebd571661dab865a7a3a6ae5cabe81125760b0350b8172db",
+    "seed": 1843847289,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "45105485bafc929534af1cd00ae8e7171b76a3a1db6ee619491ecdbfcbc08d8b",
+    "db": "ab471f9c3b0611e9b0b5f40f24344a08",
+    "id": 3708,
+    "prompt_sha": "e33385c73e35cf60f9d3477994fcda22df852aa6413d0ec65669f49d522f0527",
+    "seed": 1512964301,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "d6398aaac0e7a122d9c3627b6389d18bbce43acf83646602f65ccbb4d52c9e9b",
+    "db": "f41f63fd453d11e985cff40f24344a08",
+    "id": 2458,
+    "prompt_sha": "3be0b02339bfd177d44b6e4a6b2279a65359cb8315baeded6d3cadf569ed1a37",
+    "seed": 2891157648,
+    "stratum": "5+"
+  },
+  {
+    "cluster": "afdc19017613656a8266e940030aeb8202d04d8becfa5b6ef995efd672ca2474",
+    "db": "4d260b513aaa11e98763f40f24344a08",
+    "id": 351,
+    "prompt_sha": "db82fb97d62474569f2e93b1638e628fdcb248599b6e8a06cd03d2a1942382db",
+    "seed": 5021061,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "00995cef1c9683fae122ffd3aa62bdccf3b39ef3f4f3227b67d53a8fcd60c8f9",
+    "db": "f2254a94453d11e98098f40f24344a08",
+    "id": 3119,
+    "prompt_sha": "5ad2eeaf8805b8f33c4f1a277cc8ce9b7c932f47473a3607ca91d88dc77bc2ef",
+    "seed": 2833668020,
+    "stratum": "3-4"
+  }
+]

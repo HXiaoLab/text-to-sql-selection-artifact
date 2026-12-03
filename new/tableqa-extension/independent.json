@@ -1,0 +1,20 @@
+{
+  "bills_and_deliveries": 3840,
+  "eos_terminated": 499,
+  "generated_tokens": 206119,
+  "input_tokens_once_per_question": 33678,
+  "max_length_draws": 781,
+  "positive/lexical/native/freq": 1,
+  "positive/lexical/native/source": 0,
+  "positive/lexical/strict_attempt/freq": 2,
+  "positive/lexical/strict_attempt/source": 0,
+  "positive/lexical/strict_free_blanks/freq": 2,
+  "positive/lexical/strict_free_blanks/source": 0,
+  "positive/literal/native/freq": 0,
+  "positive/literal/native/source": 0,
+  "positive/literal/strict_attempt/freq": 1,
+  "positive/literal/strict_attempt/source": 0,
+  "positive/literal/strict_free_blanks/freq": 1,
+  "positive/literal/strict_free_blanks/source": 0,
+  "sum_elapsed_ms": 2064037.634200005
+}

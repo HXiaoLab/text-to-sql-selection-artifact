@@ -1,0 +1,25 @@
+{
+    "device":  "NVIDIA GeForce RTX 5080 Laptop GPU, 15065 MiB, 5 %",
+    "cuda":  [
+                 "1796183222.14 python-start",
+                 "1796183222.142 driver-dll-loaded",
+                 "1796183222.143 enter-cuInit",
+                 "1796183222.164 exit-cuInit-0",
+                 "1796183222.164 enter-cuDeviceGetCount",
+                 "1796183222.164 exit-cuDeviceGetCount-0",
+                 "1796183222.164 enter-cuDevicePrimaryCtxRetain",
+                 "1796183222.229 exit-cuDevicePrimaryCtxRetain-0",
+                 "1796183222.229 context-count-1",
+                 "1796183222.229 current-0",
+                 "1796183222.23 allocate-0",
+                 "1796183222.23 fill-0",
+                 "1796183222.23 sync-0",
+                 "1796183222.248 complete"
+             ],
+    "issued":  "2026-12-02T03:30:45.2598213Z",
+    "verified_file_pairs":  5,
+    "verified_at":  "2026-12-02T03:47:02.2759357Z",
+    "new_boot":  "2026-12-02T03:39:42.5000000Z",
+    "restart_count":  1,
+    "previous_boot":  "2026-11-25T04:09:38.5000000Z"
+}

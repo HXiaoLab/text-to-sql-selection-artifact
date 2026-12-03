@@ -1,0 +1,26 @@
+[
+  {
+    "cluster": "747838346032232672204e75e4271319f42a10e049c2474ac7e830eadcefbbba",
+    "db": "ef07fbb8453d11e98ff9f40f24344a08",
+    "id": 3894,
+    "prompt_sha": "cf53a9f1138dc66b2dd6ed201d2d2c67df7572cc9df17b17f34ea84ca401063d",
+    "seed": 3756466256,
+    "stratum": "1-2"
+  },
+  {
+    "cluster": "40f7a73899e27682567afb37ecd06209f200a936b127fe2377fffd6d7f81fa74",
+    "db": "ed305a38453d11e988fcf40f24344a08",
+    "id": 3515,
+    "prompt_sha": "341382069558abc8ad519c06504677e7ebc230e09b01eaa4d4bcc55e1a9266e2",
+    "seed": 2522474993,
+    "stratum": "3-4"
+  },
+  {
+    "cluster": "71f422d5ec1e114ce531bf58ecd8387183479e5cadd2f5a981251b23396431b3",
+    "db": "e0ae4abd333a11e9be3d542696d6e445",
+    "id": 1024,
+    "prompt_sha": "6ad8cb57bb8d0ae02385be5ee7e4ef1da354e2416faf7b3b31ec35e86bf190d1",
+    "seed": 649529100,
+    "stratum": "5+"
+  }
+]
