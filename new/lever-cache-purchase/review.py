@@ -107,6 +107,16 @@ if __name__ == "__main__":
     if {k: round(v, 3) for k, v in ties.items()} != {"exact_text": 0.832, "selective_purchase": 0.723}:
         raise ValueError("Uniform SQL price sensitivities differ")
     (output / "per_sql_sensitivity_ms.json").write_text(json.dumps(ties, indent=2) + "\n")
+    from latency_decomposition import summarize as timing_by_paid_scores
+    groups = timing_by_paid_scores(here / "records.zip")
+    assert set(groups) == {"same", "fewer"}
+    assert groups["fewer"]["fewer_scores"] == 48
+    (output / "latency-by-paid-scores.json").write_text(json.dumps(groups, indent=2) + "\n")
+    n_questions = sum(group["questions"] for group in groups.values())
+    price_lines = {arm: {"ms_per_request_at_local_cost": data["scale100_ms"] / n_questions,
+                         "paid_SQL_runs_per_request": data["X_exec"] / n_questions}
+                   for arm, data in arms.items() if arm in ("U", "S", "R")}
+    (output / "local-price-lines.json").write_text(json.dumps(price_lines, indent=2) + "\n")
     distribution = post_hoc_distribution(here / "records.zip")
     compare(arms["S"]["delta_U"][0], distribution["mean_S_minus_U_ms"], "post_hoc.mean")
     (output / "post_hoc_s_minus_u.json").write_text(json.dumps(distribution, indent=2) + "\n")

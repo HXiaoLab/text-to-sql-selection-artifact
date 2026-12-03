@@ -1,0 +1,68 @@
+{
+  "affected_rows": 1,
+  "after": {
+    "fk_check_rows": 0,
+    "null_employee_ids": 1,
+    "quick_check": [
+      "ok"
+    ],
+    "results": {
+      "G": {
+        "arity": 1,
+        "bag": "639bc0a2024dd8e7c48b8f78c1469829a3114100a8c7c18ad405e35e03f1533c",
+        "compatible_bag": "639bc0a2024dd8e7c48b8f78c1469829a3114100a8c7c18ad405e35e03f1533c",
+        "compatible_ord": "99cfb219d2882be5d6a89754d0e9e321ff851a2f8e44230f628bcb7fab5e71a7",
+        "ord": "99cfb219d2882be5d6a89754d0e9e321ff851a2f8e44230f628bcb7fab5e71a7",
+        "rows": 5,
+        "status": "ok"
+      },
+      "R": {
+        "arity": 1,
+        "bag": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9",
+        "compatible_bag": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9",
+        "compatible_ord": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9",
+        "ord": "1788f993b4772e3516f5409992386cee14668f98ca23773646f1670a8ffaf8d9",
+        "rows": 0,
+        "status": "ok"
+      }
+    },
+    "tables": {
+      "employee": 10,
+      "evaluation": 7
+    }
+  },
+  "before": {
+    "fk_check_rows": 0,
+    "null_employee_ids": 0,
+    "quick_check": [
+      "ok"
+    ],
+    "results": {
+      "G": {
+        "arity": 1,
+        "bag": "639bc0a2024dd8e7c48b8f78c1469829a3114100a8c7c18ad405e35e03f1533c",
+        "compatible_bag": "639bc0a2024dd8e7c48b8f78c1469829a3114100a8c7c18ad405e35e03f1533c",
+        "compatible_ord": "99cfb219d2882be5d6a89754d0e9e321ff851a2f8e44230f628bcb7fab5e71a7",
+        "ord": "99cfb219d2882be5d6a89754d0e9e321ff851a2f8e44230f628bcb7fab5e71a7",
+        "rows": 5,
+        "status": "ok"
+      },
+      "R": {
+        "arity": 1,
+        "bag": "639bc0a2024dd8e7c48b8f78c1469829a3114100a8c7c18ad405e35e03f1533c",
+        "compatible_bag": "639bc0a2024dd8e7c48b8f78c1469829a3114100a8c7c18ad405e35e03f1533c",
+        "compatible_ord": "99cfb219d2882be5d6a89754d0e9e321ff851a2f8e44230f628bcb7fab5e71a7",
+        "ord": "99cfb219d2882be5d6a89754d0e9e321ff851a2f8e44230f628bcb7fab5e71a7",
+        "rows": 5,
+        "status": "ok"
+      }
+    },
+    "tables": {
+      "employee": 10,
+      "evaluation": 6
+    }
+  },
+  "foreign_keys_enabled": true,
+  "id": 282,
+  "schema": "CREATE TABLE \"evaluation\" (\n\"Employee_ID\" text,\n\"Year_awarded\" text,\n\"Bonus\" real,\nPRIMARY KEY (\"Employee_ID\",\"Year_awarded\"),\nFOREIGN KEY (`Employee_ID`) REFERENCES `employee`(`Employee_ID`)\n)"
+}

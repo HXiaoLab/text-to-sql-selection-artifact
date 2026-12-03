@@ -2,6 +2,14 @@
 
 The offline experiment starts at four recorded interfaces. Each has the original sampling positions, the equality information actually visible at service time, and the possible result or score returned on payment. All 99,558 paired decision bills are check targets. An additional source-based route opens the database or model again. SQL deadlines, relative row order without an ordering requirement, floating-point kernels and generation can vary between installations. Each comparison below reports or rejects the discrepancy at the level where it arises.
 
+
+## Scheduling data and software
+
+The complete numerical inputs for the scheduling analyses are already inside the reviewer ZIP. The [Section 5 guide](new/section5/README.md) maps each table to its raw execution or verifier ledger, the training folds, the two score-prior fits and the generated outputs. Use `python3 run.py --section5-only --output schedule-results` to run this part independently. No new candidate generation or verifier inference is needed.
+
+
+The [snapshot and engine audit](new/snapshot-audit/README.md) records identities, complete-result fingerprints and execution outcomes. Its offline check reads only the redistributable records. For SQL execution from the original strings, the module explains how to obtain the original upstream archive and database files.
+
 ## Original sources and use terms
 
 | Provider | Exact material | Access and distribution |

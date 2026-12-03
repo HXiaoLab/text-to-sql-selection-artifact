@@ -23,7 +23,9 @@ def verify(folder, manifest):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', required=True, type=Path, help='empty output directory')
-    parser.add_argument('--upstream-candidates-only', '--public-sources-only', action='store_true',
+    subset = parser.add_mutually_exclusive_group()
+    subset.add_argument('--section5-only', action='store_true', help='rebuild the contract-order, singleton-first and adaptive-score comparisons')
+    subset.add_argument('--upstream-candidates-only', '--public-sources-only', action='store_true',
                         help='historical policy replay restricted to publisher-released candidate strings')
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
@@ -37,6 +39,12 @@ def main():
     verify(observed, observed / 'SHA256SUMS')
     verify(HERE, HERE / 'TAPE_SHA256SUMS')
     started = monotonic()
+    if args.section5_only:
+        folder = HERE / 'new' / 'section5'
+        if not (folder / 'review.py').is_file():
+            parser.error('the historical-only archive does not include the scheduling analysis')
+        subprocess.run([sys.executable, str(folder / 'review.py'), '--output', str(args.output.resolve())], check=True)
+        return
     print('Replaying observed pools and comparing every operation bill ...', flush=True)
     result = replay.run(observed, upstream_only=args.upstream_candidates_only)
     (args.output/'replayed-bills.json').write_text(json.dumps(result,indent=2,sort_keys=True)+'\n')
@@ -47,7 +55,7 @@ def main():
     print('Recomputing reported statistics, full-cache score minima and service clocks ...', flush=True)
     with (args.output/'summary.json').open('w') as f:
         subprocess.run([sys.executable, str(observed/'reproduce.py')],stdout=f,check=True)
-    for name in ['lever-cuda', 'gradesql', 'gradesql-7b', 'lever-5080', 'spider2-extension', 'tableqa-extension', 'third-vote', 'bird-purchase-order', 'bird-position', 'lever-cache-purchase', 'bird-vote-transfer', 'dpc-cross-generator']:
+    for name in ['lever-cuda', 'gradesql', 'gradesql-7b', 'lever-5080', 'spider2-extension', 'tableqa-extension', 'third-vote', 'bird-purchase-order', 'bird-position', 'lever-cache-purchase', 'bird-vote-transfer', 'dpc-cross-generator', 'section5', 'snapshot-audit']:
         folder = HERE/'new'/name
         if folder.exists():
             destination = args.output/name

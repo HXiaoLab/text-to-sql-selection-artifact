@@ -33,7 +33,7 @@ def main():
             raise ValueError(f'Invalid measurement entry {name}')
         files['measurements/'+name] = path
     files['measurements/SHA256SUMS'] = manifest
-    for name in ([] if args.historical_only else ['lever-cuda', 'gradesql', 'gradesql-7b', 'lever-5080', 'spider2-extension', 'tableqa-extension', 'third-vote', 'bird-purchase-order', 'bird-position', 'lever-cache-purchase', 'bird-vote-transfer', 'dpc-cross-generator']):
+    for name in ([] if args.historical_only else ['lever-cuda', 'gradesql', 'gradesql-7b', 'lever-5080', 'spider2-extension', 'tableqa-extension', 'third-vote', 'bird-purchase-order', 'bird-position', 'lever-cache-purchase', 'bird-vote-transfer', 'dpc-cross-generator', 'section5', 'snapshot-audit']):
         folder = HERE/'new'/name
         if not folder.is_dir() and not args.require_new:
             continue

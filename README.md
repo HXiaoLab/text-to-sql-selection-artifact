@@ -1,8 +1,18 @@
-# The Cost of Preserving Query Results or Exact SQL in Text-to-SQL Selection
+# The Cost of Certifying Results and Exact SQL in Text-to-SQL Selection
 
 The two services return an existing SQL candidate from the same ordered pool. G must reproduce the exhaustive selector's rows on the same database snapshot and execution context, under the study's rules for width, column position, values, multiplicity and row order. Column labels can change. R must return the selector's exact SQL under its delivery interface. The archive contains the decisions, operation bills, service clocks and source reconstruction recipes.
 
 The author's software uses the MIT License. Original documentation and independent measurements use CC BY 4.0. The license notice identifies the separate terms for upstream material, including LEVER verification data. [License and scope](LICENSE.md)
+
+## Reproduce the scheduling results in Section 5
+
+From the repository or its reviewer ZIP, run the following command with Python 3.11+ and NumPy. The output directory must be new or empty.
+
+```sh
+python3 run.py --section5-only --output schedule-results
+```
+
+The command prices 14 voting orders and six LEVER score orders on held-out databases, replays BIRD's singleton-first rule on the original scores, fits independent and matched-marginal joint score distributions, and runs the fixed and adaptive planners. Open `schedule-results/table6.csv`, `table7.csv` and `bird-singleton.csv` for purchase counts. Per-question bills, score paths, training folds, independent checks and archived planning clocks are in their named subdirectories. [Section 5 reproduction guide](new/section5/README.md)
 
 ## Run the archived experiments
 
@@ -27,6 +37,7 @@ The output directory must be empty or new. The entry point checks the SHA-256 ma
 
 | Module | What is independently checked |
 |---|---|
+| [Snapshot and engine checks](new/snapshot-audit/README.md) | Independently verifies the 12 original LEVER pairs with different delivered SQL on the same snapshot, their alternate-instance traces, engine outcomes, two dated WTA rosters and a targeted one-row witness. The module also includes commands for rerunning the original strings on publisher images. |
 | [LEVER on the 3070](new/lever-cuda/README.md) | The fresh 79-question two-arm clock and an overlapping 20-question same-device acquisition check. |
 | [GradeSQL on TACO-US](new/gradesql/README.md) | The historical 1.5B generator / 7B verifier pilot on 58 usable questions. Checks the two pools with competing successful texts, cap and extraction counts, stopping decisions, and scan sensitivity. |
 | [GradeSQL on OmniSQL-7B](new/gradesql-7b/REPRODUCE.md) | From the artifact root, run `python3 new/gradesql-7b/review.py --output grade7b-results`. It checks both panels’ estimates, guarded delivery and exact-pool overlap from eight published OmniSQL-7B slots per request. |

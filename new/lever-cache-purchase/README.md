@@ -39,3 +39,8 @@ python3 short_previews.py /path/to/lever_verification_data.zip
 ```
 
 The [acquisition code](run.py) and [numeric records](records.zip) correspond to revision `0c53bf31a860378373731b83a611e2d89ba31053`. The fresh-clock instructions use the relative path to the adjacent companion in this ZIP. Rebuild procedures retrieve original candidates, source databases and weights from their publishers. The distributed input coordinates give hashes, eligibility bits and counts. No raw SQL, question content, model files or SQLite images from this experiment are included.
+
+
+The full artifact review also writes `latency-by-paid-scores.json`. To inspect that decomposition directly, run `python3 new/lever-cache-purchase/latency_decomposition.py new/lever-cache-purchase/records.zip` from the artifact root. It averages the two physical runs within each question before summing differences in milliseconds (capped policy minus full fetching). The grouping uses actual verifier-call counts on the two paths. No cost model is fitted.
+
+The output `local-price-lines.json` gives the original intercept and SQL-execution slope for each pricing line; `per_sql_sensitivity_ms.json` gives both crossings in milliseconds per extra SQL execution.

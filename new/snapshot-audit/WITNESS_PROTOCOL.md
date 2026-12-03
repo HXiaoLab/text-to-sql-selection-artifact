@@ -1,0 +1,3 @@
+# One-row follow-up on LEVER row 282
+
+Registered after seeing the frozen 12 pairs, the external-suite results and the DuckDB type error. The existence check is deliberately targeted to the two anti-joins of row 282 and carries no frequency interpretation. In a disposable in-memory copy of the verified source image, enable SQLite foreign keys. Append one evaluation with an unknown employee ID (NULL), taking the year and bonus from the original evaluation with smallest rowid. Compare both unmodified deliveries before and after the insert. Report table, NULL, and result counts, ordered and bag fingerprints, declared constraints, quick check and foreign-key checks on both images. No other modification or follow-up search.
