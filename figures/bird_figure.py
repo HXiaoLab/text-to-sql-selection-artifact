@@ -50,12 +50,12 @@ def bird_histograms():
 def bird_chart(directory):
     histograms, arrivals = bird_histograms()
     fig, ax = plt.subplots(figsize=(WIDTH / 72, 1.68))
-    fig.subplots_adjust(left=.085, right=.985, top=.82, bottom=.205)
+    fig.subplots_adjust(left=.145, right=.985, top=.83, bottom=.205)
     positions = range(-1, 8)
     # The fill pattern and left-to-right order distinguish the two series in print.
     series = [
-        ("materialized", "Observed", -.20, PLUM, PLUM, None),
-        ("guarded", "Guarded", .20, "#fff2ec", RUST, "///"),
+        ("materialized", "Observed", -.22, PLUM, PLUM, None),
+        ("guarded", "Guarded", .22, "#fff2ec", RUST, "///"),
     ]
     for key, name, offset, fill, stroke, hatch in series:
         counts = histograms[key]
@@ -70,13 +70,12 @@ def bird_chart(directory):
     ax.set_xticks(positions, ["−1", "0"] + [f"+{x}" for x in range(1, 8)])
     ax.set_yticks([0, 20, 40, 60])
     ax.tick_params(axis="both", length=0, pad=2.8, labelsize=7.5)
+    ax.set_ylabel("Questions", fontsize=8.0, labelpad=4)
     ax.set_xlabel("Verifier calls saved per triggered question", fontsize=8.4, labelpad=4)
     ax.grid(axis="y", color="#e2dce0", lw=.55, zorder=0)
     ax.spines[["left", "top", "right"]].set_visible(False)
     ax.spines["bottom"].set_color(GRAY)
     ax.spines["bottom"].set_linewidth(.7)
-    ax.text(0, 1.015, "Questions", fontsize=7.8, transform=ax.transAxes,
-            ha="left", va="bottom", color=GRAY)
     fig.legend(loc="upper center", ncol=2, frameon=False, columnspacing=1.0,
                handlelength=1.1, handletextpad=.4, fontsize=7.7, borderaxespad=.15)
     save(fig, directory, "bird-score-order", "Verifier calls saved on triggered BIRD questions")

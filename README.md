@@ -12,7 +12,7 @@ From the repository or its reviewer ZIP, run the following command with Python 3
 python3 run.py --section5-only --output schedule-results
 ```
 
-The command prices 14 voting orders and six LEVER score orders on held-out databases, replays BIRD's singleton-first rule on the original scores, fits independent and matched-marginal joint score distributions, and runs the fixed and adaptive planners. Open `schedule-results/table6.csv`, `table7.csv` and `bird-singleton.csv` for purchase counts. Per-question bills, score paths, training folds, independent checks and archived planning clocks are in their named subdirectories. [Section 5 reproduction guide](new/section5/README.md)
+The command prices 14 voting orders and six LEVER score orders on held-out databases, replays BIRD's singleton-first rule on the original scores, fits independent and matched-marginal joint score distributions, and runs the fixed and adaptive planners. In `schedule-results/`, `table6.csv` compares shared and separate orders, `bird-singleton.csv` reports the savings from scoring the singleton first, and `table7.csv` compares fixed and adaptive choices. Per-question bills, score paths, training folds, independent checks and archived planning clocks are in their named subdirectories. [Section 5 reproduction guide](new/section5/README.md)
 
 ## Run the archived experiments
 
