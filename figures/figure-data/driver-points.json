@@ -1,0 +1,43 @@
+{
+  "source": "OmniSQL-7B Spider test, entry 1607 (car_racing)",
+  "question": "How many drivers have points smaller than 150?",
+  "sql_predicates": [
+    "Points < 150",
+    "CAST(Points AS INTEGER) < 150"
+  ],
+  "copied_value_change": [
+    "146",
+    "99"
+  ],
+  "observations": {
+    "id": 1607,
+    "db": "car_racing",
+    "weights": [
+      2,
+      6
+    ],
+    "original": {
+      "raw_scalar_values": [
+        4,
+        4
+      ],
+      "native_winner": 0
+    },
+    "memory_copy": {
+      "raw_scalar_values": [
+        3,
+        4
+      ],
+      "native_winner": 1
+    },
+    "prefix_sql": 1,
+    "foreign_key_violations": [
+      0,
+      0
+    ],
+    "integrity": [
+      "ok",
+      "ok"
+    ]
+  }
+}

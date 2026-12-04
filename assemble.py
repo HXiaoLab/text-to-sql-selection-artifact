@@ -7,6 +7,24 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 HERE = Path(__file__).resolve().parent
 
 
+def verified_members(folder):
+    """Return only the relative files approved in this module's manifest."""
+    members = {}
+    for line in (folder / 'SHA256SUMS').read_text().splitlines():
+        digest, name = line.split('  ', 1)
+        relative = Path(name)
+        path = folder / relative
+        if relative.is_absolute() or any(part.startswith('.') for part in relative.parts):
+            raise ValueError(f'Invalid member {name}')
+        if path.is_symlink() or not path.resolve().is_relative_to(folder.resolve()):
+            raise ValueError(f'External input {name}')
+        if name in members or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+            raise ValueError(f'Invalid checksum entry {name}')
+        members[name] = path
+    members['SHA256SUMS'] = folder / 'SHA256SUMS'
+    return members
+
+
 def main():
     p = ArgumentParser(description=__doc__)
     p.add_argument('archive', type=Path)
@@ -16,7 +34,7 @@ def main():
     if args.require_new and args.historical_only:
         p.error('--require-new and --historical-only are incompatible')
     measures = HERE/'measurements'
-    if not measures.exists():
+    if not (measures/'SHA256SUMS').is_file():
         measures = HERE.parent/'preprint'/'anc'
     manifest = measures/'SHA256SUMS'
     files = {k:HERE/k for k in ['README.md','LICENSE.md','SOURCE_GUIDE.md','TAPE_SHA256SUMS','assemble.py','run.py','replay.py']}
@@ -39,34 +57,28 @@ def main():
             continue
         # New studies control exactly which public files enter the archive.
         # SHA256SUMS must include every importable dependency and review.py.
-        checksum = folder/'SHA256SUMS'
-        entries = {}
-        for line in checksum.read_text().splitlines():
-            expected, member = line.split('  ',1)
-            rel = Path(member)
-            if rel.is_absolute() or any(part.startswith('.') for part in rel.parts):
-                raise ValueError(f'Invalid path {member}')
-            path = folder/rel
-            if path.is_symlink() or not path.resolve().is_relative_to(folder.resolve()):
-                raise ValueError(f'External input {path}')
-            if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
-                raise ValueError(f'Checksum failure in {name}/{member}')
-            entries[member]=path
+        entries = verified_members(folder)
         if 'review.py' not in entries:
             raise ValueError(f'Missing review.py in {name}')
-        entries['SHA256SUMS']=checksum
         files.update({f'new/{name}/{member}':path for member,path in entries.items()})
     if not args.historical_only:
+        for module in ['measurements/bird', 'measurements/systems', 'measurements/appendices', 'figures']:
+            folder = HERE / module
+            if not (folder / 'SHA256SUMS').exists() and not args.require_new:
+                continue
+            members = verified_members(folder)
+            entry = 'rebuild.py' if module == 'figures' else 'review.py'
+            if entry not in members:
+                raise ValueError(f'Missing {module}/{entry}')
+            files.update({f'{module}/{name}': path for name, path in members.items()})
         proof = HERE / 'math'
         if not proof.is_dir():
             proof = HERE.parent / 'math'
         for name in ['SOURCE_ORDER.md', 'check_source_order.py']:
             files['math/' + name] = proof / name
-        figure_source = HERE / 'figures' / 'clock_figure.py'
-        if not figure_source.exists():
-            figure_source = HERE.parent / 'pvldb' / 'clock_figure.py'
-        files['figures/clock_figure.py'] = figure_source
-        files['figures/bird_figure.py'] = HERE / 'figures' / 'bird_figure.py'
+        if 'figures/bird_figure.py' not in files:
+            files['figures/bird_figure.py'] = HERE / 'figures' / 'bird_figure.py'
+            files['figures/clock_figure.py'] = HERE / 'figures' / 'clock_figure.py'
     payload = {name:path.read_bytes() for name,path in files.items()}
     payload['SHA256SUMS'] = ''.join(f'{hashlib.sha256(blob).hexdigest()}  {name}\n' for name,blob in sorted(payload.items())).encode()
     args.archive.parent.mkdir(parents=True,exist_ok=True)

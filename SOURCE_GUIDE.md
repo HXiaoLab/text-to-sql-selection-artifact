@@ -1,5 +1,8 @@
 # Data access and independent reconstruction
 
+The current paper's [evidence map](README.md#where-to-find-a-result) gives its table and figure numbers. The [native BIRD and pairwise guide](measurements/bird/README.md), [systems guide](measurements/systems/README.md) and [appendix guide](measurements/appendices/README.md) describe the inputs for the latest comparisons and distinguish recorded decisions or timestamps from recomputed statistics.
+
+
 The offline experiment starts at four recorded interfaces. Each has the original sampling positions, the equality information actually visible at service time, and the possible result or score returned on payment. All 99,558 paired decision bills are check targets. An additional source-based route opens the database or model again. SQL deadlines, relative row order without an ordering requirement, floating-point kernels and generation can vary between installations. Each comparison below reports or rejects the discrepancy at the level where it arises.
 
 

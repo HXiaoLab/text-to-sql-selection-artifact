@@ -1,28 +1,41 @@
-# The Cost of Certifying Results and Exact SQL in Text-to-SQL Selection
+# Cost-Aware Certification of Query Results and Exact SQL in LLM-Based Text-to-SQL
 
 The two services return an existing SQL candidate from the same ordered pool. G must reproduce the exhaustive selector's rows on the same database snapshot and execution context, under the study's rules for width, column position, values, multiplicity and row order. Column labels can change. R must return the selector's exact SQL under its delivery interface. The archive contains the decisions, operation bills, service clocks and source reconstruction recipes.
 
 The author's software uses the MIT License. Original documentation and independent measurements use CC BY 4.0. The license notice identifies the separate terms for upstream material, including LEVER verification data. [License and scope](LICENSE.md)
 
-## Reproduce the scheduling results in Section 5
+## Start here
 
-From the repository or its reviewer ZIP, run the following command with Python 3.11+ and NumPy. The output directory must be new or empty.
-
-```sh
-python3 run.py --section5-only --output schedule-results
-```
-
-The command prices 14 voting orders and six LEVER score orders on held-out databases, replays BIRD's singleton-first rule on the original scores, fits independent and matched-marginal joint score distributions, and runs the fixed and adaptive planners. In `schedule-results/`, `table6.csv` compares shared and separate orders, `bird-singleton.csv` reports the savings from scoring the singleton first, and `table7.csv` compares fixed and adaptive choices. Per-question bills, score paths, training folds, independent checks and archived planning clocks are in their named subdirectories. [Section 5 reproduction guide](new/section5/README.md)
-
-## Run the archived experiments
-
-Run the command below from the directory containing this README and `run.py`. Use Python 3.11 or newer with assertions enabled and NumPy for the combined review. For a fresh environment, install NumPy with `python3 -m pip install numpy` before going offline. The four historical tapes and their statistical analyses also run on Python 3.10 with its standard library. They require neither a database server nor a network connection. Each follow-up has independent source acquisition instructions and an offline review entry under `new/`.
+Download the [reviewer ZIP](https://github.com/HXiaoLab/text-to-sql-selection-artifact/raw/refs/heads/main/reviewer-artifact.zip) and extract it, or clone this repository. From the directory containing `run.py`, use Python 3.11+ with NumPy. Each command takes a new or empty output directory.
 
 ```sh
 python3 run.py --output results
 ```
 
-The output directory must be empty or new. The entry point checks the SHA-256 manifests, runs each stopping policy on its original ordered slots, compares 99,558 paired billing records against the archived observations, reconstructs the statistical summaries and runs the included follow-up checkers. For each plan row, G and R face the same candidate pool, purchase keys, cache and order.
+To review the current measurement panels separately, run:
+
+```sh
+python3 run.py --measurement-panels-only --output panel-results
+```
+
+Both commands run offline once Python and NumPy are available. They replay the recorded evidence. Timing analyses reconstruct the published measurements, including their denominators and uncertainty. New database executions, model judgments and WAN measurements require their original inputs and serving conditions.
+
+## Where to find a result
+
+| Paper | Check | Evidence and entry point |
+|---|---|---|
+| Table 1; Sections 2–3 | Sampling frames, overlap, and the four published selectors | The historical replay and the follow-up modules below cover Vote-Full and Score-Full. The same 132 Sys-BIRD questions serve the engine and judge comparisons. |
+| Table 2; Section 3.4; Table A1 | 7B pairwise judge, 132 BIRD pools, 1,129 unordered pairs | [BIRD replay](measurements/bird/README.md). Source-order knockout and Copeland require 118 and 221 additional calls for exact text. Cross-group-first Copeland requires 312 additional calls (781 ms per question across all 132). The clock sums measured singleton calls and excludes queueing. |
+| Table 3; Section 4; Table A2 | First-then-frequency on 12 panels; shared versus separate orders | [Voting replay](measurements/systems/README.md) and [held-out scheduling](new/section5/README.md). `python3 run.py --scheduling-only --output schedule-results` rebuilds the latter. Its older filenames `table6.csv` and `table7.csv` are retained for existing scripts. |
+| Figures 3–4; Table 4; Tables A3–A4 | GPU batching, engine costs and WAN concurrency | [Spider system measurements](measurements/systems/README.md) and [native BIRD data](measurements/bird/README.md). The native BIRD scorer and both engines shared the RTX 3070 workstation. The WAN verifier used M3 Pro MPS. |
+| Figure 5; Section 6 | Live five-draw generation, cached throughput and approximate stopping | [System measurements](measurements/systems/README.md). The 799 ms live generation clock is on Spider. The 781 ms judge premium in Table A1 is a separate BIRD replay. |
+| Table 5; Appendices A–C | Deployment choices, substituted SQL, LEVER feedback and probe controls, result shape | [Snapshot audit](new/snapshot-audit/README.md), [appendix checks](measurements/appendices/README.md) and [external voting](measurements/README.md). |
+
+In the native BIRD comparison, moving from the two-read cap to full fetching cost approximately 105 ms in extra acquisition per score saved on PostgreSQL and 22 ms on DuckDB. The reference verifier cost was about 39 ms per score in the zero-read arm. Both database-cluster intervals for full-minus-capped latency include zero.
+
+## Run the archived experiments
+
+For the full command above, keep Python assertions enabled. Install NumPy with `python3 -m pip install numpy` before going offline. The entry point checks the SHA-256 manifests, runs each stopping policy on its original ordered slots, compares 99,558 paired billing records against the archived observations, reconstructs the statistical summaries and runs the included follow-up checkers. For each plan row, G and R face the same candidate pool, purchase keys, cache and order.
 
 | Historical selector | Pools and comparisons | Expected result |
 |---|---|---|
@@ -31,7 +44,7 @@ The output directory must be empty or new. The entry point checks the SHA-256 ma
 | LEVER individual scoring | 1,032 questions, 19,358 slots and 6,192 paired plan rows | Shared inputs in prior order cost 2,176 and 2,786 scores. Building the independent complete-result cache required 15,941 distinct database/text executions. |
 | External voting | 4,136 panel requests and 50,400 paired plan rows | Strict positive-width eight-draw TableQA with free blank rejection and cold frequency order costs 45/46 by literal or 42/42 by lexical class. The 32 resampled requests reuse questions from the 4,080 public-submission requests. |
 
-`replayed-bills.json` gives exact verification coverage and the cold-cache certificate checks. `summary.json` includes every reported historical count contrast, clustered intervals, clock distributions and the nine deployment comparisons computed by the standalone numerical analysis. To reproduce the lower panel of manuscript Table 2, filter `measurements/vote.csv.gz` to `size=7, cache=cold, plan=freq` and count questions by `earlier` (0, 1, or at least 2) and `r_x - g_x` (0, 1, or 2 extra executions). The Flash and LEVER files contain 36 and 100 service observations including their exhaustive references, respectively. The external series contains 248,160 measurements, including same-order noise controls. A timing interval describes the archived hardware and observations. Remeasuring those services yields new durations.
+`replayed-bills.json` gives exact verification coverage and the cold-cache certificate checks. `summary.json` includes every reported historical count contrast, clustered intervals, clock distributions and the nine deployment comparisons computed by the standalone numerical analysis. For the historical breakdown by the number of earlier unresolved texts, filter `measurements/vote.csv.gz` to `size=7, cache=cold, plan=freq` and count questions by `earlier` (0, 1, or at least 2) and `r_x - g_x` (0, 1, or 2 extra executions). The Flash and LEVER files contain 36 and 100 service observations including their exhaustive references, respectively. The external series contains 248,160 measurements, including same-order noise controls. A timing interval describes the archived hardware and observations. Remeasuring those services yields new durations.
 
 ## Follow-up panels
 
@@ -53,16 +66,13 @@ The output directory must be empty or new. The entry point checks the SHA-256 ma
 
 The [source-order proposition and proof](math/SOURCE_ORDER.md) characterize how many verifier calls the result contract can save over the text contract when both purchase order and tie priority follow source order. The combined review checks the sharp bounds against 14,007 small partition/score-vector pairs and reconstructs the four rows of the paper’s table on 120 previously scored requests. The resulting counts are in `source-order.json`.
 
-## Rebuild the empirical figures
-
-With Matplotlib 3.10.1, run the following from the artifact root. Figure 4 reads the sealed BIRD ledger directly. It checks all 1,534 arrival IDs and the signed call difference for every triggered arrival before drawing both histograms. Figure 5 reads the 5080 report produced by the main review. It subtracts the two-run mean for result delivery from the two-run mean for exact-text delivery within each question. Both marked quantiles use linear interpolation across all 100 differences.
+## Rebuild the figures
 
 ```sh
-python3 figures/bird_figure.py --output results/figures
-python3 figures/clock_figure.py results/lever-5080/report.json results/figures/lever-clock.pdf
+python3 figures/rebuild.py --output results/figures
 ```
 
-The first command writes `bird-score-order.pdf` and `bird-score-order.svg`. The numerical replay requires only Python and NumPy.
+The figure entry point needs Matplotlib (the reference build used 3.10.1) and the `rsvg-convert` executable from librsvg for the two editable diagrams. It produces the five main figures and three appendix figures. Figure 1 uses the recorded driver-count example. Figure 2 and Figure A1 are rendered from their included diagrams.net sources. Figures 3–5 read the plotted measurements under `figures/figure-data/`, and Figure A3 reads the BIRD purchase-order ledger. The measurement commands above provide the underlying numerical checks. The [reference PDF digests](figures/expected-pdfs.sha256) identify the eight figures in the paper. Rendering-library versions can change PDF bytes.
 
 ## Historical panels with upstream candidate strings
 

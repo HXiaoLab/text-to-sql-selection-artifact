@@ -1,0 +1,340 @@
+{
+  "provenance": {
+    "batch": "Sys-Spider, prepaid rows and exact text, two recorded passes per width.",
+    "bound": "Within-question GPU batches, database-cluster intervals for the added cost per executed SQL.",
+    "engines": "Spider base tables and revision views, acquisition cost per execution and verifier cost per score. Native BIRD uses the separate co-located price CSV.",
+    "wan": "Sys-Spider, original paired services including verifier queueing. A nonempty SQL bundle incurs one RPC.",
+    "generation": "Sys-Spider live five-draw requests. The generation clock and the total use the same 100 questions.",
+    "load": "Archived candidate pools, eight clients sharing a verifier.",
+    "approx": "Spider and BIRD, result contract, calibrated approximate rules and their exact reference."
+  },
+  "batch": [
+    {
+      "batch": 1.0,
+      "policy": "PG",
+      "mean_latency_ms": 80.4565605,
+      "terminal_overshoot_per_100": 0.0
+    },
+    {
+      "batch": 1.0,
+      "policy": "PR",
+      "mean_latency_ms": 100.6216025,
+      "terminal_overshoot_per_100": 0.0
+    },
+    {
+      "batch": 2.0,
+      "policy": "PG",
+      "mean_latency_ms": 60.6693725,
+      "terminal_overshoot_per_100": 65.0
+    },
+    {
+      "batch": 2.0,
+      "policy": "PR",
+      "mean_latency_ms": 73.9251315,
+      "terminal_overshoot_per_100": 73.0
+    },
+    {
+      "batch": 4.0,
+      "policy": "PG",
+      "mean_latency_ms": 49.0952105,
+      "terminal_overshoot_per_100": 209.0
+    },
+    {
+      "batch": 4.0,
+      "policy": "PR",
+      "mean_latency_ms": 57.5709425,
+      "terminal_overshoot_per_100": 228.0
+    },
+    {
+      "batch": 8.0,
+      "policy": "PG",
+      "mean_latency_ms": 44.569706,
+      "terminal_overshoot_per_100": 433.0
+    },
+    {
+      "batch": 8.0,
+      "policy": "PR",
+      "mean_latency_ms": 53.080412,
+      "terminal_overshoot_per_100": 455.0
+    },
+    {
+      "batch": 16.0,
+      "policy": "PG",
+      "mean_latency_ms": 59.244099,
+      "terminal_overshoot_per_100": 760.0
+    },
+    {
+      "batch": 16.0,
+      "policy": "PR",
+      "mean_latency_ms": 65.320919,
+      "terminal_overshoot_per_100": 771.0
+    }
+  ],
+  "bound": [
+    {
+      "batch": 16.0,
+      "contrast": "U-S",
+      "extra_ms_per_read_at_tie": 0.11797883314543404,
+      "db_lo95": -0.131856311461768,
+      "db_hi95": 0.3985765924829216
+    },
+    {
+      "batch": 1.0,
+      "contrast": "U-S",
+      "extra_ms_per_read_at_tie": 0.7505737811791382,
+      "db_lo95": -0.026391229033735652,
+      "db_hi95": 1.8459079250844321
+    },
+    {
+      "batch": 2.0,
+      "contrast": "U-S",
+      "extra_ms_per_read_at_tie": 0.38513790960451977,
+      "db_lo95": -0.05875208079698671,
+      "db_hi95": 0.9248211775844746
+    },
+    {
+      "batch": 4.0,
+      "contrast": "U-S",
+      "extra_ms_per_read_at_tie": 0.22827669300225734,
+      "db_lo95": -0.09765979293357366,
+      "db_hi95": 0.5676149163557427
+    },
+    {
+      "batch": 8.0,
+      "contrast": "U-S",
+      "extra_ms_per_read_at_tie": 0.18885233934611054,
+      "db_lo95": -0.0752911670334514,
+      "db_hi95": 0.4800264786194559
+    }
+  ],
+  "engines": [
+    {
+      "environment": "SQLite local, RTX 3070",
+      "workload": "archived preview, 100 questions / 19 databases",
+      "cx_ms_per_sql": 0.17856255617977526,
+      "cv_ms_per_candidate": 35.9220896,
+      "measured_batch_winner": "U"
+    },
+    {
+      "environment": "duck",
+      "workload": "revision scale 1",
+      "cx_ms_per_sql": 1.3833835602006688,
+      "cv_ms_per_candidate": 59.356237802,
+      "measured_batch_winner": "S"
+    },
+    {
+      "environment": "duck",
+      "workload": "revision scale 10",
+      "cx_ms_per_sql": 2.647830943089431,
+      "cv_ms_per_candidate": 56.63783161788618,
+      "measured_batch_winner": "U"
+    },
+    {
+      "environment": "duck",
+      "workload": "revision scale 250",
+      "cx_ms_per_sql": 9.828530338753387,
+      "cv_ms_per_candidate": 51.24339987398374,
+      "measured_batch_winner": "R"
+    },
+    {
+      "environment": "duck",
+      "workload": "revision scale 50",
+      "cx_ms_per_sql": 3.850817014905149,
+      "cv_ms_per_candidate": 55.466479353658535,
+      "measured_batch_winner": "R"
+    },
+    {
+      "environment": "pg",
+      "workload": "revision scale 1",
+      "cx_ms_per_sql": 0.461341393812709,
+      "cv_ms_per_candidate": 50.380939334000004,
+      "measured_batch_winner": "U"
+    },
+    {
+      "environment": "pg",
+      "workload": "revision scale 10",
+      "cx_ms_per_sql": 3.4734337100271,
+      "cv_ms_per_candidate": 56.49566615040651,
+      "measured_batch_winner": "R"
+    },
+    {
+      "environment": "pg",
+      "workload": "revision scale 50",
+      "cx_ms_per_sql": 16.02371303116531,
+      "cv_ms_per_candidate": 57.25300915447154,
+      "measured_batch_winner": "S"
+    }
+  ],
+  "wan": [
+    {
+      "clients": 1.0,
+      "policy": "R",
+      "latency_ms": 90.76853799199999,
+      "scorer_and_queue_ms": 87.134803012,
+      "acquisition_ms": 0.0,
+      "other_selection_ms": 3.63373498
+    },
+    {
+      "clients": 1.0,
+      "policy": "S",
+      "latency_ms": 94.83871047999999,
+      "scorer_and_queue_ms": 76.34638008600001,
+      "acquisition_ms": 14.183569086,
+      "other_selection_ms": 4.308761308
+    },
+    {
+      "clients": 1.0,
+      "policy": "SB",
+      "latency_ms": 89.314072264,
+      "scorer_and_queue_ms": 74.19136002799999,
+      "acquisition_ms": 11.123295914,
+      "other_selection_ms": 3.9994163219999996
+    },
+    {
+      "clients": 1.0,
+      "policy": "U",
+      "latency_ms": 1666.1867879059998,
+      "scorer_and_queue_ms": 93.314672926,
+      "acquisition_ms": 1566.62681005,
+      "other_selection_ms": 6.245304930000002
+    },
+    {
+      "clients": 1.0,
+      "policy": "UB",
+      "latency_ms": 189.065842256,
+      "scorer_and_queue_ms": 75.008968474,
+      "acquisition_ms": 108.91170201599999,
+      "other_selection_ms": 5.145171766000001
+    },
+    {
+      "clients": 8.0,
+      "policy": "R",
+      "latency_ms": 631.936221574,
+      "scorer_and_queue_ms": 626.056928006,
+      "acquisition_ms": 0.0,
+      "other_selection_ms": 5.879293567999995
+    },
+    {
+      "clients": 8.0,
+      "policy": "S",
+      "latency_ms": 593.1285821419999,
+      "scorer_and_queue_ms": 571.467557364,
+      "acquisition_ms": 15.314085906,
+      "other_selection_ms": 6.346938872000002
+    },
+    {
+      "clients": 8.0,
+      "policy": "SB",
+      "latency_ms": 614.784227094,
+      "scorer_and_queue_ms": 600.545255344,
+      "acquisition_ms": 7.572273918,
+      "other_selection_ms": 6.666697832000003
+    },
+    {
+      "clients": 8.0,
+      "policy": "U",
+      "latency_ms": 2931.2831877520002,
+      "scorer_and_queue_ms": 104.899567968,
+      "acquisition_ms": 2818.670149398,
+      "other_selection_ms": 7.713470385999996
+    },
+    {
+      "clients": 8.0,
+      "policy": "UB",
+      "latency_ms": 494.34194891600004,
+      "scorer_and_queue_ms": 341.025972502,
+      "acquisition_ms": 147.05226483599998,
+      "other_selection_ms": 6.263711578000002
+    }
+  ],
+  "generation": {
+    "total_ms": 827.239393,
+    "generation_ms": 799.3884059999999,
+    "verification_ms": 23.769360000000002,
+    "sql_ms": 0.371526,
+    "other_ms": 3.710100999999998
+  },
+  "load": [
+    {
+      "B": 1,
+      "G": 12.221124405406398,
+      "R": 9.507840065085349
+    },
+    {
+      "B": 2,
+      "G": 16.43260421265913,
+      "R": 13.33349777980595
+    },
+    {
+      "B": 4,
+      "G": 20.104743502124283,
+      "R": 16.998452664850824
+    },
+    {
+      "B": 8,
+      "G": 22.534540182651238,
+      "R": 18.896913641737704
+    },
+    {
+      "B": 16,
+      "G": 17.188750911347572,
+      "R": 15.206410523906614
+    }
+  ],
+  "approx": [
+    {
+      "panel": "Spider",
+      "family": "exact",
+      "n": 1032.0,
+      "gold_n": 1032.0,
+      "pct_saved": 0.0,
+      "rescue": 0.0,
+      "harm": 0.0
+    },
+    {
+      "panel": "Spider",
+      "family": "topk",
+      "n": 1032.0,
+      "gold_n": 1032.0,
+      "pct_saved": 37.82169,
+      "rescue": 11.0,
+      "harm": 19.0
+    },
+    {
+      "panel": "Spider",
+      "family": "margin",
+      "n": 1032.0,
+      "gold_n": 1032.0,
+      "pct_saved": 15.80882,
+      "rescue": 8.0,
+      "harm": 19.0
+    },
+    {
+      "panel": "BIRD",
+      "family": "exact",
+      "n": 500.0,
+      "gold_n": 499.0,
+      "pct_saved": 0.0,
+      "rescue": 0.0,
+      "harm": 0.0
+    },
+    {
+      "panel": "BIRD",
+      "family": "topk",
+      "n": 500.0,
+      "gold_n": 499.0,
+      "pct_saved": 0.0,
+      "rescue": 0.0,
+      "harm": 0.0
+    },
+    {
+      "panel": "BIRD",
+      "family": "margin",
+      "n": 500.0,
+      "gold_n": 499.0,
+      "pct_saved": 16.62562,
+      "rescue": 5.0,
+      "harm": 5.0
+    }
+  ]
+}

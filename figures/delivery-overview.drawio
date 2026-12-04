@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="delivery-overview" name="Delivery guarantees">
+    <mxGraphModel grid="0" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="480" pageHeight="206" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="evidence" parent="1" value="" vertex="1" style="shape=rectangle;fillColor=#FFFAF2;strokeColor=#BF8846;strokeWidth=1.3;rounded=1;absoluteArcSize=1;arcSize=10;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=center;verticalAlign=middle;collapsible=0;">
+          <mxGeometry as="geometry" x="1" y="1" width="478" height="82" />
+        </mxCell>
+        <mxCell id="feasible" parent="evidence" value="Possible winners" vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#6C451C;spacing=0;align=left;verticalAlign=middle;collapsible=0;fontSize=19.5;fontStyle=1;">
+          <mxGeometry as="geometry" x="12" y="5" width="202" height="30" />
+        </mxCell>
+        <mxCell id="cache" parent="evidence" value="Cached full result" vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=left;verticalAlign=middle;collapsible=0;fontSize=18;fontStyle=0;">
+          <mxGeometry as="geometry" x="12" y="44" width="212" height="31" />
+        </mxCell>
+        <mxCell id="row-divider" parent="evidence" value="" vertex="1" style="shape=rectangle;fillColor=#E2CFB7;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=center;verticalAlign=middle;collapsible=0;">
+          <mxGeometry as="geometry" x="12" y="39" width="454" height="1" />
+        </mxCell>
+        <mxCell id="winner-0" parent="evidence" value="SQL A" vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=center;verticalAlign=middle;collapsible=0;fontSize=19.5;fontStyle=1;">
+          <mxGeometry as="geometry" x="225" y="5" width="113" height="30" />
+        </mxCell>
+        <mxCell id="result-0" parent="evidence" value="7" vertex="1" style="shape=rectangle;fillColor=#FFFFFF;strokeColor=#DACBB6;strokeWidth=1.1;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=center;verticalAlign=middle;collapsible=0;fontSize=18;fontStyle=0;">
+          <mxGeometry as="geometry" x="256" y="46" width="51" height="27" />
+        </mxCell>
+        <mxCell id="winner-1" parent="evidence" value="SQL B" vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=center;verticalAlign=middle;collapsible=0;fontSize=19.5;fontStyle=1;">
+          <mxGeometry as="geometry" x="347" y="5" width="113" height="30" />
+        </mxCell>
+        <mxCell id="result-1" parent="evidence" value="7" vertex="1" style="shape=rectangle;fillColor=#FFFFFF;strokeColor=#DACBB6;strokeWidth=1.1;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=center;verticalAlign=middle;collapsible=0;fontSize=18;fontStyle=0;">
+          <mxGeometry as="geometry" x="378" y="46" width="51" height="27" />
+        </mxCell>
+        <mxCell id="result" parent="1" value="" vertex="1" style="shape=rectangle;fillColor=#F8F3FA;strokeColor=#C3AEC9;strokeWidth=1.2;rounded=1;absoluteArcSize=1;arcSize=10;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=center;verticalAlign=middle;collapsible=0;">
+          <mxGeometry as="geometry" x="1" y="101" width="232" height="104" />
+        </mxCell>
+        <mxCell id="result-symbol" parent="result" value="G" vertex="1" style="shape=ellipse;fillColor=#634172;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#FFFFFF;spacing=0;align=center;verticalAlign=middle;collapsible=0;fontSize=16;fontStyle=1;">
+          <mxGeometry as="geometry" x="11" y="7" width="24" height="24" />
+        </mxCell>
+        <mxCell id="result-title" parent="result" value="Result" vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#634172;spacing=0;align=left;verticalAlign=middle;collapsible=0;fontSize=19.5;fontStyle=1;">
+          <mxGeometry as="geometry" x="42" y="6" width="179" height="26" />
+        </mxCell>
+        <mxCell id="result-action" parent="result" value="Return either SQL" vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=left;verticalAlign=middle;collapsible=0;fontSize=18.5;fontStyle=1;">
+          <mxGeometry as="geometry" x="12" y="36" width="211" height="24" />
+        </mxCell>
+        <mxCell id="result-line-1" parent="result" value="Both produce the same" vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=left;verticalAlign=middle;collapsible=0;fontSize=17;fontStyle=0;">
+          <mxGeometry as="geometry" x="12" y="61" width="209" height="21" />
+        </mxCell>
+        <mxCell id="result-line-2" parent="result" value="eligible complete result." vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=left;verticalAlign=middle;collapsible=0;fontSize=17;fontStyle=0;">
+          <mxGeometry as="geometry" x="12" y="80" width="209" height="21" />
+        </mxCell>
+        <mxCell id="result-branch" source="evidence" target="result" value="" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=0;endArrow=blockThin;endFill=1;endSize=8;strokeColor=#5D5056;strokeWidth=1.4;dashed=0;dashPattern=4 3;exitX=0.242678;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;fontFamily=Arial;fontSize=16.5;fontColor=#5D5056;fontStyle=0;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="text" parent="1" value="" vertex="1" style="shape=rectangle;fillColor=#FFF5F1;strokeColor=#D8B4AB;strokeWidth=1.2;rounded=1;absoluteArcSize=1;arcSize=10;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=center;verticalAlign=middle;collapsible=0;">
+          <mxGeometry as="geometry" x="247" y="101" width="232" height="104" />
+        </mxCell>
+        <mxCell id="text-symbol" parent="text" value="R" vertex="1" style="shape=ellipse;fillColor=#813D34;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#FFFFFF;spacing=0;align=center;verticalAlign=middle;collapsible=0;fontSize=16;fontStyle=1;">
+          <mxGeometry as="geometry" x="11" y="7" width="24" height="24" />
+        </mxCell>
+        <mxCell id="text-title" parent="text" value="Exact SQL" vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#813D34;spacing=0;align=left;verticalAlign=middle;collapsible=0;fontSize=19.5;fontStyle=1;">
+          <mxGeometry as="geometry" x="42" y="6" width="179" height="26" />
+        </mxCell>
+        <mxCell id="text-action" parent="text" value="Read another score" vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=left;verticalAlign=middle;collapsible=0;fontSize=18.5;fontStyle=1;">
+          <mxGeometry as="geometry" x="12" y="36" width="211" height="24" />
+        </mxCell>
+        <mxCell id="text-line-1" parent="text" value="Stop when only one" vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=left;verticalAlign=middle;collapsible=0;fontSize=17;fontStyle=0;">
+          <mxGeometry as="geometry" x="12" y="61" width="209" height="21" />
+        </mxCell>
+        <mxCell id="text-line-2" parent="text" value="SQL text can still win." vertex="1" style="shape=text;fillColor=none;strokeColor=none;strokeWidth=1.5;rounded=0;absoluteArcSize=1;arcSize=0;html=0;whiteSpace=nowrap;fontFamily=Arial;fontColor=#32292F;spacing=0;align=left;verticalAlign=middle;collapsible=0;fontSize=17;fontStyle=0;">
+          <mxGeometry as="geometry" x="12" y="80" width="209" height="21" />
+        </mxCell>
+        <mxCell id="text-branch" source="evidence" target="text" value="" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=0;endArrow=blockThin;endFill=1;endSize=8;strokeColor=#5D5056;strokeWidth=1.4;dashed=0;dashPattern=4 3;exitX=0.757322;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;fontFamily=Arial;fontSize=16.5;fontColor=#5D5056;fontStyle=0;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

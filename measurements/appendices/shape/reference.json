@@ -1,0 +1,16 @@
+{
+  "scored/provenance.json": "a1af5ad53815f461b551cb01eb8930d8b0508d2cb3c95d6265b60d17f90fd32a",
+  "scored/questions.csv": "f6a6de28b4e454a0e2ab819e90de3447720f3c4f127143164f078817068ab1bb",
+  "scored/shape.csv": "627e877499aeaf0b8d4e78475ea6d8c57c5cef0c1338e8ee56a1209efa3278ae",
+  "scored/strata.csv": "c51671cc5668a1871173be2260fa684c00365f0005741496d4ab59ad38c5aab5",
+  "scored/support.json": "30e88a02ddd88f72b3ec4257274fb91059c948040709c71433bb40f4c1018a38",
+  "scored/totals.csv": "e143a18a9d6ce1a1860c64d2a6a98161d59aa29fa53c12de16e61091baf43581",
+  "table-a6.csv": "62feea16e5d8ae386f15487055fe43e7a73f4e55acb3a19785ca42318884de79",
+  "vote/by-db.csv": "2d0628383cfe508c0fd792e3b2ca7ca82e1a66020cd92821c6ff8ab7cce7bd23",
+  "vote/by-shape.csv": "adf476d38ad1c76636633994c191d9108bdedde2af4c16fa372951dd4d0d0b3c",
+  "vote/counterexample-bird-916.json": "0335902a4f2392ded0240de7616594e740f86051fdd99b451137284f3bb1d2d1",
+  "vote/independent-check.json": "ef61bf9389445cc8c8e9f17df50c39ccebcec24956efbab6e07ce8d8d205f359",
+  "vote/input-sha256.txt": "ad546a43c1b58e360ba85fb185e9c9313e204f60a0a3100069d83f82b8ac5cd7",
+  "vote/questions.csv": "d5b586cbece0ae1a7d53c7c2f06c81756541d11005ebce433fdb1b35dc89a481",
+  "vote/results.json": "158fb7426260834fbe2039fde510b7776c4c87c0ead3b30101f33dea9bee7f50"
+}
