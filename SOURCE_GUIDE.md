@@ -8,7 +8,7 @@ The offline experiment starts at four recorded interfaces. Each has the original
 
 ## Scheduling data and software
 
-The complete numerical inputs for the scheduling analyses are already inside the reviewer ZIP. The [Section 5 guide](new/section5/README.md) maps each table to its raw execution or verifier ledger, the training folds, the two score-prior fits and the generated outputs. Use `python3 run.py --section5-only --output schedule-results` to run this part independently. No new candidate generation or verifier inference is needed.
+The complete numerical inputs for the scheduling analyses are already inside the reviewer ZIP. The [scheduling guide](new/section5/README.md) maps each table to its raw execution or verifier ledger, the training folds, the two score-prior fits and the generated outputs. Use `python3 run.py --scheduling-only --output schedule-results` to run this part independently. No new candidate generation or verifier inference is needed.
 
 
 The [snapshot and engine audit](new/snapshot-audit/README.md) records identities, complete-result fingerprints and execution outcomes. Its offline check reads only the redistributable records. For SQL execution from the original strings, the module explains how to obtain the original upstream archive and database files.
