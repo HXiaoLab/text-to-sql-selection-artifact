@@ -99,10 +99,8 @@ def batch_axis(ax):
 
 
 def gpu_batching():
-    fig = plt.figure(figsize=(7.12, 2.85))
-    heading(fig, .019, .985, 'a', 'Certification with complete results cached')
-    heading(fig, .574, .985, 'b', 'Break-even cost of a SQL read')
-    ax = fig.add_axes([.080, .19, .366, .585])
+    fig, ax = plt.subplots(figsize=(3.36, 1.95))
+    fig.subplots_adjust(left=.146, bottom=.22, right=.805, top=.84)
     twin = ax.twinx()
     twin.set_zorder(0)
     ax.set_zorder(1)
@@ -113,7 +111,7 @@ def gpu_batching():
     twin.set_ylabel('Excess scores / 100 requests', labelpad=4)
     ax.set_ylim(0, 112)
     ax.set_yticks([0, 25, 50, 75, 100])
-    twin.set_ylim(0, 1050)
+    twin.set_ylim(0, 1120)
     twin.set_yticks([0, 250, 500, 750, 1000])
     batch_axis(ax)
     for arm, offset, col, pale, marker in [('PG', -.115, PURPLE, PALE_G, 'o'),
@@ -131,26 +129,8 @@ def gpu_batching():
         Line2D([], [], marker='s', color=RUST, lw=1.5, ms=4, mfc='white', label='R latency'),
         Patch(facecolor=PALE_G, edgecolor=PURPLE, linewidth=.6, label='G excess'),
         Patch(facecolor=PALE_R, edgecolor=RUST, hatch='///', linewidth=.6, label='R excess')],
-        loc='upper left', bbox_to_anchor=(.028,.917), ncol=4, handlelength=1.2,
-        handletextpad=.32, columnspacing=.8, borderaxespad=0)
-    price = fig.add_axes([.637, .19, .338, .585])
-    field(price)
-    batch_axis(price)
-    rows = sorted(DATA['bound'], key=lambda r: r['batch'])
-    mid = [r['extra_ms_per_read_at_tie'] for r in rows]
-    price.axhline(0, color=MUTED, lw=.8, ls=(0, (3, 2)))
-    price.errorbar(range(5), mid,
-                   yerr=[[r['extra_ms_per_read_at_tie']-r['db_lo95'] for r in rows],
-                         [r['db_hi95']-r['extra_ms_per_read_at_tie'] for r in rows]],
-                   fmt='D-', ms=4, lw=1.35, color=PURPLE, ecolor='#B298B0', capsize=3)
-    price.set_ylim(-.25, 2.02)
-    price.set_yticks([0, .5, 1, 1.5, 2], ['0','0.5','1.0','1.5','2.0'])
-    price.set_ylabel('Added ms per SQL')
-    fig.text(.637,.879,'Full fetch vs. two-read cap  ·  95% DB intervals',size=7.2)
-    for ix, align in [(0,'left'), (4,'right')]:
-        price.annotate(f'{mid[ix]:.3f}', (ix,mid[ix]), xytext=(
-            5 if ix == 0 else -4,7), textcoords='offset points',
-            ha=align, fontsize=7.3, color=PURPLE)
+        loc='upper center', bbox_to_anchor=(.495, .99), ncol=4, handlelength=1.15,
+        handletextpad=.3, columnspacing=.76, borderaxespad=0)
     write(fig, 'gpu-batching')
 
 

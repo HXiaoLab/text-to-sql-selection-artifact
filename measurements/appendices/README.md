@@ -6,7 +6,7 @@ From the artifact root, run the following command with Python 3.10 or newer and 
 python3 measurements/appendices/review.py --output appendix-results
 ```
 
-## Appendix B. LEVER scoring policies
+## Supplementary LEVER scoring policies
 
 The replay starts with the 1,032 questions, 20 databases, 19,358 candidate slots and 14,213 distinct within-question score inputs in `tapes/lever.jsonl.gz`. For each held-out database it refits both models on the other 19 databases. It gives each policy the candidate priors and class labels at entry and reveals a recorded score when the policy purchases its key. For a shared key it uses the first recorded verifier score. The experiment charges each purchased key once per question.
 
@@ -36,4 +36,4 @@ The planner, score model and routing implementation come from those study versio
 
 The last row is 77/2,147 for Spider vote, 78/1,534 for BIRD vote and 260/1,032 for LEVER. Question-level observations, shape counts, database summaries, independent voting checks and GradeSQL comparisons are under `result-shape/vote/` and `result-shape/scored/`. The code recomputes from the packaged observations, including recorded row counts, arities and equality-class IDs. It requires no database images or original SQL.
 
-`shape/` uses the two voting and two scored-panel analysis scripts from the original `result-shape-audit.zip`, SHA-256 `0c619e3e2519c37c0c15f352f54046f4cf1f2d0dff74a7703f0350ed5532387e`. The current manuscript labels this result Table A3. The source supplement used `table13.csv`, and the runner retains `result-shape/table-a6.csv` and its historical console label for compatibility. The runner compares the complete inventory of 14 regenerated outputs, including the table, to the original file digests in `shape/reference.json`. The table contents and digest use the original CSV column names and line endings.
+`shape/` uses the two voting and two scored-panel analysis scripts from the original `result-shape-audit.zip`, SHA-256 `0c619e3e2519c37c0c15f352f54046f4cf1f2d0dff74a7703f0350ed5532387e`. The manuscript reports this result in Appendix C, Table A1. The source supplement used `table13.csv`, and the runner retains `result-shape/table-a6.csv` and its historical console label for compatibility. The runner compares the complete inventory of 14 regenerated outputs, including the table, to the original file digests in `shape/reference.json`. The table contents and digest use the original CSV column names and line endings.

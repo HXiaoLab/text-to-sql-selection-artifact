@@ -1,4 +1,4 @@
-"""Rebuild the two single-column figures: python manuscript_figures.py [--output DIR].
+"""Rebuild the driver example. Pass --historical-bird to include the archived histogram.
 
 Requires Matplotlib. The checkout and the editable source archive both contain
 the inputs. Figure data are drawn from the released witness and the sealed
@@ -146,6 +146,7 @@ def bird_chart(directory):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=HERE)
+    parser.add_argument("--historical-bird", action="store_true", help="also render the archived BIRD ordering histogram")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"font.family": "DejaVu Sans", "text.color": INK,
@@ -153,4 +154,5 @@ if __name__ == "__main__":
                          "pdf.fonttype": 42, "svg.fonttype": "none",
                          "svg.hashsalt": "sql-answer-identity", "hatch.linewidth": .45})
     contract_example(args.output)
-    bird_chart(args.output)
+    if args.historical_bird:
+        bird_chart(args.output)

@@ -1,4 +1,4 @@
-"""Render the current five main figures and three appendix figures."""
+"""Render the current five main figures and one appendix figure."""
 import argparse
 from pathlib import Path
 import subprocess
@@ -16,7 +16,6 @@ def main():
         ('manuscript_figures.py', None),
         ('delivery_overview.py', 'delivery-overview.drawio'),
         ('reviewer_figures.py', None),
-        ('selection_workflow.py', 'selection-workflow.drawio'),
     ]:
         command = [sys.executable, str(HERE / script), '--output', str(output)]
         if drawing:
