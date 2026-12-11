@@ -1,5 +1,7 @@
 # Execution voting on BIRD
 
+**Frozen voting replay, Tables 2–3.** Add the prepaid executions to each additional bill to obtain the cold schedule totals. Running slot 1 first and then following frequency order therefore costs 4,463 executions for rows and 4,464 for text. The [gold audit](../../a100/quality/README.md) uses a separate comparator and denominator.
+
 On 1,534 BIRD questions, cold frequency-first voting took 4,453 executions to certify a candidate with the exhaustive selector’s complete answer (G) and 4,538 to recover its exact SQL (R). The 85 additional executions affected 78 questions across all 11 databases. The paired difference was 5.54 executions per 100 questions, with a database-block 95% interval of [4.58, 6.36]. The earlier Spider experiment had also observed 85 additional executions, over 77 of 2,147 questions. Both use the same frequency schedule and stopping rule.
 
 | Original Spider interface applied to the eight BIRD slots | Prepaid executions | Additional G | Additional R | R − G | Affected questions |

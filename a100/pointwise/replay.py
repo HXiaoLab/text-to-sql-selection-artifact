@@ -218,6 +218,7 @@ class Spider:
                 arm[a] = dict(ms=stats_ms([r["elapsed_ns"] for r in rows]),
                               reads_per_100=float(reads[a].sum()), paid_per_100=sum(r["paid"] for r in rows)/2,
                               overshoot_per_100=sum(r["overshoot"] for r in rows)/2,
+                              launches_per_100=sum((r["paid"]+b-1)//b for r in rows)/2,
                               acquisition_ms=sum(r["exec_ns"] for r in rows)/2e8,
                               scoring_ms=sum(r["forward_ns"] for r in rows)/2e8)
             assert arm["U"]["reads_per_100"] == 1780 and arm["R"]["reads_per_100"] == 0
@@ -327,6 +328,21 @@ def generation():
     return result
 
 
+def saturation():
+    clocks = load("saturation")
+    cells = {}
+    for b in WIDTHS:
+        rows = [r for r in clocks if r["B"] == b]
+        assert all(0 < r["n"] <= b and r["elapsed_ns"] > 0 for r in rows)
+        assert Counter(r["rep"] for r in rows) == {0: 1440//b, 1: 1440//b}
+        n = sum(r["n"] for r in rows)
+        assert n == 2880
+        cells[b] = dict(inputs=n, launches=len(rows),
+                        ms_per_input=sum(r["elapsed_ns"] for r in rows) / n / 1e6)
+    assert [round(cells[b]["ms_per_input"], 2) for b in [8,16]] == [5.22,4.62]
+    return cells
+
+
 def main():
     if not __debug__:
         raise SystemExit("Run with assertions enabled.")
@@ -336,7 +352,7 @@ def main():
     spider = Spider()
     report = dict(bootstrap=dict(seed=SEED, draws=DRAWS, clusters=19),
                   lever=lever(), controls=grade_flash(), prepaid=spider.prepaid(),
-                  batch=spider.batches(), cache=spider.cache(), generation=generation(),
+                  batch=spider.batches(), saturation=saturation(), cache=spider.cache(), generation=generation(),
                   open_loop=spider.load_test())
     args.output.parent.mkdir(exist_ok=True, parents=True)
     args.output.write_text(json.dumps(report, allow_nan=False, indent=2) + "\n", encoding="utf-8")

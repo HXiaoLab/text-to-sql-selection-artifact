@@ -35,7 +35,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True, help='new or empty directory')
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument('--a100-only', action='store_true', help='pointwise, engines and judges')
+    mode.add_argument('--a100-only', action='store_true', help='A100 modules plus linked gold and figure checks')
     mode.add_argument('--measurement-panels-only', action='store_true',
                       help='A100, WAN, voting orders, approximation and result shapes')
     mode.add_argument('--upstream-candidates-only', '--public-sources-only', action='store_true',
@@ -54,8 +54,10 @@ def main():
     observed = HERE / 'measurements'
     if not args.upstream_candidates_only:
         (out / 'a100').mkdir()
-        for name in ('pointwise', 'engines', 'pairwise'):
+        for name in ('pointwise', 'engines', 'judges', 'quality', 'pairwise'):
             run(HERE / 'a100' / name / 'replay.py', out / 'a100' / (name + '.json'))
+        subprocess.run([sys.executable, '-B', str(HERE / 'figures/check_data.py'),
+                        str(out / 'a100')], check=True)
         if not args.a100_only:
             for name in ('systems', 'appendices'):
                 run(observed / name / 'review.py', out / name)
@@ -73,6 +75,7 @@ def main():
             for name in PANELS:
                 (out / name).mkdir()
                 run(HERE / 'new' / name / 'review.py', out / name)
+            subprocess.run([sys.executable, '-B', str(HERE / 'paper_tables.py'), str(out)], check=True)
         print(json.dumps(result, indent=2, sort_keys=True))
     print(f'Completed in {monotonic()-started:.1f} s. Results in {out}.')
 

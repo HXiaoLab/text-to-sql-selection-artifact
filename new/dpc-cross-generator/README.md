@@ -1,5 +1,7 @@
 # Does the SQL identity premium recur with a second generator?
 
+**Frozen voting replay, Table 3.** Both five-draw pools use the same Spider questions. “Source-first” below means full source order. The separate [slot 1, then frequency replay](../../measurements/systems/vote-order.csv) moves just the first key before following frequency order. These are execution counts, independent of serving hardware.
+
 On 2,147 matched Spider questions across 40 databases, retaining the native rendered SQL from an exhaustive five-slot vote cost 90 additional executions with Qwen2.5-Coder-7B-Instruct and 83 with OmniSQL-7B. This extends the frequency-first finding to a second released generator pipeline. The paired difference between pipelines was 0.33 queries per 100 arrivals (95% database-cluster interval −0.92 to 1.69). The experiment does not identify a difference in the magnitude of the premium.
 
 | Generator and cache | Frequency-first G / R | Extra per 100 (95% interval) | Affected questions | Source-first G / R |

@@ -1,6 +1,10 @@
-# One held-out test of singleton-first score purchases
+# GradeSQL on BIRD · exception-first ordering
 
-Compare two purchase orders for reproducing the exhaustive GradeSQL-Spider answer on the same database. This is a different comparison from the paper's source-order proposition, which varies the delivery contract while keeping the purchase order fixed.
+**Archived call counts, §4.1 and Appendix A.2.** Hold the result contract fixed and compare source order with scoring the single dissenting result first. On 73 guarded triggers this changes the bill from 167 to 110 calls. The rule saves 73 and adds 16 across all 1,534 questions. The two policies coincide outside the triggers.
+
+The archived scoring ledger covers 977 inputs across the 180 questions triggered under either definition of result equality. It identifies the difference between orders, even where an absolute bill is unknown. The [full-panel replay](../../a100/quality/README.md) supplies the separate source-order G and R bills for all 1,534 BIRD pools in Table 2. The A100 measurements have their own inputs and clocks.
+
+The rule was frozen on Spider. Earlier analyses had seen BIRD wording and five-draw fingerprints throughout, plus 600 complete eight-draw pools. The 934-pool check holds out only the other full eight-draw pools.
 
 From this directory run the numerical replay with Python 3.11 or newer and assertions enabled.
 

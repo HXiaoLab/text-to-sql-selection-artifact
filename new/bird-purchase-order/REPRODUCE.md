@@ -1,5 +1,7 @@
 # Numerical replay and fresh acquisition
 
+These instructions reproduce the archived trigger-only comparison in §4.1 and Appendix A.2. For the full-panel source-order comparison see the [GradeSQL and accuracy replay](../../a100/quality/README.md). For offline review, only the first command block is needed.
+
 The numerical replay requires Python 3.11+ and its standard library. From this directory run:
 
 ```sh

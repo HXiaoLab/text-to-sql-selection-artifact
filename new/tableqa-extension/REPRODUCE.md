@@ -1,5 +1,7 @@
 # Reproduce the TableQA extension
 
+This module replays the archived TableQA generator pools used in Appendix A.2. Its optional CUDA procedure reconstructs the original samples independently of the paper’s A100 service measurements.
+
 **Offline.** With Python 3.10+ and assertions enabled, run the portable directory's review.py from any working directory. It checks the payload manifest, reconstructs the 4,080-question frame and both hash rosters, replays two purchase-key rules, three endpoints and both cold orders, verifies per-question winning votes and purchases, and reconstructs the reported table-cluster intervals and repeat hashes.
 
 ```sh

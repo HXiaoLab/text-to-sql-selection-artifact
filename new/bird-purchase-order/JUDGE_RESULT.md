@@ -1,6 +1,6 @@
 # Does scoring the lone differing result first pay for itself?
 
-**Judge decision. Retain the frozen order as a measured deployment result in the EA&B paper.** On all 1,534 BIRD dev arrivals it saved verifier calls under both result-delivery rules. The data support changing the purchase order when this cache pattern occurs with these models. The comparison measures a change in verifier calls relative to source order on the same cached SQL executions. It preserves the exhaustive verifier's observed result. It does not measure SQL accuracy, identical selected SQL text, wall time, or optimality over other purchase orders.
+**Archived ordering control.** Across all 1,534 BIRD development questions, scoring the lone dissenting result first reduced the total verifier calls under both result-delivery rules. The data support changing the purchase order when this cache pattern occurs with these models. The comparison measures a change in verifier calls relative to source order on the same cached SQL executions. It preserves the exhaustive verifier's observed result. It does not measure SQL accuracy, identical selected SQL text, wall time, or optimality over other purchase orders.
 
 ## What the services knew
 
@@ -39,8 +39,8 @@ The all-zero case accounts for much of the savings. Removing it would still leav
 
 ## Independent checks and scope
 
-The experimental owner compared certificates with exhaustive vertex enumeration and checked all 180 native winning slots. A separate judge compared the singleton's score interval with the majority's possible maximum after each purchase. It recovered every trigger, cost pair and signed difference and both endpoints' clustered intervals. Two additional full native decoding checks reproduced their recorded scalar values. Cold capture executed 8,458 distinct initial queries and 8,514 guard rechecks on the 5080 host. Verifier scores came from the 3070 in FP16. The two orders reused this same evidence. No paired latency study was performed for these orders.
+The experimental owner compared certificates with exhaustive vertex enumeration and checked all 180 native winning slots. A separate judge compared the singleton's score interval with the majority's possible maximum after each purchase. It recovered every trigger, cost pair and signed difference and both endpoints' clustered intervals. Two additional full native decoding checks reproduced their recorded scalar values. Cold capture executed 8,458 distinct initial queries and 8,514 guard rechecks. The [archived scorer environment](evidence/environment.json) records native FP16 acquisition. The two orders reused this same evidence. No paired latency study was performed for these orders.
 
-The current BIRD release is a census of these arrivals. Only 11 databases, one candidate generator and one frozen verifier contribute to the external comparison. A different score distribution or a cold database cache could change the economics. The paper's main contribution remains its comparison of the two delivery requirements.
+The current BIRD release is a census of these arrivals. Only 11 databases, one candidate generator and one frozen verifier contribute to the external comparison. A different score distribution or a cold database cache could change the economics. The [full-panel comparison](../../a100/quality/README.md) fixes the order and varies the delivery contract.
 
 [Experimental results and source revisions](RESULTS.md) · [All 1,534 paired records, compressed JSON](evidence/paired.json.gz) · [Independent judge](judge.py)

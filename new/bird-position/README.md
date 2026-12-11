@@ -1,5 +1,7 @@
 # Position controls for BIRD score purchases
 
+**Archived ordering control, §4.1 and Appendix A.2.** This module counts GradeSQL calls at a fixed result contract. It reuses exactly the trigger set and scores in the [BIRD order replay](../bird-purchase-order/README.md). Compare the last-first control against the same 73 guarded triggers. The [A100 evidence](../../a100/README.md) is separate.
+
 This retrospective check reuses the [original release and acquisition records](../bird-purchase-order/README.md). It requires Python 3.11 or newer with assertions enabled and no additional data or model. The original test fixed its trigger before BIRD enrollment. The position controls were specified after the original aggregate result was known.
 
 From this directory run `python3 review.py --output results`. The program reads the adjacent `bird-purchase-order` module, verifies its sealed inputs, and reproduces `numbers/arrivals.jsonl` and `numbers/summary.json` exactly. The combined reviewer entry point runs this check automatically.

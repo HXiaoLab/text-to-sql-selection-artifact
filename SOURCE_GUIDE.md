@@ -2,7 +2,15 @@
 
 See the [evidence map](README.md#evidence-map) for A100, WAN, and offline replay commands. These source-level recipes describe additional upstream reconstruction.
 
-The offline experiment starts at four recorded interfaces. Each has the original sampling positions, the equality information actually visible at service time, and the possible result or score returned on payment. All 99,558 paired decision bills are check targets. An additional source-based route opens the database or model again. SQL deadlines, relative row order without an ordering requirement, floating-point kernels and generation can vary between installations. Each comparison below reports or rejects the discrepancy at the level where it arises.
+## Current A100 evidence
+
+The [repeated judge experiment](a100/judges/README.md) is the source for eight-round latency, both prompt protocols, the frozen Copeland contrasts and independent-reference drift. The separate [original pairwise ledger](a100/pairwise/README.md) supplies the knockout reference and earlier controls. The [gold and GradeSQL projection](a100/quality/README.md) adds execution correctness and complete BIRD top-tier scoring. The [pointwise](a100/pointwise/README.md) and [native-engine](a100/engines/README.md) modules supply the local service measurements. Consult [models.json](a100/models.json) and the module notes for exact revisions and recording conditions.
+
+The remote SQLite panel alone uses a local M3 Pro MPS verifier. The remaining acquisition recipes below describe how historical inputs and frozen controls were produced. Repeating one of those collection procedures does not regenerate the A100 service clocks. Original environment receipts document the machines on which inputs were collected.
+
+## Historical tapes and upstream reconstruction
+
+The original offline experiment starts at four recorded interfaces. Each has the original sampling positions, the equality information actually visible at service time, and the possible result or score returned on payment. All 99,558 paired decision bills are check targets. An additional source-based route opens the database or model again. SQL deadlines, relative row order without an ordering requirement, floating-point kernels and generation can vary between installations. Each comparison below reports or rejects the discrepancy at the level where it arises.
 
 
 The [snapshot and engine audit](new/snapshot-audit/README.md) records identities, complete-result fingerprints and execution outcomes. Its offline check reads only the redistributable records. For SQL execution from the original strings, the module explains how to obtain the original upstream archive and database files.
@@ -79,7 +87,7 @@ The [per-question verification receipt](source/flash/sql-check-receipt.json.gz) 
 
 All 3,377 successful slots matched the contract study's arity, row count, ordered digest and bag digest on this rerun. Native Flash groups and full-result equality agreed on all 540 pools. The earlier scoring capture is available as an additional value comparison for the two cross-source panels. Of its 1,081 comparable digests, 1,080 matched. The remaining digest is the date-sensitive result described above.
 
-**Optional verifier inference.** The original setup used Python 3.12, MLX 0.32.5, mlx-lm 0.32.2, Transformers 5.24.1 and safetensors 0.8.0 on Apple Silicon. Set `FLASH` to the local Flash-SQLite checkpoint directory, including its tokenizer. The 4.43 GB `model.safetensors` has SHA-256 `e3dc91463914589c961195f0d599b64ad5a448505d357ab4cac3b9e29acdf0e2`. In the respective scratch directories, use the following commands for fresh scores. The Qwen preparation also constructs a historical enrichment set. The checker retains the 480 primary questions.
+**Optional historical Flash inference.** The separate A100 check is documented in the [pointwise module](a100/pointwise/README.md). The original archive setup used Python 3.12, MLX 0.32.5, mlx-lm 0.32.2, Transformers 5.24.1 and safetensors 0.8.0 on Apple Silicon. Set `FLASH` to the local Flash-SQLite checkpoint directory, including its tokenizer. The 4.43 GB `model.safetensors` has SHA-256 `e3dc91463914589c961195f0d599b64ad5a448505d357ab4cac3b9e29acdf0e2`. In the respective scratch directories, use the following commands for fresh scores. The Qwen preparation also constructs a historical enrichment set. The checker retains the 480 primary questions.
 
 ```sh
 # Qwen
@@ -109,6 +117,8 @@ python "$ART/source/check_public.py" lever .
 The first comparison checks execution classes and opacity flags. After `score.py`, the same comparison additionally reports fresh score-vector and winner agreement. Numeric differences on other devices require reporting the new reference and new bills.
 
 ### GradeSQL candidate scores
+
+The [full BIRD census](a100/quality/README.md) uses all 1,534 pools and fresh A100 scores. The [ordering archive](new/bird-purchase-order/README.md) contains the earlier 180 triggered pools used for an overlap check. These score vectors are never concatenated.
 
 The [Spider confirmation](new/gradesql-7b/README.md) uses eight original OmniSQL-7B candidates from the upstream prediction archive and the 7B Spider adapter. Only anonymous numeric decisions, fingerprints, code and acquisition instructions enter the reviewer package. The Spider source recipe pins the original ordered prediction member, Yale images, base model, adapter and native GradeSQL scoring routine. The confirmation includes an independent enumeration of possible winners and a stricter cross-text delivery test. [GradeSQL ranking code](https://github.com/sisinflab/GradeSQL/blob/9b59d6ca2f5944d22f6d375e097779163c99da21/src/test_time_scaling/test_time_scaling.py) · [GradeSQL Spider adapter](https://huggingface.co/sisinflab-ai/GradeSQL-7B-ORM-Spider/tree/dd120fed388875277e0a79d5061171ae438e28a3)
 

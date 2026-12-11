@@ -1,5 +1,7 @@
 # What happened when the selected SQL ran again?
 
+**Fidelity check, §6.2.** The 12 query pairs come from an earlier frozen LEVER run. This audit tests the portability of those selected texts using SQLite and DuckDB. It contributes no hardware timings and does not estimate the frequency of divergence in later A100 runs.
+
 All 12 alternate SQL texts identified in the original prepaid LEVER service matched the exhaustive selector's SQL result on the original Spider database. Both service repetitions agree on each selected text. This check re-executes those programs, using their original strings. The roster is frozen in `manifest.json`. The mutation and portability tests use that roster independently of the timing device.
 
 | Replay | Coverage | Observed outcome |

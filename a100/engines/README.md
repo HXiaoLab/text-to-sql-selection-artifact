@@ -6,7 +6,7 @@ Run from the artifact root with Python 3.11 or newer and NumPy.
 python3 a100/engines/replay.py --output native-summary.json
 ```
 
-This offline reconstruction covers the four PostgreSQL and DuckDB cells in §5.2, Figure 5(a), the native-engine table and Appendix A.2. It checks all 2,784 deliveries against exhaustive engine-local winners. It reuses recorded wall clocks. It does not run a database or require a GPU.
+This offline reconstruction covers the four PostgreSQL and DuckDB cells in §5.3, Figure 6(b), Table 6 and Appendix A.3. It checks all 2,784 deliveries against exhaustive engine-local winners. It reuses recorded wall clocks. It does not run a database or require a GPU.
 
 ## Measurements
 

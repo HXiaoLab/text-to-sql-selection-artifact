@@ -1,10 +1,10 @@
-# Numerical supplement for the paired SQL delivery study
+# Frozen replay for voting, group scoring and individual scoring
 
 Both services deliver an existing candidate. **G** preserves the full selector's answer on the measured database image. **R** preserves its SQL text. Each paired record uses the same question, candidate pool, cache and schedule. **X** counts additional SQL executions and **V** counts additional verifier scores. A model's answer to the underlying natural-language question can be wrong under both contracts.
 
 ## Reproduce the operation counts
 
-Run `python3 reproduce.py > summary.json` in this directory. The root driver independently replays the underlying candidate-level tapes against the archived counts. Separate [A100](../a100/README.md) and [WAN](systems/README.md) modules handle service times.
+Run `python3 reproduce.py > summary.json` in this directory. The root driver independently replays the underlying candidate-level tapes against the archived counts. For the full BIRD scoring census and Table 7, see the [accuracy replay](../a100/quality/README.md). Separate [A100](../a100/README.md) and [WAN](systems/README.md) modules handle service times.
 
 ## Records and units
 

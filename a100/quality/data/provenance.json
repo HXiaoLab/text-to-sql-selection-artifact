@@ -1,0 +1,299 @@
+{
+  "audit_inputs": {
+    "coverage.json": "5681efaaca1b645744b5bb7e9c455cd9251aefae22d941c2a36508cd939622ac",
+    "lever/Sys-BIRD.csv.gz": "b25420a5353fee04a058a0dd0702a05a229962e78be9c456424b558c2eb4dfcb",
+    "long_gold.json": "d04924102ee394dd31f9afd38e46b7da14222dcab62d91894e3b57f15f9bef20",
+    "pointwise/pools.jsonl.gz": "c510e0e39bbb8c240e9ec9a932c4f047176385e3e1fe2aeecdcf330031258560",
+    "votes/vote_questions.csv.gz": "e61b94a2affd9b5e0abe2c0011c1bf526e541732c92b973b1a5d36bad39f7947"
+  },
+  "extended_gold": {
+    "db": "codebase_community",
+    "db_sha": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+    "extended_cutoff_s": 1000,
+    "extended_s": 160.55022908304818,
+    "form": [
+      {
+        "ex": 1,
+        "sha": "a50e8ebe491ea7b60a260691b03fc88371a2d0fc630f14f2641c06759e5b484a",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "177b6777f4e25cc091ae8947c38a705e54439b53214c399bf7af9b90643ac8cf",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "bc5fb752c6a49e8c69a0549fe279efb0166cd88099cf831a3830fd02c2648f59",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "0b6e4c625491b1e0dcb1ae9e09936bdaba3ad2231c99ce3255e6ab805a99e6e6",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "5ff7a9ab43dec3e264a29c9294c554a25408729d4cb6678693cb19ac976d810b",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "f852b6504ec2b119ffa31fcd9e55ecd64b6c71c3b07c6dbe7ed94221dec2f175",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "934db03bb233ce0cb58f8ffd5c3e7ec49b6b55353ebd63e0ed8c09356176f5a3",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "f656b3ed3d9263d91d1d0df31b6bc17b27934635f2c3171745b12b7dd597420f",
+        "status": "ok"
+      }
+    ],
+    "gold_sha": "51fea273d02cd4c441cef13de0cad85b972419362caa9b1a1414dd3a787b65f3",
+    "old_cutoff_s": 120,
+    "question": 701,
+    "raw": [
+      {
+        "ex": 1,
+        "sha": "1393a1401b7fcd883da4708961571b2d63ca2071f60fc6153100878049ee807b",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "f9db5a8872a32911a5af2384af3d36b3352c7472eb6e6ae7aeb03ebf19c55c2e",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "dcc8511db890ed4b3e27b58ce41344b94ee7746240a40ca7a0b5cb13b7bbd073",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "d025c346284aee4c787b3d8d808458b44aafb576481c64cd6c8fe2906eda5574",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "82bdc7e0a9d794611c1674a143db670888eb88e8e7dddbb7d2f774a6df1834d3",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "ba2ec59db6d905989d346c5c6b40cb9a3809033d2381fd919a69eaee41f67e56",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "342feb9a8259f92ad6813fdae1475fc7ed4aa9571ef6354c4630ec19e848fbf8",
+        "status": "ok"
+      },
+      {
+        "ex": 1,
+        "sha": "d5339956aecbd91072cf1da480f95ae33afe046fa603d68debf82410d1a329ea",
+        "status": "ok"
+      }
+    ],
+    "sqlite": "3.46.0",
+    "verified_via_independent_scan": true
+  },
+  "grade_inputs": {
+    "input_sha256": "52379d09e32fdd00fd647a788fe39aee5f8c897abc3a85b300da0821f2e6e7e0",
+    "max_prompt_tokens": 5484,
+    "questions": 1534,
+    "slots": 12272,
+    "target_scores": 7895,
+    "verified_input_keys": 8458
+  },
+  "grade_record_hash": "cf59507cc65a98a941f24a16a30b9df6f9b46da974dd079c17da616bf95fd5b5",
+  "grade_run": {
+    "adapter_sha256": "18464fc6679d9a52a5f6a0252ead20e9f613a7947f60b2f2dabf65e64980c636",
+    "base_sha256": "dbdd444b3233a3decb600547c8d3cda0e0118c7cfe8085b68a05c519b0e80b01",
+    "code_sha256": "cee862c0aa8843f4ee60f8a834c06a2c338fc32347a116cefd904dd779891f3b",
+    "config_sha256": "50e21e1921cd6ae2a487522ff20bf355b02590d4782105a96740acedff331644",
+    "environment": {
+      "compute_capability": [
+        8,
+        0
+      ],
+      "cuda": "12.8",
+      "decoding": {
+        "bos_token_id": 151643,
+        "do_sample": true,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "pad_token_id": 151643,
+        "repetition_penalty": 1.1,
+        "temperature": 0.7,
+        "top_k": 20,
+        "top_p": 0.8
+      },
+      "device": "NVIDIA A100 80GB PCIe",
+      "memory_bytes": 85123137536,
+      "precision": 16,
+      "python": [
+        3,
+        12,
+        3
+      ],
+      "versions": {
+        "accelerate": "1.12.0",
+        "peft": "0.17.1",
+        "safetensors": "0.7.0",
+        "tokenizers": "0.22.2",
+        "torch": "2.8.0",
+        "transformers": "4.57.6"
+      },
+      "visible_devices": 1
+    },
+    "environment_sha256": "9999c7dd7900d29e6f57f8941b51c4ad162a2ec899e1157782c69fabdabceb72",
+    "input_sha256": "52379d09e32fdd00fd647a788fe39aee5f8c897abc3a85b300da0821f2e6e7e0"
+  },
+  "panel_ids": [
+    11,
+    12,
+    23,
+    27,
+    31,
+    37,
+    39,
+    45,
+    47,
+    48,
+    77,
+    87,
+    93,
+    98,
+    100,
+    115,
+    117,
+    120,
+    137,
+    138,
+    149,
+    152,
+    168,
+    192,
+    200,
+    207,
+    208,
+    219,
+    240,
+    242,
+    249,
+    255,
+    260,
+    273,
+    282,
+    327,
+    344,
+    349,
+    368,
+    409,
+    415,
+    422,
+    473,
+    477,
+    480,
+    483,
+    486,
+    518,
+    531,
+    549,
+    563,
+    567,
+    592,
+    633,
+    639,
+    640,
+    669,
+    671,
+    704,
+    707,
+    733,
+    745,
+    750,
+    761,
+    769,
+    775,
+    779,
+    794,
+    800,
+    801,
+    822,
+    829,
+    872,
+    875,
+    898,
+    915,
+    933,
+    937,
+    951,
+    960,
+    972,
+    977,
+    989,
+    994,
+    1028,
+    1044,
+    1058,
+    1096,
+    1102,
+    1105,
+    1113,
+    1115,
+    1130,
+    1134,
+    1144,
+    1148,
+    1157,
+    1166,
+    1171,
+    1175,
+    1189,
+    1201,
+    1227,
+    1231,
+    1235,
+    1252,
+    1255,
+    1302,
+    1334,
+    1339,
+    1344,
+    1350,
+    1376,
+    1378,
+    1380,
+    1387,
+    1389,
+    1394,
+    1426,
+    1435,
+    1479,
+    1480,
+    1481,
+    1482,
+    1484,
+    1486,
+    1490,
+    1498,
+    1501,
+    1505,
+    1515,
+    1533
+  ],
+  "transfer_ex": [
+    1,
+    1,
+    1,
+    0,
+    0
+  ]
+}

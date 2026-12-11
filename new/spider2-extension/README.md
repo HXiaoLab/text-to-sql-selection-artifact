@@ -1,4 +1,6 @@
-# Spider2 accession census and discovery-panel precision
+# Spider 2.0-Lite accession census and discovery-panel precision
+
+**Frozen voting replication, Appendix A.2.** These 24 previously unused pools test the frequency-first voting rule. The 32-pool Flash-SQLite panel in Table 7 uses a different selector and cohort. See the [execution accuracy replay](../../a100/quality/README.md) for that denominator.
 
 No additional questions met the registered same-source requirements. The upstream OmniSQL SQLite frame and current Spider2-Lite each contain the same 135 local IDs with the same database names. The whole current Lite release has 547 tasks. A previous scan of 6,308 project artifacts on 102 revision tips excluded 111 IDs. The earlier experiment enrolled all remaining 24. Its four database families contained 26 source IDs in total including two previously encountered chinook questions. No original database-level cap removed an eligible question. The two Sakila names share the identical SQLite image.
 

@@ -110,6 +110,7 @@ def main():
         batch.append(dict(keep(x, "id rep arm B slot elapsed_ns exec_ns forward_ns paid earliest_sequential overshoot"),
                           inputs=[i for b in x["batches"] for i in b["inputs"]], reads=len(x["sql"])))
     dump(dest, "batch", batch)
+    dump(dest, "saturation", [keep(x, "rep B n elapsed_ns pad_tokens") for x in rows("batch/saturation")])
 
     builds = [dict(keep(x, "state rep ms entries"), by_question=[keep(r, "id ms") for r in x["rows"]])
               for x in rows("cache/builds")]
