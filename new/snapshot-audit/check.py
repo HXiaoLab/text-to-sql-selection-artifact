@@ -79,15 +79,6 @@ def quantify(folder):
     assert before['fk_check_rows']==after['fk_check_rows']==0 and before['quick_check']==after['quick_check']==['ok']
     assert before['results']==coords[282,'sqlite',by_id[282]['db']]['results']
     assert before['results']['G']==after['results']['G']
-    temporal = json.loads((folder/'temporal.json').read_bytes())
-    assert temporal['id']==475
-    assert temporal['d0']['results']==coords[475,'sqlite',by_id[475]['db']]['results']
-    dated = {}
-    for day, entry in temporal['rosters'].items():
-        dated[day] = dict(players=entry['rows'], common_ids=entry['common_ids'],
-                          equal_six_fields=entry['matching_rows'], equal_country=entry['matching_country_codes'],
-                          output_rows=entry['results']['G']['rows'], pair_outcome=status(entry['results']),
-                          native_vs_d0=status(dict(G=entry['results']['R'],R=outputs[475])))
     image_stats = [data['images'][i['name']] for i in m['images']]
     return dict(panel_requests=100, substitutions=len(by_id), databases=len(dbs),
                 sqlite_d0_exact_pairs=len(outputs),
@@ -99,7 +90,7 @@ def quantify(folder):
                 generated_quick_checks_passed=sum(s['quick_check'] for s in image_stats),
                 data_change_from_d0=dict(Counter(s['data_change_from_d0'] for s in image_stats)),
                 duckdb_pair_outcomes=dict(Counter(status(r['results']) for r in ports)),
-                duckdb_per_arm_vs_sqlite=port_changes, dated_wta=dated,
+                duckdb_per_arm_vs_sqlite=port_changes,
                 witness_rows={k:{arm:x['rows'] for arm,x in w[k]['results'].items()} for k in ('before','after')})
 
 
@@ -113,5 +104,5 @@ if __name__=='__main__':
         save(args.output,result)
     else:
         assert result==json.loads((args.dir/'summary.json').read_bytes())
-        print('Verified %d frozen pairs, %d alternate-image tests, the second engine, the dated WTA rosters, and the one-row witness.' %
+        print('Verified %d frozen pairs, %d alternate-image tests, the second engine, and the one-row witness.' %
               (result['substitutions'],result['union']['tests']))

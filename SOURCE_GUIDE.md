@@ -1,14 +1,8 @@
 # Data access and independent reconstruction
 
-The current paper's [evidence map](README.md#where-to-find-a-result) gives its table and figure numbers. The [native BIRD and pairwise guide](measurements/bird/README.md), [systems guide](measurements/systems/README.md) and [appendix guide](measurements/appendices/README.md) describe the inputs for the latest comparisons and distinguish recorded decisions or timestamps from recomputed statistics.
-
+See the [evidence map](README.md#evidence-map) for A100, WAN, and offline replay commands. These source-level recipes describe additional upstream reconstruction.
 
 The offline experiment starts at four recorded interfaces. Each has the original sampling positions, the equality information actually visible at service time, and the possible result or score returned on payment. All 99,558 paired decision bills are check targets. An additional source-based route opens the database or model again. SQL deadlines, relative row order without an ordering requirement, floating-point kernels and generation can vary between installations. Each comparison below reports or rejects the discrepancy at the level where it arises.
-
-
-## Scheduling data and software
-
-The complete numerical inputs for the scheduling analyses are already inside the reviewer ZIP. The [scheduling guide](new/section5/README.md) maps each table to its raw execution or verifier ledger, the training folds, the two score-prior fits and the generated outputs. Use `python3 run.py --scheduling-only --output schedule-results` to run this part independently. No new candidate generation or verifier inference is needed.
 
 
 The [snapshot and engine audit](new/snapshot-audit/README.md) records identities, complete-result fingerprints and execution outcomes. Its offline check reads only the redistributable records. For SQL execution from the original strings, the module explains how to obtain the original upstream archive and database files.
@@ -92,9 +86,6 @@ All 3,377 successful slots matched the contract study's arity, row count, ordere
 python3 "$ART/source/flash/prepare.py" . .
 python3 "$ART/source/flash/forward.py" ledger "$FLASH" prompts.jsonl groups.jsonl
 python3 "$ART/source/check_public.py" qwen .
-# Optional timing on the four prespecified contested questions
-python3 "$ART/source/flash/clock.py" . "$FLASH" timing
-
 # OmniSQL on Spider 2.0-Lite
 python3 "$ART/source/flash/cross_source/score.py" omni "$FLASH" omni/inputs-v2.jsonl groups.jsonl
 python3 "$ART/source/check_public.py" omni .
@@ -104,24 +95,22 @@ python3 "$ART/source/flash/cross_source/score.py" luthor "$FLASH" generated/pool
 python3 "$ART/source/check_public.py" luthor .
 ```
 
-### LEVER individual scores and fresh device times
+### LEVER individual scores
 
-In a new directory, save the authors' verification ZIP as `lever.zip` and the Yale release as `spider_data.zip`. For the model path, put the official checkpoint files in its subdirectory `lever-model` including the 891,697,151-byte `pytorch_model.bin` (SHA-256 `702bf7547170b2f912e186f4ad9375ef1d6d06f6266fcbdd67f037a2734992bf`). Use a compatible remote worker. The original singleton used Python 3.13, PyTorch 2.15.0, Transformers 4.57.6, pandas 3.1.1, sentencepiece 0.2.3 and MPS. The SQL recipe runs on CPU. It checks the original archive and member hashes, 20 image hashes, ordered slots and generator priors. A two-second bound and a 200,000-row cap are part of the historical interface.
+In a new directory, save the authors' verification ZIP as `lever.zip` and the Yale release as `spider_data.zip`. For the model path, put the official checkpoint files in its subdirectory `lever-model` including the 891,697,151-byte `pytorch_model.bin` (SHA-256 `702bf7547170b2f912e186f4ad9375ef1d6d06f6266fcbdd67f037a2734992bf`). Use a compatible remote worker. The SQL recipe runs on CPU. It checks the original archive and member hashes, 20 image hashes, ordered slots and generator priors. A two-second bound and a 200,000-row cap are part of the historical interface.
 
 ```sh
 python "$ART/source/lever/capture.py" spider_data.zip lever.zip
 python "$ART/source/check_public.py" lever .
-python "$ART/source/lever/score.py" --device mps
+python "$ART/source/lever/score.py" --device cuda
 python "$ART/source/check_public.py" lever .
-python "$ART/source/lever/tokens.py" . . lever-clock-input.jsonl
-python "$ART/source/lever/clock.py" . timing
 ```
 
-The first comparison checks execution classes and opacity flags. After `score.py`, the same comparison additionally reports fresh score-vector and winner agreement. The tokenizer stage recreates the 512-token truncated inputs, length-sorted batches and the 20-question clock seal. The historical singleton clock uses a resident model, MPS synchronization and an independent complete reference per question. Numeric differences on other devices require reporting the new reference and new bills.
+The first comparison checks execution classes and opacity flags. After `score.py`, the same comparison additionally reports fresh score-vector and winner agreement. Numeric differences on other devices require reporting the new reference and new bills.
 
 ### GradeSQL candidate scores
 
-The [TACO-US pilot](new/gradesql/README.md) uses four Qwen2.5-Coder-1.5B-Instruct draws and GradeSQL’s 7B BIRD adapter. Separate acquisition code reconstructs the original schema shortlists and scores. The [Spider confirmation](new/gradesql-7b/README.md) uses eight original OmniSQL-7B candidates from the upstream prediction archive and the 7B Spider adapter. For both, only anonymous numeric decisions, fingerprints, code and acquisition instructions enter the reviewer package. The Spider source recipe pins the original ordered prediction member, Yale images, base model, adapter and native GradeSQL scoring routine. The confirmation includes an independent enumeration of possible winners and a stricter cross-text delivery test. [GradeSQL ranking code](https://github.com/sisinflab/GradeSQL/blob/9b59d6ca2f5944d22f6d375e097779163c99da21/src/test_time_scaling/test_time_scaling.py) · [GradeSQL Spider adapter](https://huggingface.co/sisinflab-ai/GradeSQL-7B-ORM-Spider/tree/dd120fed388875277e0a79d5061171ae438e28a3)
+The [Spider confirmation](new/gradesql-7b/README.md) uses eight original OmniSQL-7B candidates from the upstream prediction archive and the 7B Spider adapter. Only anonymous numeric decisions, fingerprints, code and acquisition instructions enter the reviewer package. The Spider source recipe pins the original ordered prediction member, Yale images, base model, adapter and native GradeSQL scoring routine. The confirmation includes an independent enumeration of possible winners and a stricter cross-text delivery test. [GradeSQL ranking code](https://github.com/sisinflab/GradeSQL/blob/9b59d6ca2f5944d22f6d375e097779163c99da21/src/test_time_scaling/test_time_scaling.py) · [GradeSQL Spider adapter](https://huggingface.co/sisinflab-ai/GradeSQL-7B-ORM-Spider/tree/dd120fed388875277e0a79d5061171ae438e28a3)
 
 ### External SQLite voting
 
@@ -139,21 +128,15 @@ For the additional 32 eight-draw pools, start from another fresh acquisition. Ru
 python "$ART/source/external/frame.py"
 python "$ART/source/external/generator.py" plan
 python "$ART/source/external/generator.py" generate --model "$FLASH" --helpers "$ART/source/external/sampling"
-python "$ART/source/external/experiment.py" --clock
+python "$ART/source/external/experiment.py"
 python "$ART/source/check_public.py" external .
 ```
-
-`--clock` adds ten real services per question/cache/target. It can take substantially longer than the offline path. Start with an empty measurement ledger for a new clock. The eight-draw rows are independently analyzable from the shipped slot classes even if regeneration yields different SQL.
 
 ## Checks, limits and submission access
 
 The default offline command reconstructs 99,558 historical paired bills from recorded evidence and runs the follow-up checks. Its public-candidate subset reconstructs 98,182 paired bills, including the 85-execution Spider voting difference, the 610-score LEVER difference and equal prepaid minima for the two published Flash candidate panels (239 and 128 scores). Neither mode launches model inference.
 
 The SQL-level procedures above start from publisher inputs or a hash-matched generated pool. In the separate 32-question TableQA voting panel, we matched all 256 retained SQL strings and all 256 completions to the original slot hashes. Fresh execution also matched the published completion status, column widths, row counts and native and complete-result groupings on every question. The released observations support policy replay even when the original generated strings cannot be recovered. The 160-question CUDA TableQA extension has its own generation and scoring instructions.
-
-## Fixed source-order proposition
-
-The original proof and numerical audit were recorded at `228a83e2f41103bf079e1429a46066144a383dd8`, after the 120 GradeSQL-Spider requests were scored. The proof is included at `math/SOURCE_ORDER.md`. The checker reuses the previously distributed ledger and paired bills in `new/gradesql-7b/evidence/` and reads no external source. It tests 75 equality patterns for one through five distinct scoring keys, including ties, and rechecks the four empirical table rows against the original prefix costs.
 
 ## External BIRD purchase order
 
@@ -162,10 +145,6 @@ The [BIRD module](new/bird-purchase-order/README.md) packages the final numerica
 ## Retrospective position controls on BIRD
 
 The [position-control module](new/bird-position/README.md) uses the preceding numeric records verbatim. Two certificate implementations check 914 and 414 possible promotions for observed and guarded rows, respectively. The outputs include rational expected bills, paired database intervals, the leave-one-database-out contrasts and every triggered question's bill for each promotion. No additional inference enters this comparison.
-
-## LEVER starting from published previews
-
-The [cache-purchase trial](new/lever-cache-purchase/README.md) ships the two physical RTX 3070 replicates, independent same-device exhaustive reference, frozen rules, purchase and delivery replayer, and the original acquisition scripts. It reuses the 100 existing requests in the adjacent 5080 module. NumPy is needed only for the included LEVER purchase-trial analysis in the combined offline run. The [fresh-clock recipe](new/lever-cache-purchase/REPRODUCE.md) identifies all eight companion files and the original noncommercial LEVER release and Spider inputs. For the two short-preview examples, `short_previews.py` reads the pinned LEVER ZIP, matches the publisher strings to the timed slot fingerprints and recounts the successful one-row integer-zero previews and distinct headings. The offline run verifies the error-candidate bounds and measured contributions from the archived paid scores and clocks.
 
 The [BIRD execution-vote transfer](new/bird-vote-transfer/README.md) uses the same 1,534 question/evidence arrivals and original database image hashes as the BIRD score-order census. Its numerical tape distinguishes native vote groups, complete delivered results and delivered texts. The [acquisition recipe](new/bird-vote-transfer/source/ACQUIRE.md) combines pinned upstream files with two included earlier arrays of per-slot fingerprints, work counts and statuses. The [comparison protocol](new/bird-vote-transfer/PROTOCOL.md) specifies the transported Spider interface and the publisher-native output audit.
 

@@ -1,4 +1,4 @@
-"""Assemble the published result-shape table. The source supplement called it Table 13."""
+"""Assemble the published result-shape table."""
 import csv
 
 SHAPES = (
@@ -16,7 +16,7 @@ def csv_rows(path):
         return list(csv.DictReader(stream))
 
 
-def table_a6(out):
+def table5(out):
     voting = {(r["panel"], r["shape"]): r for r in csv_rows(out / "vote/by-shape.csv")}
     lever = {r["shape"]: r for r in csv_rows(out / "scored/shape.csv") if r["dataset"] == "LEVER"}
     result = []
@@ -31,7 +31,7 @@ def table_a6(out):
         raise ValueError("A voting category outside the published table has observations")
     if int(lever["unknown"]["n"]):
         raise ValueError("LEVER includes winners with unknown shape")
-    with (out / "table-a6.csv").open("w", newline="") as stream:
+    with (out / "table-5.csv").open("w", newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(["winning_result", "spider_positive", "spider_total", "bird_positive", "bird_total",
                          "lever_positive", "lever_total"])

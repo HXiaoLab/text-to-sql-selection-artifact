@@ -1,22 +1,9 @@
-"""Build Figure 2 from the GradeSQL ledger projection.
-
-Run python3 selection_workflow.py next to main.tex, optionally with --output DIR.
-The source is a native, uncompressed diagrams.net graph. The static and animated
-SVGs use the same nodes, labels and connected edges. PDF export needs rsvg-convert
-(from librsvg). After moving existing objects in diagrams.net, --from-drawio FILE
-renders the edited graph. The original slots in the ledger are zero-based.
-"""
-import argparse
-import json
+"""Small diagrams.net to SVG renderer for Figure 2."""
 import math
-import os
-import subprocess
 import xml.etree.ElementTree as ET
-from itertools import product
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-STEM = "selection-workflow"
 W, H = 480, 314
 POINTS_PER_UNIT = .5
 INK, MUTED = "#32292F", "#5D5056"
@@ -25,40 +12,6 @@ APRICOT, OCHRE, OCHRE_LINE = "#FFF0D9", "#6C451C", "#BF8846"
 ANS_BAND, PLUM = "#F8F3FA", "#634172"
 SQL_BAND, RUST = "#FFF5F1", "#813D34"
 WHITE = "#FFFFFF"
-
-
-def verified_sequence():
-    data = json.loads((HERE / "figure-data/selection-workflow.json").read_bytes())
-    slots = data["slot_keys"]
-    keys = list(dict.fromkeys(slots))
-    scores = {int(k): v for k, v in data["scores_by_key"].items()}
-    evidence = data["results_by_text"]
-    assert data["q"] == 1453 and data["family"] == "real_estate_rentals"
-    assert len(slots) == 8 and len(keys) == len(evidence) == 7
-    assert len({e["result"] for e in evidence}) == 1
-    assert all(e["rows"] == 1 and e["stable"] and e["conservative"] for e in evidence)
-    # To make an unknown key win, set it to its upper bound and all other
-    # unknowns to their lower bounds. Enumerating corners therefore suffices.
-    trace = []
-    for count in range(len(keys) + 1):
-        visible = {k: scores[k] for k in keys[:count]}
-        free = keys[count:]
-        winners = set()
-        for ends in product((0., 1.), repeat=len(free)):
-            complete = {**visible, **dict(zip(free, ends))}
-            winners.add(max(range(len(slots)), key=lambda i: (complete[slots[i]], -i)))
-        if len(winners) == 1:
-            break
-        key = keys[count]
-        trace.append((slots.index(key) + 1, scores[key]))
-    observed = data["observed"]
-    assert observed["result_paid"] == observed["strict_result_paid"] == 0
-    assert observed["result_slot"] == 0 and len(trace) == observed["text_paid"] == 3
-    winner = next(iter(winners))
-    assert winner == observed["text_slot"] == observed["reference_slot"] == 2
-    assert observed["full_v"] == len(keys)
-    letters = [chr(ord("A") + keys.index(key)) for key in slots]
-    return letters, trace, observed["result_slot"] + 1, winner + 1
 
 
 def n(value):
@@ -118,60 +71,6 @@ class Graph:
             ET.SubElement(geom, "mxPoint", {"as": "offset", **attrs(x=0, y=dy)})
 
 
-def graphic():
-    letters, trace, answer_slot, sql_slot = verified_sequence()
-    g = Graph()
-
-    # Each SQL cell and message is an editable, independently selectable
-    # native object. Message endpoints are anchored to the actor lifelines.
-    sample = g.node("case-evidence", 1, 1, 478, 55, fill="#FFFAF2", stroke=OCHRE_LINE, sw=1.3, radius=5)
-    g.label("case-counts", 10, 2, 282, 22, f"{len(letters)} slots · {len(set(letters))} distinct SQL texts",
-            size=16.5, bold=True, parent=sample)
-    g.label("case-id", 300, 2, 167, 22, "Spider rental Q1453", size=15, color=MUTED,
-            align="right", parent=sample)
-    strip = g.group("ordered-texts", 11, 26, 224, 22, sample)
-    for i, letter in enumerate(letters):
-        repeated = letters.count(letter) > 1
-        g.node(f"slot-{i+1}", 28*i, 0, 28, 22, parent=strip, value=letter, fontStyle=1,
-               fontSize=16, fontColor=OCHRE if repeated else MUTED, fill=APRICOT if repeated else WHITE,
-               stroke=OCHRE_LINE if repeated else HAIR, sw=1)
-    row = g.label("row-count", 286, 25, 175, 24, "1 shared result row", size=16, bold=True,
-                  color=OCHRE, align="center", parent=sample)
-    g.edge("shared-row", strip, row, (1, .5), (0, .5), color=OCHRE, sw=1.5)
-
-    # Both colored bands start from the common cache and fixed slot priority.
-    g.node("answer-band", 1, 91, 478, 52, fill=ANS_BAND, radius=5)
-    g.node("sql-band", 1, 149, 478, 136, fill=SQL_BAND, radius=5)
-    actor_y, actor_height = 64, 215
-    for who, cx, w, name in (("client", 52, 86, "Client"), ("selector", 225, 95, "Selector"),
-                             ("verifier", 432, 85, "Verifier")):
-        actor = g.group(who, cx-w/2, actor_y, w, actor_height)
-        g.node(who+"-lifeline", w/2-.01, 21, .02, actor_height-21, "line",
-               stroke=HAIR, sw=1.4, parent=actor, direction="south", dashed=1, dashPattern="3 3")
-        g.node(who+"-head", 0, 0, w, 22, fill=WHITE, stroke=HAIR, sw=1, radius=4, parent=actor,
-               value=name, fontSize=16.5, fontStyle=1)
-
-    def message(key, source, target, y, label, fill, color, *, reply=False):
-        at = (.5, (y-actor_y)/actor_height)
-        g.edge(key, source, target, at, at, color=color, dash=reply, sw=1.6, value=label,
-               size=15.5, bg=fill, bold=reply)
-
-    g.label("answer-mode", 54, 96, 169, 23, "Same answer", 18, True, PLUM, "center")
-    g.label("answer-score-count", 231, 96, 196, 23, "0 paid scores", 17, True, PLUM, "center")
-    message("answer-delivery", "selector", "client", 129, f"Return slot {answer_slot}", ANS_BAND, PLUM)
-
-    g.label("sql-mode", 54, 156, 169, 23, "Same SQL text", 18, True, RUST, "center")
-    g.label("sql-score-count", 54, 178, 169, 22, f"{len(trace)} paid scores", 16.5, False, RUST, "center")
-    for i, (slot, score) in enumerate(trace):
-        y = 161 + 40*i
-        message(f"request-{i+1}", "selector", "verifier", y, f"Score slot {slot}", SQL_BAND, RUST)
-        message(f"reply-{i+1}", "verifier", "selector", y+17, f"{score:g}", SQL_BAND, RUST, reply=True)
-    message("sql-delivery", "selector", "client", 273, f"Return slot {sql_slot}", SQL_BAND, RUST)
-    g.label("tie-rule", 2, 291, 475, 21, "The first slot to score 1 wins even if later slots tie.",
-            size=15.5, color=MUTED)
-    return g.file
-
-
 def styles(cell):
     return dict(item.split("=", 1) for item in cell.get("style", "").split(";") if "=" in item)
 
@@ -184,11 +83,8 @@ def export_svg(mxfile, animate=False):
                      height=f"{n(float(model.get('pageHeight'))*POINTS_PER_UNIT)}pt",
                      viewBox=f"0 0 {model.get('pageWidth')} {model.get('pageHeight')}",
                      role="img", attrib={"aria-labelledby": "svg-title svg-desc"})
-    ET.SubElement(svg, "title", id="svg-title").text = "GradeSQL scoring trace for Spider rental question 1453"
-    ET.SubElement(svg, "desc", id="svg-desc").text = (
-        "Eight ordered candidate slots contain seven distinct SQL texts. All return the same "
-        "single row. Answer preservation returns slot 1 "
-        "without scoring. Text preservation returns slot 3 after verifier scores of 0, 0 and 1 for slots 1 through 3.")
+    ET.SubElement(svg, "title", id="svg-title")
+    ET.SubElement(svg, "desc", id="svg-desc")
     ET.SubElement(svg, "rect", width="100%", height="100%", fill=WHITE)
     children = {}
     for cell in cells.values():
@@ -310,25 +206,3 @@ def export_svg(mxfile, animate=False):
 def write_xml(root, path):
     ET.indent(root, space="  ")
     ET.ElementTree(root).write(path, encoding="utf-8", xml_declaration=True)
-
-
-def draw(directory, existing=None):
-    directory.mkdir(parents=True, exist_ok=True)
-    if existing:
-        graph = ET.parse(existing).getroot()
-    else:
-        graph = graphic()
-        write_xml(graph, directory / f"{STEM}.drawio")
-    for suffix, animated in [("", False), ("-animated", True)]:
-        write_xml(export_svg(graph, animated), directory / f"{STEM}{suffix}.svg")
-    subprocess.run(["rsvg-convert", "--format=pdf", "-o", str(directory / f"{STEM}.pdf"),
-                    str(directory / f"{STEM}.svg")], check=True,
-                   env={**os.environ, "SOURCE_DATE_EPOCH": "946684800"})
-
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=HERE)
-    parser.add_argument("--from-drawio", type=Path, help="Render an edited, uncompressed native diagram.")
-    opts = parser.parse_args()
-    draw(opts.output, opts.from_drawio)

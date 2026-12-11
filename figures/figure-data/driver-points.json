@@ -1,5 +1,6 @@
 {
   "source": "OmniSQL-7B Spider test, entry 1607 (car_racing)",
+  "proof_source": "f9d8fa4c27bd15281d3639cd1106af291371401b:topics/identity-vote/results/checks.json#physical",
   "question": "How many drivers have points smaller than 150?",
   "sql_predicates": [
     "Points < 150",

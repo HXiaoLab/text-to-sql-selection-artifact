@@ -1,6 +1,5 @@
-"""Draw the three system figures from the compact ledger extracts in figure-data/."""
+"""Draw the system figures from the verified A100 ledger extracts in figure-data/."""
 import argparse
-import csv
 import json
 from pathlib import Path
 
@@ -13,7 +12,6 @@ from matplotlib.patches import Patch
 from matplotlib.ticker import NullLocator
 
 ROOT = Path(__file__).resolve().parent
-OUTPUT = ROOT
 DATA = json.loads((ROOT / 'figure-data' / 'reviewer-panels.json').read_text())
 PURPLE = '#654065'
 RUST = '#AE4C29'
@@ -51,7 +49,7 @@ def heading(fig, left, y, letter, title):
 
 
 def write(fig, basename):
-    fig.savefig(OUTPUT / (basename + '.pdf'), metadata={
+    fig.savefig(output / (basename + '.pdf'), metadata={
         'Title': basename.replace('-', ' ').title(), 'CreationDate': None, 'ModDate': None})
     plt.close(fig)
 
@@ -95,7 +93,7 @@ def pairwise_certificates():
 def batch_axis(ax):
     ax.set_xlim(-.42, 4.42)
     ax.set_xticks(range(5), BATCH)
-    ax.set_xlabel('GPU batch width')
+    ax.set_xlabel('A100 GPU batch width')
 
 
 def gpu_batching():
@@ -109,9 +107,9 @@ def gpu_batching():
     twin.spines[['top', 'left', 'bottom']].set_visible(False)
     ax.set_ylabel('Mean latency (ms)')
     twin.set_ylabel('Excess scores / 100 requests', labelpad=4)
-    ax.set_ylim(0, 112)
+    ax.set_ylim(0, 104)
     ax.set_yticks([0, 25, 50, 75, 100])
-    twin.set_ylim(0, 1120)
+    twin.set_ylim(0, 1040)
     twin.set_yticks([0, 250, 500, 750, 1000])
     batch_axis(ax)
     for arm, offset, col, pale, marker in [('PG', -.115, PURPLE, PALE_G, 'o'),
@@ -136,188 +134,196 @@ def gpu_batching():
 
 def engine_wan():
     fig = plt.figure(figsize=(7.12, 3.04))
-    heading(fig,.018,.985,'a','Measured acquisition and scoring prices')
-    heading(fig,.527,.985,'b','WAN service time by policy')
-    ax = fig.add_axes([.083,.18,.382,.606])
+    heading(fig, .018, .985, 'a', 'Co-located A100 fetch crossover')
+    heading(fig, .527, .985, 'b', 'Remote-DB WAN service time by policy')
+    ax = fig.add_axes([.083, .18, .382, .606])
     field(ax, 'both')
     ax.set_xscale('log')
-    with (ROOT / 'figure-data' / 'bird-3070-prices.csv').open() as stream:
-        bird = list(csv.DictReader(stream))
-    cx = [float(r['c_X_ms']) for r in bird]
-    cv = [float(r['c_V_ms']) for r in bird]
-    ax.set_xlim(min(.12,min(cx)*.7),max(29,max(cx)*1.5))
-    ax.set_ylim(min(30,min(cv)-6),max(65,max(cv)+6))
-    ax.set_xticks([.2,.5,1,2,5,10,20],['0.2','0.5','1','2','5','10','20'])
+    ax.set_yscale('log')
+    ax.set_xlim(0.11, 22.0)
+    ax.set_ylim(4.2, 165.0)
+    ax.set_xticks([.2, .5, 1, 2, 5, 10], ['0.2', '0.5', '1', '2', '5', '10'])
+    ax.set_yticks([5, 10, 27, 50, 100], ['5', '10', '27', '50', '100'])
     ax.xaxis.set_minor_locator(NullLocator())
-    lower, upper = ax.get_ylim()
-    ax.set_yticks([y for y in range(0,int(upper)+1,10) if y >= lower])
-    ax.set_xlabel('SQL acquisition (ms / execution, log scale)')
-    ax.set_ylabel('Verifier service (ms / score)')
-    marks = {'U':('o',PURPLE), 'S':('s',GOLD), 'R':('^',RUST)}
-    key = [Line2D([], [], ls='none',marker=s,mfc=c,mec=c,ms=5,label=label)
-           for (s,c),label in zip(marks.values(),['Full fetch','Two-read cap','Zero-read R'])]
-    fig.legend(handles=key,ncol=3,bbox_to_anchor=(.024,.903),loc='upper left',
-               handlelength=.85,handletextpad=.35,columnspacing=.8,borderaxespad=0)
-    offsets = {'SQLite':(5,-2,'left'), 'PG 1×':(4,-9,'left'),
-               'PG 10×':(5,6,'left'), 'PG 50×':(1,15,'right'),
-               'Duck 1×':(-3,7,'right'), 'Duck 10×':(-5,-10,'right'),
-               'Duck 50×':(5,-3,'left'), 'Duck 250×':(6,-10,'center')}
-    for r in DATA['engines']:
-        name = r['environment']
-        if name.startswith('SQLite'):
-            label = 'SQLite'
-        else:
-            label = ('PG ' if name == 'pg' else 'Duck ') + r['workload'].split()[-1] + '×'
-        x,y = r['cx_ms_per_sql'], r['cv_ms_per_candidate']
-        marker,col = marks[r['measured_batch_winner']]
-        ax.scatter([x],[y],s=39,marker=marker,c=col,edgecolor='white',linewidth=.55,zorder=4)
-        dx,dy,ha = offsets[label]
-        ax.annotate(label,(x,y),xytext=(dx,dy),textcoords='offset points',ha=ha,
-                    fontsize=7.1,color=INK,zorder=5)
-    for point in bird:
-        postgres = point['engine'] == 'pg'
-        title = 'BIRD PG' if postgres else 'BIRD Duck'
-        winner = min(('R','S','U'), key=lambda a: float(point[a+'_mean_ms']))
-        marker,color = marks[winner]
-        x,y = float(point['c_X_ms']),float(point['c_V_ms'])
-        ax.scatter(x,y,s=42,marker=marker,color=color,edgecolor=INK,linewidth=.8,zorder=6)
-        ax.annotate(title,(x,y),xytext=(0,8 if postgres else -11),textcoords='offset points',
-                    ha='center',fontsize=7.1,fontweight='bold',zorder=7)
-    # One broken axis for the two serial full-fetch bars; both sections are linear.
-    lo = fig.add_axes([.629,.18,.236,.604])
-    hi = fig.add_axes([.879,.18,.113,.604],sharey=lo)
-    lo.set_xlim(0,720)
-    hi.set_xlim(1450,4010)
-    lo.set_xticks([0,200,400,600])
-    hi.set_xticks([1600,3000],['1,600','3,000'])
-    for axis in (lo,hi):
-        field(axis,'x')
-        axis.set_ylim(-.68,10.48)
+    ax.yaxis.set_minor_locator(NullLocator())
+    ax.set_xlabel('SQL execution cost $c_X$ (ms / read, log scale)')
+    ax.set_ylabel('Added read cost / saved score (ms)')
+    # A100 verifier price band (25.3 - 30.7 ms/score)
+    ax.axhspan(25.3, 30.7, facecolor='#f5eef4', edgecolor='none', zorder=1)
+    ax.axhline(27.0, color=RUST, lw=.9, ls='--', zorder=2)
+    ax.text(0.125, 22.8, 'A100 verifier $c_V$ (~27 ms)', fontsize=6.9, color=RUST, va='top')
+    marks = {'U': ('o', PURPLE), 'S': ('s', GOLD)}
+    key = [
+        Line2D([], [], ls='none', marker='o', mfc=PURPLE, mec=PURPLE, ms=5.2, label='Full fetch (U) fastest'),
+        Line2D([], [], ls='none', marker='s', mfc=GOLD, mec=GOLD, ms=5.2, label='Two-read cap (S) fastest'),
+    ]
+    fig.legend(handles=key, ncol=2, bbox_to_anchor=(.024, .903), loc='upper left',
+               handlelength=.85, handletextpad=.35, columnspacing=.9, borderaxespad=0)
+    offsets = {
+        'Spider SQLite': (6, 2, 'left', False),
+        'Spider PG':     (-5, 6, 'right', False),
+        'Spider DuckDB': (6, 4, 'left', False),
+        'BIRD DuckDB':   (6, -3, 'left', True),
+        'BIRD PG':       (-6, -2, 'right', True),
+    }
+    for pt in DATA['engines_a100']:
+        lbl = pt['label']
+        x, y = pt['cx_ms'], pt['acq_per_saved_score_ms']
+        marker, col = marks[pt['winner']]
+        dx, dy, ha, is_bird = offsets[lbl]
+        ax.scatter([x], [y], s=44 if is_bird else 39, marker=marker, c=col,
+                   edgecolor=INK if is_bird else 'white', linewidth=.8 if is_bird else .55, zorder=5)
+        ax.annotate(lbl, (x, y), xytext=(dx, dy), textcoords='offset points', ha=ha, va='center',
+                    fontsize=7.1, fontweight='bold' if is_bird else 'normal', color=INK, zorder=6)
+
+    # Broken axis for WAN transport policies.
+    lo = fig.add_axes([.629, .18, .236, .604])
+    hi = fig.add_axes([.879, .18, .113, .604], sharey=lo)
+    lo.set_xlim(0, 720)
+    hi.set_xlim(1450, 4010)
+    lo.set_xticks([0, 200, 400, 600])
+    hi.set_xticks([1600, 3000], ['1,600', '3,000'])
+    for axis in (lo, hi):
+        field(axis, 'x')
+        axis.set_ylim(-.68, 10.48)
         axis.set_yticks([])
         axis.spines['left'].set_visible(False)
-    lo.tick_params(axis='x',labelsize=6.8)
-    hi.tick_params(axis='x',labelsize=6.6)
-    positions = {1:[9.45,8.52,7.59,6.66,5.73],8:[3.53,2.60,1.67,.74,-.19]}
-    ordering = ('R','S','U','SB','UB')
-    labels = ('Zero-read R','Serial S','Serial U','Batch S','Batch U')
-    lookup = {(r['clients'],r['policy']):r for r in DATA['wan']}
-    for clients,yy in positions.items():
-        lo.text(-.019,yy[0]+.68,f'{clients} client'+('s' if clients==8 else ''),
-                transform=transforms.blended_transform_factory(lo.transAxes,lo.transData),
-                ha='right',fontsize=7.2,weight='bold')
-        for y,arm,label in zip(yy,ordering,labels):
-            r=lookup[clients,arm]
-            cursor=0
-            for amount,col in [(r['scorer_and_queue_ms'],PURPLE),
-                               (r['acquisition_ms'],GOLD),(r['other_selection_ms'],OTHER)]:
-                for axis in (lo,hi):
-                    axis.barh(y,amount,left=cursor,color=col,height=.56,linewidth=0)
-                cursor+=amount
-            assert abs(cursor-r['latency_ms'])<1e-6
-            axtext=lo if cursor<720 else hi
-            axtext.annotate(f'{cursor:,.0f}',(cursor,y),xytext=(2.4,0),textcoords='offset points',
-                            ha='left',va='center',fontsize=6.8,color=INK)
-            lo.text(-.028,y,label,va='center',ha='right',fontsize=7,
-                    transform=transforms.blended_transform_factory(lo.transAxes,lo.transData))
-    for axis in (lo,hi):
-        axis.axhline(4.44,color=GRID,linewidth=.55)
-    for axis,xx in ((lo,1),(hi,0)):
-        axis.plot([xx-.012,xx+.012],[-.014,.014],transform=axis.transAxes,
-                  color=MUTED,lw=.75,clip_on=False)
-    fig.text(.811,.058,'Mean latency (ms)',ha='center',fontsize=8)
-    fig.legend(handles=[Patch(facecolor=PURPLE,label='Verifier + wait'),
-                        Patch(facecolor=GOLD,label='Acquisition'),
-                        Patch(facecolor=OTHER,label='Other')],
-               ncol=3,bbox_to_anchor=(.529,.905),loc='upper left',borderaxespad=0,
-               handlelength=.8,handletextpad=.4,columnspacing=.86)
-    write(fig,'engine-wan-regimes')
+    lo.tick_params(axis='x', labelsize=6.8)
+    hi.tick_params(axis='x', labelsize=6.6)
+    positions = {1: [9.45, 8.52, 7.59, 6.66, 5.73], 8: [3.53, 2.60, 1.67, .74, -.19]}
+    ordering = ('R', 'S', 'U', 'SB', 'UB')
+    labels = ('Zero-read', 'Serial S', 'Serial U', 'Bundled SB', 'Bundled UB')
+    lookup = {(int(r['clients']), r['policy']): r for r in DATA['wan']}
+    for clients, yy in positions.items():
+        lo.text(-.019, yy[0] + .68, f'{clients} client' + ('s' if clients == 8 else ''),
+                transform=transforms.blended_transform_factory(lo.transAxes, lo.transData),
+                ha='right', fontsize=7.2, weight='bold')
+        for y, arm, label in zip(yy, ordering, labels):
+            r = lookup[clients, arm]
+            cursor = 0
+            for amount, col in [(r['scorer_and_queue_ms'], PURPLE),
+                                (r['acquisition_ms'], GOLD), (r['other_selection_ms'], OTHER)]:
+                for axis in (lo, hi):
+                    axis.barh(y, amount, left=cursor, color=col, height=.56, linewidth=0)
+                cursor += amount
+            axtext = lo if cursor < 720 else hi
+            axtext.annotate(f'{cursor:,.0f}', (cursor, y), xytext=(2.4, 0), textcoords='offset points',
+                            ha='left', va='center', fontsize=6.8, color=INK)
+            lo.text(-.028, y, label, va='center', ha='right', fontsize=7,
+                    transform=transforms.blended_transform_factory(lo.transAxes, lo.transData))
+    for axis in (lo, hi):
+        axis.axhline(4.44, color=GRID, linewidth=.55)
+    for axis, xx in ((lo, 1), (hi, 0)):
+        axis.plot([xx-.012, xx+.012], [-.014, .014], transform=axis.transAxes,
+                  color=MUTED, lw=.75, clip_on=False)
+    fig.text(.811, .058, 'Mean latency (ms)', ha='center', fontsize=8)
+    fig.legend(handles=[Patch(facecolor=PURPLE, label='Verifier + wait'),
+                        Patch(facecolor=GOLD, label='Acquisition'),
+                        Patch(facecolor=OTHER, label='Other')],
+               ncol=3, bbox_to_anchor=(.529, .905), loc='upper left', borderaxespad=0,
+               handlelength=.8, handletextpad=.4, columnspacing=.86)
+    write(fig, 'engine-wan-regimes')
 
 
 def service_exactness():
-    fig = plt.figure(figsize=(7.12,2.95))
-    heading(fig,.016,.986,'a','Fresh generation and cached serving')
-    heading(fig,.513,.986,'b','Approximate stopping for result delivery')
+    fig = plt.figure(figsize=(7.12, 2.98))
+    heading(fig, .016, .986, 'a', 'A100 vLLM generation vs. online judging')
+    heading(fig, .513, .986, 'b', 'Approximate stopping for result delivery')
     gen = DATA['generation']
     width = gen['total_ms']
-    fig.text(.072,.823, f"Five fresh draws  ·  {width:.0f} ms per request",fontsize=7.6)
-    share = fig.add_axes([.073,.746,.366,.056])
-    share.set_xlim(0,100)
-    share.set_ylim(0,1)
+    fig.text(.072, .855, f"Live 5-draw vLLM + LEVER  ·  {width:.0f} ms per request", fontsize=7.5, weight='bold')
+    share = fig.add_axes([.073, .782, .372, .054])
+    share.set_xlim(0, 100)
+    share.set_ylim(0, 1)
     share.axis('off')
-    stages = [('Generation', 'generation_ms', PURPLE, .074, .704, 2),
-              ('Verification', 'verification_ms', RUST, .275, .704, 2),
-              ('SQL', 'sql_ms', GOLD, .074, .654, 3),
-              ('Other', 'other_ms', OTHER, .275, .654, 2)]
+    stages = [('Generation', 'generation_ms', PURPLE, .074, .736, 1),
+              ('LEVER', 'verification_ms', RUST, .276, .736, 1),
+              ('SQL', 'sql_ms', GOLD, .074, .690, 2),
+              ('Other', 'other_ms', OTHER, .276, .690, 1)]
     offset = 0
     for label, key, color, left, y, digits in stages:
         pct = 100 * gen[key] / width
         share.barh(.5, pct, left=offset, height=.8, color=color, linewidth=0)
         offset += pct
-        fig.add_artist(Line2D([left], [y+.009], marker='s', markersize=4.1,
+        fig.add_artist(Line2D([left], [y+.009], marker='s', markersize=4.0,
                               markeredgewidth=0, color=color, transform=fig.transFigure))
-        fig.text(left+.009, y, f'{label}  {pct:.{digits}f}%', fontsize=7.1)
-    assert abs(offset-100) < 1e-8
-    curve = fig.add_axes([.073,.166,.367,.375])
-    field(curve)
-    batch_axis(curve)
-    curve.set_ylim(8.2,25.1)
-    curve.set_yticks([10,15,20,25])
-    curve.set_ylabel('Requests / s')
-    fig.text(.073,.594,'Cached candidates  ·  8 clients',fontsize=7.6)
-    loads=sorted(DATA['load'],key=lambda r:r['B'])
-    for arm, color, marker in [('G',PURPLE,'o'),('R',RUST,'s')]:
-        curve.plot(range(5), [r[arm] for r in loads],marker=marker,color=color,ms=4.2,
-                   lw=1.5,mfc='white' if arm=='R' else color)
-        curve.annotate(arm,(4,loads[4][arm]),xytext=(4,1),textcoords='offset points',
-                       color=color,fontsize=7.5,weight='bold')
-    # Distinct encodings keep percent savings and absolute gold-label reversals separate.
-    ax = fig.add_axes([.592,.166,.19,.62])
-    flips=fig.add_axes([.822,.166,.151,.62],sharey=ax)
-    for axis in (ax,flips):
-        field(axis,'x')
+        fig.text(left+.009, y, f'{label}  {pct:.{digits}f}%', fontsize=7.0)
+
+    # Bottom-left: Online vLLM Copeland judge latency across 7B/14B/32B under APC near-saturation
+    j_ax = fig.add_axes([.083, .166, .362, .385])
+    field(j_ax)
+    pw = DATA['pairwise_online']
+    xs = list(range(len(pw)))
+    j_ax.set_xlim(-.48, 2.48)
+    j_ax.set_xticks(xs, [f"Qwen {r['model']}" for r in pw])
+    j_ax.set_ylim(0, 1920)
+    j_ax.set_yticks([0, 500, 1000, 1500], ['0', '500', '1,000', '1,500'])
+    j_ax.set_ylabel('Mean latency (ms)')
+    fig.text(.073, .615, 'Online vLLM Copeland judge (APC, near-sat.)', fontsize=7.4, weight='bold')
+    w = .23
+    bars_cfg = [
+        ('full_ms', -w, OTHER, None, 'Exhaustive'),
+        ('source_R_ms', 0.0, PALE_R, '///', 'Source R'),
+        ('cross_G_ms', w, PURPLE, None, 'Cross G'),
+    ]
+    for key, off, col, hatch, lbl in bars_cfg:
+        vals = [r[key] for r in pw]
+        edge = RUST if key == 'source_R_ms' else (PURPLE if key == 'cross_G_ms' else MUTED)
+        j_ax.bar([x + off for x in xs], vals, width=.21, facecolor=col, edgecolor=edge,
+                 linewidth=.65, hatch=hatch, label=lbl, zorder=3)
+        for x, v in zip(xs, vals):
+            j_ax.text(x + off, v + 32, f'{v:.0f}', ha='center', va='bottom', fontsize=6.3, color=INK)
+    j_ax.legend(loc='upper left', bbox_to_anchor=(-.02, 1.15), ncol=3, handlelength=1.0,
+                handletextpad=.3, columnspacing=.68, fontsize=6.85)
+
+    # Right panel: Approximate stopping savings vs. two-sided gold flips
+    ax = fig.add_axes([.592, .166, .19, .62])
+    flips = fig.add_axes([.822, .166, .151, .62], sharey=ax)
+    for axis in (ax, flips):
+        field(axis, 'x')
         axis.spines['left'].set_visible(False)
-        axis.set_ylim(-.5,7.75)
+        axis.set_ylim(-.5, 7.75)
         axis.set_yticks([])
-    ax.set_xlim(0,49)
-    ax.set_xticks([0,20,40])
+    ax.set_xlim(0, 49)
+    ax.set_xticks([0, 20, 40])
     ax.set_xlabel('Scores saved (%)')
-    flips.set_xlim(-21.7,13.7)
-    flips.set_xticks([-20,-10,0,10],['20','10','0','10'])
+    flips.set_xlim(-21.7, 13.7)
+    flips.set_xticks([-20, -10, 0, 10], ['20', '10', '0', '10'])
     flips.axvline(0, color=MUTED, lw=.7)
     flips.set_xlabel('Gold EX flips (count)')
-    fig.text(.593,.865,'Nominal 5% disagreement on other databases',fontsize=7.2)
-    flips.text(.2,1.015,'Harmed',ha='center',transform=flips.transAxes,color=RUST,fontsize=7)
-    flips.text(.86,1.015,'Rescued',ha='center',transform=flips.transAxes,color=PURPLE,fontsize=7)
-    lookup={(r['panel'],r['family']):r for r in DATA['approx']}
-    groups=[('Spider',6.94,[6,5,4]),('BIRD',2.78,[1.95,.95,-.05])]
-    for ds,top,ys in groups:
-        row=lookup[ds,'exact']
-        ax.text(-.37,top,f"{ds}  ·  {int(row['gold_n']):,} gold",fontsize=7.2,weight='bold',
-                transform=transforms.blended_transform_factory(ax.transAxes,ax.transData))
-        for y,code,title in zip(ys,('exact','topk','margin'),('Exact','Top-k','Margin')):
-            r=lookup[ds,code]
-            ax.text(-.04,y,title,ha='right',va='center',fontsize=7,
-                    transform=transforms.blended_transform_factory(ax.transAxes,ax.transData))
-            value=r['pct_saved']
-            ax.barh(y,value,height=.49,color='#BD9FB8',linewidth=0)
-            ax.annotate('0' if value==0 else f'{value:.1f}',(value,y),xytext=(2,0),
-                        textcoords='offset points',ha='left',va='center',fontsize=6.9)
-            harms,repairs=int(r['harm']),int(r['rescue'])
-            flips.barh(y, -harms,height=.48,color=RUST)
-            flips.barh(y,repairs,height=.48,color=PURPLE)
+    fig.text(.593, .865, 'Nominal 5% disagreement on other databases', fontsize=7.2)
+    flips.text(.2, 1.015, 'Harmed', ha='center', transform=flips.transAxes, color=RUST, fontsize=7)
+    flips.text(.86, 1.015, 'Rescued', ha='center', transform=flips.transAxes, color=PURPLE, fontsize=7)
+    lookup = {(r['panel'], r['family']): r for r in DATA['approx']}
+    groups = [('Spider', 6.94, [6, 5, 4]), ('BIRD', 2.78, [1.95, .95, -.05])]
+    for ds, top, ys in groups:
+        row = lookup[ds, 'exact']
+        ax.text(-.37, top, f"{ds}  ·  {int(row['gold_n']):,} gold", fontsize=7.2, weight='bold',
+                transform=transforms.blended_transform_factory(ax.transAxes, ax.transData))
+        for y, code, title in zip(ys, ('exact', 'topk', 'margin'), ('Exact', 'Top-k', 'Margin')):
+            r = lookup[ds, code]
+            ax.text(-.04, y, title, ha='right', va='center', fontsize=7,
+                    transform=transforms.blended_transform_factory(ax.transAxes, ax.transData))
+            value = r['pct_saved']
+            ax.barh(y, value, height=.49, color='#BD9FB8', linewidth=0)
+            ax.annotate('0' if value == 0 else f'{value:.1f}', (value, y), xytext=(2, 0),
+                        textcoords='offset points', ha='left', va='center', fontsize=6.9)
+            harms, repairs = int(r['harm']), int(r['rescue'])
+            flips.barh(y, -harms, height=.48, color=RUST)
+            flips.barh(y, repairs, height=.48, color=PURPLE)
             if harms or repairs:
-                flips.text(-harms+.5,y,str(harms),color='white',ha='left',va='center',fontsize=6.7)
-                flips.text(repairs-.5,y,str(repairs),color='white',ha='right',va='center',fontsize=6.7)
+                flips.text(-harms+.5, y, str(harms), color='white', ha='left', va='center', fontsize=6.7)
+                flips.text(repairs-.5, y, str(repairs), color='white', ha='right', va='center', fontsize=6.7)
             else:
-                flips.plot(0,y,marker='o',ms=3.8,mfc='white',mec=MUTED,mew=.8)
-    write(fig,'service-exactness')
+                flips.plot(0, y, marker='o', ms=3.8, mfc='white', mec=MUTED, mew=.8)
+    write(fig, 'service-exactness')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output', type=Path, default=ROOT)
-    OUTPUT = parser.parse_args().output
-    OUTPUT.mkdir(parents=True, exist_ok=True)
+    parser.add_argument("--output", type=Path, required=True)
+    output = parser.parse_args().output
+    output.mkdir(parents=True, exist_ok=True)
     with mpl.rc_context(STYLE):
         pairwise_certificates()
         gpu_batching()

@@ -2,10 +2,9 @@
 import argparse
 from collections import Counter, defaultdict
 import math
-import os
 from pathlib import Path
 import numpy as np
-from common import intervals, lines, module, save_csv
+from common import intervals, lines, save_csv
 
 
 def grid(family):
@@ -134,8 +133,7 @@ def summarize(rows):
 
 
 def main(a,bird,spider_gold,out,panels):
-    os.environ["SQL_IDENTITY_OUTPUT"]=str(out);os.environ["SQL_IDENTITY_ARTIFACT"]=str(a)
-    lib=module(a/"new/section5/lever/replay.py","published_bounds")
+    import bounds as lib
     all_rows=[];folds=[];coverage=[]
     for panel in panels:
         r,f,c=run_panel(panel,questions(a,bird,spider_gold,panel),lib)

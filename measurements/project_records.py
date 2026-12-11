@@ -83,13 +83,6 @@ def project_verifier(folder, out):
             groups.append([key[0], questions[key], clusters[key[:2]], status, slot, mass, probability])
     save(out, "flash_groups", "panel question cluster frontier first_slot mass p_yes", groups)
 
-    clock = []
-    for p in records(folder / "clock.jsonl"):
-        db = ("qwen", p["db"])
-        clock.append([questions[db + (p["qid"],)], clusters[db], p["kind"], p["goal"], p["order"],
-                      len(p["x"]), len(p["v"]), p["ms"]])
-    save(out, "flash_clock", "question cluster kind target plan x v ms", clock)
-
     decisions = records(folder / "lever-decisions.jsonl.gz")
     shared = records(folder / "lever-shared.jsonl.gz")
     # Published LEVER score bootstrap traverses clusters in order of first occurrence.
@@ -105,17 +98,6 @@ def project_verifier(folder, out):
             mode, plan = mode_plan.split("/")
             rows.append(base + [mode, plan, len(arms["G"][1]), len(arms["R"][1])])
     save(out, "lever", "question cluster slots score_key plan g_v r_v", rows)
-
-    clock, baseline = [], {}
-    for p in records(folder / "lever-clock.jsonl"):
-        i, db = questions[p["id"]], clusters[p["db"]]
-        if p["type"] == "exhaustive":
-            clock.append([i, db, "reference", p["distinct"], p["ms"], 1, ""])
-            continue
-        base = baseline.setdefault(i, p["scored_slots"])
-        clock.append([i, db, p["goal"], p["V"], p["ms"], int(p["same_sql"]), int(base == p["scored_slots"])])
-    save(out, "lever_clock", "question cluster service v ms same_sql same_as_first_path", clock)
-
 
 def project_external(folder, out):
     measured = records(folder / "measurements.jsonl.gz")
@@ -138,7 +120,7 @@ def project_external(folder, out):
             draw_rows.append([qid, cluster, pos, text, int(row["status"][text] == "ok"), row["width"][text]])
     save(out, "tableqa8_draws", "question cluster draw literal success width", draw_rows)
 
-    costs, clocks = [], []
+    costs = []
     for p in measured:
         panel, key = p["panel"], p["id"]
         base = [panel, questions[(source(panel), key)], clusters[(source(panel), p["family"])]]
@@ -161,16 +143,8 @@ def project_external(folder, out):
                         continue
                     pair = schedules[f"{cache}-{plan}"]
                     costs.append(base + info + ["lexical", mode, cache, plan, pair["G"][0], pair["R"][0]])
-            for target in ("G", "R"):
-                order, observations = p["clock"][f"{cache}-{target}"]
-                assert len(order) == len(observations) == 10 and order[:8].count("f") == 4
-                assert order[-1] == order[-2]
-                for method, (_, selected, purchased) in zip(order, observations, strict=True):
-                    reference = p["counts"][f"{cache}-{target}-" + ("freq" if method == "f" else "source")]
-                    assert selected == reference[0] and purchased == len(reference[1])
-                clocks.append(base + [cache, target, order] + [r[0] for r in observations])
     save(out, "external", "panel question cluster orders_differ native_valid strict_valid key endpoint cache plan g_x r_x", costs)
-    save(out, "external_clock", "panel question cluster cache target order " + " ".join(f"ms{j}" for j in range(1,11)), clocks)
+
 
 
 if __name__ == "__main__":

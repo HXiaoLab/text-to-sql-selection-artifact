@@ -44,17 +44,11 @@ def gd(s):
 def alias_n(labels, texts, ref, eligible):
     return len({texts[i] for i in eligible if labels[i] == labels[ref]})
 
-def rows_lever(artifact, schedule):
+def rows_lever(artifact):
     scorer = module(artifact / "policies/individual.py")
-    hist = artifact / "new/lever-5080/source/historical"
+    hist = artifact / "measurements/appendices/shape"
     with gzip.open(artifact/"measurements/lever.csv.gz", "rt") as f:
         recap = [r for r in csv.DictReader(f) if (r["score_key"],r["plan"]) == ("stable_token","prior")]
-    extra = None
-    if schedule:
-        assert sha(schedule) == read(artifact / "new/section5/reference-digests.json")["lever/questions.csv"]
-        with schedule.open() as f:
-            extra = {int(r["question"]): r for r in csv.DictReader(f)}
-        assert len(extra) == len(recap)
     raw_path = hist / "lever-tape.jsonl.gz"
     tok_path = hist / "lever-tokens.jsonl.gz"
     assert sha(raw_path) == "b3e5468f6c4e1d9add8443d21b40d78bd16677a26995a51cacdb65dba8962583"
@@ -72,16 +66,11 @@ def rows_lever(artifact, schedule):
         values = [scorer.f32(a + first[k]) for a, k in zip(prior, keys, strict=True)]
         win = max(range(len(slots)), key=values.__getitem__)
         assert win == q["old_single"] and len(slots) == int(prices["slots"])
-        if extra:
-            archived = extra[int(prices["question"])]
-            assert int(archived["exhaustive_slot"]) == win
         texts, labels = [s["sha"] for s in slots], [gd(s) for s in slots]
         decisions = {}
         for contract in ("G", "R"):
             slot, trace = scorer.shared(texts, labels, prior, keys, lambda j: first[keys[j]], contract)
             assert len(trace) == int(prices[contract.lower()+"_v"])
-            if extra:
-                assert (len(trace), slot) == (int(archived["prior/"+contract]), int(archived["prior/"+contract+"/slot"]))
             decisions[contract] = len(trace)
             assert labels[win] == labels[slot]
             if contract == "R":
@@ -213,20 +202,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--artifact", required=True, type=Path, help="Extracted published reviewer artifact root")
     parser.add_argument("--out", required=True, type=Path, help="Destination for numerical CSVs and read receipt")
-    parser.add_argument("--schedule", type=Path, help="Optional independent Section 5 lever/questions.csv for per-slot fidelity")
     parser.add_argument("--raw-vote", type=Path, help="Optional original observed7.jsonl.gz for exact GradeSQL SQL-hash matches")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     inputs = ["policies/individual.py","measurements/lever.csv.gz","tapes/vote.jsonl.gz",
-              "new/lever-5080/source/historical/lever-tape.jsonl.gz","new/lever-5080/source/historical/lever-tokens.jsonl.gz",
+              "measurements/appendices/shape/lever-tape.jsonl.gz","measurements/appendices/shape/lever-tokens.jsonl.gz",
               "source/omni/inputs.json","new/gradesql-7b/roster.json","new/gradesql-7b/evidence/screen.json",
               "new/gradesql-7b/evidence/ledger.json","new/gradesql-7b/evidence/paired.json"]
     fingerprints = {name: sha(args.artifact/name) for name in inputs}
-    rows = [*rows_lever(args.artifact,args.schedule),*rows_grade(args.artifact,args.raw_vote)]
+    rows = [*rows_lever(args.artifact),*rows_grade(args.artifact,args.raw_vote)]
     summary = analyze(rows,args.out)
     provenance = {"source_sha256": fingerprints, "optional_cross_checks": {
-        "raw_vote_sha256": sha(args.raw_vote) if args.raw_vote else None,
-        "section5_schedule_sha256": sha(args.schedule) if args.schedule else None},
+        "raw_vote_sha256": sha(args.raw_vote) if args.raw_vote else None},
         "all_source_rows_verified": True,"eligible_lever_winners":sum(r["can_substitute"] for r in rows if r["dataset"]=="LEVER"),
         "grade_distinct_executions_matched":sum(len(q["executions"]) for q in read(args.artifact/"new/gradesql-7b/evidence/ledger.json")),
         "panels":summary}

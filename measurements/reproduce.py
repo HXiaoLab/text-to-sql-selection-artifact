@@ -1,14 +1,12 @@
-"""Recompute paired SQL execution costs, verifier costs, and service-time contrasts offline."""
+"""Recompute paired SQL execution costs, verifier costs, and group-score minima offline."""
 import csv
 import gzip
 import json
 import random
 from collections import Counter, defaultdict
-from itertools import combinations, islice
+from itertools import combinations
 from math import floor
-from operator import itemgetter
 from pathlib import Path
-from statistics import fmean
 
 HERE = Path(__file__).resolve().parent
 B = 10_000
@@ -131,45 +129,6 @@ def flash_results():
     return {"bills": costs, "enumeration": full}
 
 
-def mean_interval(values):
-    rng = random.Random(SEED)
-    return ci([fmean(rng.choices(values, k=len(values))) for _ in range(B)])
-
-
-def verifier_clocks():
-    lever = list(records("lever_clock"))
-    timed = [r for r in lever if r["service"] != "reference"]
-    qs = grouped(timed, "question")
-    delta, by_path = [], defaultdict(list)
-    for rows in qs.values():
-        arms = grouped(rows, "service")
-        diff = fmean(float(r["ms"]) for r in arms[("R",)]) - fmean(float(r["ms"]) for r in arms[("G",)])
-        delta.append(diff)
-        same = all(r["same_as_first_path"] == "1" for r in rows)
-        by_path["same_path" if same else "different_path"].append(diff)
-    lever_result = {"questions": len(qs), "timed_services": len(timed), "mean_R_minus_G_ms": fmean(delta),
-                    "cluster95_ms": mean_interval(delta), "different_delivered_text": sum(
-                        any(r["same_sql"] == "0" for r in group) for group in qs.values()),
-                    "exhaustive_V": add([r for r in lever if r["service"] == "reference"], "v")}
-    for (goal,), rows in grouped(timed, "service").items():
-        lever_result[goal] = {"V": add(rows, "v"), "services": len(rows), "mean_ms": fmean(float(r["ms"]) for r in rows)}
-    for name, values in by_path.items():
-        lever_result[name] = {"questions": len(values), "mean_R_minus_G_ms": fmean(values)}
-    flash = list(records("flash_clock"))
-    timed = [r for r in flash if r["kind"] == "timed"]
-    warm = [r for r in flash if r["kind"] == "warm_reference"]
-    flash_result = {"services": len(timed), "X": add(timed, "x"), "V": add(timed, "v"),
-                    "warm_services": len(warm), "warm_X": add(warm, "x"), "warm_V": add(warm, "v")}
-    for (target,), rows in grouped(timed, "target").items():
-        deltas = []
-        for _, group in sorted(grouped(rows, "cluster").items(), key=lambda item: int(item[0][0])):
-            freq = fmean(float(r["ms"]) for r in group if r["plan"] == "mass")
-            source = fmean(float(r["ms"]) for r in group if r["plan"] == "source")
-            deltas.append(freq - source)
-        flash_result[target] = {"mean_frequency_minus_source_ms": fmean(deltas), "cluster95_ms": mean_interval(deltas)}
-    return {"LEVER": lever_result, "Flash": flash_result}
-
-
 def external_results():
     results = {}
     for key, rows in grouped(records("external"), "panel", "key", "endpoint", "cache", "plan").items():
@@ -209,70 +168,7 @@ def tableqa8_order_support():
             for name, clusters in flags.items()}
 
 
-def uniform_cluster_indices(n):
-    """NumPy-compatible PCG64 (20261201), bounded unsigned 32-bit integers, low word first."""
-    state = 41750888793400594321129917388235538092
-    increment = 332893962180010647281086548980830151785
-    mask = (1 << 64) - 1
-    state_mask = (1 << 128) - 1
-    mask32 = (1 << 32) - 1
-    cutoff = (1 << 32) % n
-    while True:
-        state = (state * 47026247687942121848144207491837523525 + increment) & state_mask
-        high = state >> 64
-        mix = high ^ (state & mask)
-        rot = high >> 58
-        word = (mix >> rot) | ((mix << (-rot & 63)) & mask)
-        for half in (word & mask32, word >> 32):
-            product = n * half
-            if (product & mask32) >= cutoff:
-                yield product >> 32
-
-
-def external_clocks():
-    report = {}
-    for (panel,), rows in grouped(records("external_clock"), "panel").items():
-        per_family = defaultdict(lambda: defaultdict(list))
-        checks, all_times, noises = Counter(), defaultdict(list), defaultdict(list)
-        for r in rows:
-            cell = r["cache"] + "/" + r["target"]
-            values = [float(r["ms" + str(i)]) for i in range(1, 11)]
-            checks["crossover"] += 8
-            checks["repeats"] += 2
-            noises[cell].append(abs(values[9] - values[8]))
-            times = {}
-            for method in ("f", "s"):
-                times[method] = [v for m, v in zip(r["order"][:8], values[:8]) if m == method]
-                assert len(times[method]) == 4
-                all_times[cell, method].extend(times[method])
-            per_family[cell][int(r["cluster"])].append(fmean(times["f"]) - fmean(times["s"]))
-        cells = list(per_family)
-        ids = sorted(per_family[cells[0]])
-        effects = {c: [fmean(per_family[c][i]) for i in ids] for c in cells}
-        n = len(ids)
-        draws = uniform_cluster_indices(n)
-        bootstrap = {c: [] for c in cells}
-        for _ in range(B):
-            take = itemgetter(*islice(draws, n))
-            for cell in cells:
-                bootstrap[cell].append(sum(take(effects[cell])) / n)
-        out = {}
-        for c in cells:
-            out[c] = {"freq_minus_source_ms": fmean(effects[c]), "cluster95_ms": ci(bootstrap[c]),
-                      "noise_abs_p95": quantile(noises[c], .95)}
-            for method in ("f", "s"):
-                v = all_times[c, method]
-                out[c][method + "_p50_p95_ms"] = [quantile(v, .5), quantile(v, .95)]
-        reversals = {}
-        for cache in ("cold", "first", "all"):
-            g, r = (out[cache + "/" + t]["cluster95_ms"] for t in ("G", "R"))
-            reversals[cache] = (g[0] > 0 and r[1] < 0) or (r[0] > 0 and g[1] < 0)
-        report[panel] = {"questions": len({r["question"] for r in rows}), "clusters": n,
-                         "services": dict(checks), "supported_reversal": reversals, "contrasts": out}
-    return report
-
-
 if __name__ == "__main__":
     print(json.dumps({"omnisql_vote": vote_results(), "flash": flash_results(), "lever": lever_results(),
-                      "verifier_clocks": verifier_clocks(), "external_vote": external_results(),
-                      "tableqa8_order_support": tableqa8_order_support(), "external_clocks": external_clocks()}, sort_keys=True, indent=2))
+                      "external_vote": external_results(), "tableqa8_order_support": tableqa8_order_support()},
+                     sort_keys=True, indent=2))

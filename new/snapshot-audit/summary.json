@@ -3,26 +3,6 @@
     "table_counts": 61
   },
   "databases": 9,
-  "dated_wta": {
-    "2017-09-14": {
-      "common_ids": 20662,
-      "equal_country": 20662,
-      "equal_six_fields": 20662,
-      "native_vs_d0": "ordered_equal",
-      "output_rows": 65,
-      "pair_outcome": "ordered_equal",
-      "players": 20663
-    },
-    "2024-12-30": {
-      "common_ids": 20662,
-      "equal_country": 20561,
-      "equal_six_fields": 18864,
-      "native_vs_d0": "bag_different",
-      "output_rows": 83,
-      "pair_outcome": "ordered_equal",
-      "players": 70036
-    }
-  },
   "duckdb_pair_outcomes": {
     "G_error_R_error": 1,
     "G_ok_R_error": 1,
