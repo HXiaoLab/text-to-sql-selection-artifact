@@ -26,3 +26,7 @@ Report descriptive p50, p95 and p99 of request latency by block and for all 1,05
 ## Boundaries
 
 Use only the public CPU records, no model inference, new service measurements, user study or new benchmark. Reuse the independent integral flow implementation for validation and describe its size and worst-case complexity. Do not claim a measured speedup or larger tested candidate lists. The client sets the contract. A structural test may avoid unneeded work under that contract but may never relax it. Do not infer semantic equivalence from an observed result group.
+
+## Reporting note, December 11, 2026
+
+After the planned partition, the GradeSQL CSV also cross-tabulates the previously audited SQL changes against the four strata. This additional diagnostic uses the same lists, groups and decisions. It does not change the classification or any primary work measure.

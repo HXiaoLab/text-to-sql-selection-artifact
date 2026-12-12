@@ -1,7 +1,0 @@
-prompts,size_B,source_R,source_G,cross_R,cross_G
-one prompt order,7,882,657,928,619
-one prompt order,14,871,651,918,609
-one prompt order,32,878,628,917,567
-both prompt orders,7,1906,1486,1990,1364
-both prompt orders,14,1824,1380,1958,1286
-both prompt orders,32,1844,1358,1942,1228

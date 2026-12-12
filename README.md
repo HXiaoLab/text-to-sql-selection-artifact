@@ -13,15 +13,23 @@ python3 -m pip install numpy
 python3 run.py --output results
 ```
 
-Choose a new or empty output directory. The runner verifies the input hashes, reconstructs stopping decisions, checks the figure inputs and compares all nine CSV exports with the [reference tables](expected/). The reference tables are used only after computation. Times come from recorded A100 service runs. The replay does not measure new inference latency.
+Choose a new or empty output directory. The runner verifies the input hashes, reconstructs stopping decisions, checks the figure inputs and compares all eleven CSV exports with the [reference tables](expected/). The reference tables are used only after computation. Times come from recorded A100 service runs. The replay does not measure new inference latency.
 
-## Check the two additional findings
+## Read the workload analysis
 
-The [analysis protocol](AUDIT_PROTOCOL.md) records the sample, checks and classification rules before these two analyses of existing data. The default command above runs both.
+The [workload protocol](STRUCTURE_PROTOCOL.md) covers the three reports under `results/workloads/`. It identifies the results already known when we planned the breakdowns. All measurements come from the same original samples.
+
+- [GradeSQL](workloads/grade.md) partitions BIRD lists by the eligible candidates and result groups visible at entry. See `grade.csv` for work and the number of questions with a strict R–G gap.
+- [Copeland](workloads/copeland.md) repeats both schedules on the original frozen comparisons and each of eight complete Full rounds. Only mixed lists can change order. The reversal in total calls holds in all 48 round comparisons and all 66 single-database omissions. Individual questions can favor different schedules. The offline check includes an [integral flow test](a100/judges/flow.py).
+- [Latency](workloads/latency.md) uses scheduled arrivals and actual dispatches. The two mean changes have the same directions as the replay in 47 of 48 paired rounds. For pooled p50, p95 and p99 see `latency-arms.csv`. For the timing components and all eight deletion estimates per contrast see `latency-contrasts.csv`.
+
+## Check the delivered SQL and rows
+
+The [earlier protocol](AUDIT_PROTOCOL.md) records the sample, checks and classification rules before these two analyses of existing data. The default command above runs both.
 
 | Question | Output | Interpretation |
 |---|---|---|
-| Would stopping change a decision on the same judgments? | `results/a100/paired.json` and `paired-checks.csv` | [Replay both orders](a100/judges/README.md) on 6,336 Full observations from all eight rounds. R changes the SQL in 0 of 12,672 checks and G changes the result in 0 of 12,672. Independent calls can disagree, as Table 7 shows. |
+| Would stopping change a decision on the same judgments? | `results/a100/paired.json` and `paired-checks.csv` | [Replay both orders](a100/judges/README.md) on 6,336 Full observations from all eight rounds. R changes the SQL in 0 of 12,672 checks and G changes the result in 0 of 12,672. Independent calls can disagree, as Table 9 shows. |
 | How often does keeping the rows change the SQL? | `results/changes/summary.json` and `pairs.csv` | [Reconstruct the GradeSQL decisions](changes/README.md) on 1,534 BIRD questions and tally the archived labels for all 211 substitutions. After token, tree and alias checks, 166 pairs still have different trees. This is a syntax check. Semantic differences require other evidence. |
 
 To recompute the [syntax labels](changes/README.md#rebuild-the-labels-from-the-public-predictions), supply the pinned OmniSQL predictions. To collect new observations, start with the [input builder](source/rebuild/README.md), [SQLite accuracy checks](source/gold/README.md), [A100 instructions](acquisition/README.md) or [Flash generation and scoring](source/flash/inference/README.md). The [source guide](SOURCE_GUIDE.md) explains access restrictions and conditions for matching the archived inputs.
@@ -34,13 +42,15 @@ The files in `results/paper/` follow the revised manuscript numbering. The links
 |---|---|---|
 | [1](expected/table-01-design.csv) | Study samples and initial result availability | [Candidate sources](SOURCE_GUIDE.md) |
 | [2](expected/table-02-work.csv) | Full, R and G work at fixed evaluation order | [Stopping tests](policies/), [verifier scores](a100/quality/README.md), [knockout](a100/pairwise/README.md) |
-| [3](expected/table-03-voting.csv) | Frequency first and position 1 first | [Voting replay](schedules/vote_replay.py) |
-| [4](expected/table-04-copeland.csv) | Copeland calls in source order and cross-group first | [Frozen judgments](a100/judges/README.md) |
-| [5](expected/table-05-latency.csv) | A100 latency with both prompt orders | [Paired service rounds](a100/judges/README.md) |
-| [6](expected/table-06-accuracy.csv) | Execution accuracy on the same 132 BIRD questions | [Accuracy checks](a100/quality/README.md) |
-| [7](expected/table-07-drift.csv) | Disagreements within and across rounds | [Service replay](a100/judges/replay.py) |
-| [8](expected/table-08-intervals.csv) | Round and database intervals for R minus G latency | [Paired contrasts](paper_tables.py) |
-| [9](expected/table-09-previews.csv) | Preview only, Capped and Eager | [SQLite](a100/pointwise/README.md), [PostgreSQL and DuckDB](a100/engines/README.md) |
+| [3](expected/table-03-structure.csv) | Work by candidate structure | [GradeSQL](workloads/grade.md) and [Copeland](workloads/copeland.md) |
+| [4](expected/table-04-voting.csv) | Frequency first and position 1 first | [Voting replay](schedules/vote_replay.py) |
+| [5](expected/table-05-copeland.csv) | Frozen calls, ranges by round and by omitted database | [Judgments](a100/judges/README.md) and [order checks](workloads/copeland.md) |
+| [6](expected/table-06-latency.csv) | A100 mean latency with both prompt orders | [Paired service rounds](a100/judges/README.md) |
+| [7](expected/table-07-tails.csv) | Latency percentiles and mean savings after omitting each round | [Service analysis](workloads/latency.md) |
+| [8](expected/table-08-accuracy.csv) | Execution accuracy on the same 132 BIRD questions | [Accuracy checks](a100/quality/README.md) |
+| [9](expected/table-09-drift.csv) | Disagreements between separate invocations | [Service replay](a100/judges/replay.py) |
+| [10](expected/table-10-intervals.csv) | Round and database intervals for R minus G latency | [Paired contrasts](paper_tables.py) |
+| [11](expected/table-11-previews.csv) | Preview only, Capped and Eager | [SQLite](a100/pointwise/README.md), [PostgreSQL and DuckDB](a100/engines/README.md) |
 
 - `results/checks/` contains entry counts, 240 service blocks, 36 paired contrasts and the comparisons between all 28 pairs of Full rounds per configuration. The 14B results include all eight rounds for each prompt protocol. The round and database intervals reflect different sources of variation.
 - `results/a100/` contains the [five module reports](a100/README.md) and verified figure inputs. See `quality.json` for the 73 GradeSQL ordering cases and the 934-question subset. Use `--a100-only` for these reports without the table exports.
@@ -63,4 +73,4 @@ shasum -a 256 -c SHA256SUMS
 python3 assemble.py ../reviewer-copy.zip
 ```
 
-The packager includes the manifest and its listed files only. Choose a new archive name. With the revised manuscript source available separately, `python3 verify_tables.py /path/to/main.tex results` compares its 54 numerical rows in Tables 2–9 and the two additional findings with the replay. The [source guide](SOURCE_GUIDE.md) distinguishes public upstream inputs, author-held records and the observations required for offline reproduction.
+The packager includes the manifest and its listed files only. Choose a new archive name. With the revised manuscript source available separately, `python3 verify_tables.py /path/to/main.tex results` compares its 70 data rows in Tables 2–11 and the two Section 7 findings with the replay. The [source guide](SOURCE_GUIDE.md) distinguishes public upstream inputs, author-held records and the observations required for offline reproduction.

@@ -1,0 +1,7 @@
+prompts,size_B,source_R,source_G,cross_R,cross_G,round_R_min,round_R_max,round_G_min,round_G_max,round_both,db_R_min,db_R_max,db_G_min,db_G_max,db_both
+one prompt order,7,882,657,928,619,44,46,-41,-37,8,37,46,-38,-31,11
+one prompt order,14,871,651,918,609,47,50,-42,-39,8,36,48,-45,-33,11
+one prompt order,32,878,628,917,567,37,39,-63,-61,8,30,39,-62,-50,11
+both prompt orders,7,1906,1486,1990,1364,88,88,-122,-116,8,60,86,-122,-104,11
+both prompt orders,14,1824,1380,1958,1286,122,140,-104,-90,8,104,136,-96,-72,11
+both prompt orders,32,1844,1358,1942,1228,92,102,-136,-130,8,74,102,-128,-102,11

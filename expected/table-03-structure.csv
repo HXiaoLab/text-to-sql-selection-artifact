@@ -1,0 +1,11 @@
+selector,stratum,questions,Full,R,G,R_minus_G,strict_gap
+GradeSQL,single,80,80,0,0,0,0
+GradeSQL,unanimous,784,3682,1727,0,1727,784
+GradeSQL,distinct,42,173,124,124,0,0
+GradeSQL,mixed,628,3960,2039,1894,145,83
+GradeSQL,all,1534,7895,3890,2018,1872,867
+Copeland,single,2,0,0,0,0,0
+Copeland,unanimous,25,360,340,0,340,25
+Copeland,distinct,38,698,516,516,0,0
+Copeland,mixed,67,1200,988,842,146,24
+Copeland,all,132,2258,1844,1358,486,49

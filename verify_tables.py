@@ -71,6 +71,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("main_tex", type=Path)
     parser.add_argument("results", type=Path)
+    if not __debug__:
+        parser.error("Enable Python assertions")
     args = parser.parse_args()
     tex = args.main_tex.read_text(encoding="utf-8")
     paper = args.results / "paper"
@@ -83,21 +85,69 @@ def main():
 
     verify(tex, "work", [cells(r, "questions Full R G Full_minus_R R_minus_G")
                          for r in rows("02-work")], [2,4,5,6,7,8])
+
+    def signed(r, field):
+        lo, hi = int(r[field + "_min"]), int(r[field + "_max"])
+        interval = f"[{lo:+},{hi:+}]" if lo != hi else f"{lo:+}"
+        return "$" + interval + "$"
+
+    labels = {"single": "Single", "unanimous": "One group", "distinct": "Distinct",
+              "mixed": "Mixed", "all": "Total"}
+    verify(tex, "structure",
+           [[labels[r["stratum"]]] + cells(r, "questions Full R G R_minus_G strict_gap")
+            for r in rows("03-structure")], range(7))
     verify(tex, "vote", [cells(r, "frequency_R frequency_G first_R first_G")
-                         for r in rows("03-voting")], range(2,6))
+                         for r in rows("04-voting")], range(2,6))
     verify(tex, "tournament", [cells(r, "source_R source_G cross_R cross_G")
-                               for r in rows("04-copeland")], range(2,6))
+                               + [signed(r, f) for f in ("round_R", "round_G", "db_R", "db_G")]
+                               for r in rows("05-copeland")], range(2,10))
     verify(tex, "clocks", [cells(r, "Full_ms R_ms G_ms Full_minus_R_ms FR_sd",1) + [ci(r,"FR")] +
                             cells(r,"R_minus_G_ms RG_sd",1) + [ci(r,"RG")]
-                            for r in rows("05-latency")], range(1,10))
-    verify(tex, "ex", [cells(r,"correct")+cells(r,"EX_pct",1) for r in rows("06-accuracy")], [1,2])
+                            for r in rows("06-latency")], range(1,10))
+    verify(tex, "tails", [cells(r, "Full_p50 Full_p95 Full_p99 R_p50 R_p95 R_p99 G_p50 G_p95 G_p99")
+                         + ["[" + ", ".join(cells(r, "loo_min_ms loo_max_ms", 1)) + "]"]
+                         for r in rows("07-tails")], range(2,12))
+    verify(tex, "ex", [cells(r,"correct")+cells(r,"EX_pct",1) for r in rows("08-accuracy")], [1,2])
     verify(tex, "drift", [cells(r,"same_round_R same_round_G Full_pair_SQL Full_pair_rows")
-                          for r in rows("07-drift")], range(2,6))
+                          for r in rows("09-drift")], range(2,6))
     verify(tex, "intervals", [cells(r,"R_minus_G_ms",1)+[ci(r,"round"),ci(r,"db")]
-                              for r in rows("08-intervals")], range(2,5))
+                              for r in rows("10-intervals")], range(2,5))
     verify(tex, "preview", [cells(r,"preview_ms capped_ms eager_ms",2)
-                            for r in rows("09-previews")], range(2,5))
+                            for r in rows("11-previews")], range(2,5))
     verify_audits(tex, args.results)
+    order = rows("05-copeland")
+    assert len(order) == 6 and all(r["round_both"] == "8" and r["db_both"] == "11" for r in order)
+    path = args.results / "workloads"
+    live = records(path / "latency-directions.csv")
+    assert len(live) == 6 and sum(int(r["joint_rounds"]) for r in live) == 47
+    assert [(r["size_B"], r["prompts"], i) for r in live
+            for i in range(1, 9) if r[f"round{i}"] != "1"] == [("14", "one prompt order", 8)]
+    mixed, = [r for r in records(path / "copeland-frozen.csv")
+              if (r["size_B"], r["prompts"], r["stratum"]) == ("32", "dual", "mixed")]
+    assert [int(mixed[k]) for k in ("questions", "changed_schedule", "R_down", "G_up")] == [67,61,13,2]
+    grade = {r["stratum"]: r for r in records(path / "grade.csv")}
+    changes = [int(grade[k]["sql_changes"]) for k in ("unanimous", "mixed", "all")]
+    assert changes == [194, 17, 211] and int(grade["all"]["strict_gap"]) == 867
+    judgments = json.loads((args.results / "a100/judges.json").read_bytes())
+    states = judgments["flow_crosscheck"]["distinct_states"]
+    paired = records(path / "latency-contrasts.csv")
+    unstable = {(r["size_B"], r["prompts"], r["left"], r["right"])
+                for r in paired if float(r["loo_min_ms"]) <= 0 <= float(r["loo_max_ms"])}
+    assert unstable == {("14", "one prompt order", a, b) for a, b in (
+        ("full", "source-R"), ("cross-R", "source-R"), ("cross-G", "source-G"))}
+    by_key = {(r["size_B"], r["prompts"], r["left"], r["right"]): r for r in paired}
+    q = by_key["14", "one prompt order", "full", "source-R"]
+    tail = by_key["32", "both prompt orders", "cross-R", "source-R"]
+    checks = [f"{states:,} distinct states", "on 867 GradeSQL lists",
+              f"{changes[0]} occur on lists with one group and {changes[1]} on mixed lists",
+              f'just {mixed["changed_schedule"]} lists',
+              f'{-float(q["admission_wait_diff_ms"]):.1f}~ms is additional admission wait',
+              f'{float(tail["mean_diff_ms"]):.1f}~ms but reduces p99 by {-float(tail["p99_diff_ms"]):.1f}~ms']
+    prose = " ".join(tex.split())
+    for phrase in checks:
+        if phrase.lower() not in prose.lower():
+            raise ValueError(f"Check the reported value in {phrase!r}")
+    print("Verified all 48 replay directions, 66 database omissions and 48 paired latency directions.")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # Do equal results survive a write?
 
-Section 7.3 follows 12 Spider questions on which G delivered different SQL from Full. Both repetitions selected the same substitution. The [roster](manifest.json) identifies the two candidates by digest on each question. The [SQLite protocol](PROTOCOL.md) fixes the alternative database images.
+The check in Section 7.1 follows 12 Spider questions on which G delivered different SQL from Full. Both repetitions selected the same substitution. The [roster](manifest.json) identifies the two candidates by digest on each question. The [SQLite protocol](PROTOCOL.md) fixes the alternative database images.
 
 | SQLite comparison | Tests | Outcome |
 |---|---:|---|

@@ -30,7 +30,7 @@ def run(script, *args):
 
 def check_tables(out):
     reference = sorted((ROOT/"expected").glob("table-*.csv"))
-    assert len(reference) == 9
+    assert len(reference) == 11
     for source in reference:
         def read(p):
             with p.open(newline="",encoding="utf-8") as f:
@@ -49,7 +49,7 @@ def check_tables(out):
                 except ValueError:
                     pass
                 raise ValueError(f"Mismatch in {source.name} row {i}: {left!r} vs {right!r}")
-    print("Verified all nine tables against the reference CSV files.", flush=True)
+    print("Verified all eleven tables against the reference CSV files.", flush=True)
 
 
 def main():
@@ -80,6 +80,9 @@ def main():
         run("source/flash/inference/check.py")
         run("changes/replay.py", "--output", out/"changes")
         run("paper_tables.py",out)
+        for module in ("grade", "copeland", "latency"):
+            run(f"workloads/{module}.py", "--results", out, "--output", out/"workloads")
+        run("workloads/export.py", out)
         check_tables(out)
     print(f"Completed in {monotonic()-started:.1f} s. Results in {out}.")
 

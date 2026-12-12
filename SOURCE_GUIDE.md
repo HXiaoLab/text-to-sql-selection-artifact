@@ -4,6 +4,8 @@ The [offline replay](README.md) uses the numerical observations included in the 
 
 Fresh execution requires the upstream databases and candidate lists. This guide describes which inputs can be reacquired. [A100 measurements](a100/README.md) include the [model revisions and hashes](a100/models.json), score records and service traces. The projection scripts document the conversion of historical logs and require those logs. The fresh collection path below starts from upstream data and writes a separate set of observations. Even at the same seed, a new run can change the scores, winners and times.
 
+The [workload analysis](STRUCTURE_PROTOCOL.md) requires no upstream acquisition. All its inputs, including the service records, are in this package. The default replay exports eleven tables. To compare with the preceding release, Tables 1–2 keep their numbers, Tables 3–5 move to 4–6, and Tables 6–9 move to 8–11. Tables 3 and 7 are new. Table 5 extends the earlier Copeland comparison. Its original counts are in `results/checks/copeland-calls.csv`.
+
 ## Choose a reconstruction
 
 | Task | Start here | Additional inputs |
