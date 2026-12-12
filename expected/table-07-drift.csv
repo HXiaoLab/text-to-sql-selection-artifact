@@ -1,0 +1,7 @@
+prompts,size_B,n_per_contract,same_round_R,same_round_G,n_Full_pairs,Full_pair_SQL,Full_pair_rows
+one prompt order,7,2112,18,19,3696,41,41
+one prompt order,14,2112,16,8,3696,28,28
+one prompt order,32,2112,3,3,3696,0,0
+both prompt orders,7,2112,34,12,3696,75,33
+both prompt orders,14,2112,64,27,3696,113,55
+both prompt orders,32,2112,9,7,3696,19,19

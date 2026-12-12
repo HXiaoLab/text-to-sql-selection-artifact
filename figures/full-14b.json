@@ -1,0 +1,44 @@
+{
+  "source": "a100/judges.json",
+  "selector": {
+    "model": "14",
+    "mode": "single",
+    "arm": "full"
+  },
+  "field": "live.blocks",
+  "units": "Mean latency in ms per request",
+  "rounds": [
+    {
+      "rep": 1,
+      "mean": 527.04806125
+    },
+    {
+      "rep": 2,
+      "mean": 494.3250198409091
+    },
+    {
+      "rep": 3,
+      "mean": 543.7065678863637
+    },
+    {
+      "rep": 4,
+      "mean": 508.5143641136364
+    },
+    {
+      "rep": 5,
+      "mean": 531.2292379242424
+    },
+    {
+      "rep": 6,
+      "mean": 527.6389644621213
+    },
+    {
+      "rep": 7,
+      "mean": 531.8273962272727
+    },
+    {
+      "rep": 8,
+      "mean": 529.2729029015152
+    }
+  ]
+}

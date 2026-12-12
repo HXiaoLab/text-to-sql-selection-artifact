@@ -1,0 +1,912 @@
+[
+  {
+    "eligible": true,
+    "family": "aan_1",
+    "q": 981
+  },
+  {
+    "eligible": false,
+    "family": "address_1",
+    "q": 789
+  },
+  {
+    "eligible": false,
+    "family": "advertising_agencies",
+    "q": 2097
+  },
+  {
+    "eligible": true,
+    "family": "art_1",
+    "q": 1288
+  },
+  {
+    "eligible": false,
+    "family": "bakery_1",
+    "q": 1506
+  },
+  {
+    "eligible": false,
+    "family": "bbc_channels",
+    "q": 128
+  },
+  {
+    "eligible": false,
+    "family": "bike_racing",
+    "q": 1473
+  },
+  {
+    "eligible": false,
+    "family": "boat_1",
+    "q": 889
+  },
+  {
+    "eligible": true,
+    "family": "book_1",
+    "q": 553
+  },
+  {
+    "eligible": true,
+    "family": "book_press",
+    "q": 1993
+  },
+  {
+    "eligible": false,
+    "family": "book_review",
+    "q": 593
+  },
+  {
+    "eligible": false,
+    "family": "car_racing",
+    "q": 1609
+  },
+  {
+    "eligible": false,
+    "family": "car_road_race",
+    "q": 1354
+  },
+  {
+    "eligible": false,
+    "family": "club_leader",
+    "q": 646
+  },
+  {
+    "eligible": false,
+    "family": "conference",
+    "q": 1075
+  },
+  {
+    "eligible": false,
+    "family": "country_language",
+    "q": 1365
+  },
+  {
+    "eligible": false,
+    "family": "cre_Doc_Workflow",
+    "q": 2054
+  },
+  {
+    "eligible": false,
+    "family": "cre_Doc_and_collections",
+    "q": 673
+  },
+  {
+    "eligible": false,
+    "family": "cre_Students_Information_Systems",
+    "q": 470
+  },
+  {
+    "eligible": false,
+    "family": "customers_and_orders",
+    "q": 256
+  },
+  {
+    "eligible": false,
+    "family": "district_spokesman",
+    "q": 1180
+  },
+  {
+    "eligible": false,
+    "family": "e_commerce",
+    "q": 114
+  },
+  {
+    "eligible": false,
+    "family": "government_shift",
+    "q": 367
+  },
+  {
+    "eligible": false,
+    "family": "headphone_store",
+    "q": 951
+  },
+  {
+    "eligible": false,
+    "family": "institution_sports",
+    "q": 1666
+  },
+  {
+    "eligible": true,
+    "family": "movie_2",
+    "q": 1813
+  },
+  {
+    "eligible": false,
+    "family": "online_exams",
+    "q": 210
+  },
+  {
+    "eligible": false,
+    "family": "pilot_1",
+    "q": 1128
+  },
+  {
+    "eligible": false,
+    "family": "planet_1",
+    "q": 1927
+  },
+  {
+    "eligible": false,
+    "family": "real_estate_rentals",
+    "q": 1450
+  },
+  {
+    "eligible": false,
+    "family": "region_building",
+    "q": 323
+  },
+  {
+    "eligible": false,
+    "family": "restaurant_bills",
+    "q": 640
+  },
+  {
+    "eligible": false,
+    "family": "sing_contest",
+    "q": 749
+  },
+  {
+    "eligible": false,
+    "family": "soccer_3",
+    "q": 6
+  },
+  {
+    "eligible": false,
+    "family": "tv_shows",
+    "q": 147
+  },
+  {
+    "eligible": false,
+    "family": "university_rank",
+    "q": 1787
+  },
+  {
+    "eligible": false,
+    "family": "vehicle_driver",
+    "q": 154
+  },
+  {
+    "eligible": false,
+    "family": "vehicle_rent",
+    "q": 414
+  },
+  {
+    "eligible": false,
+    "family": "video_game",
+    "q": 1957
+  },
+  {
+    "eligible": false,
+    "family": "warehouse_1",
+    "q": 1733
+  },
+  {
+    "eligible": false,
+    "family": "aan_1",
+    "q": 1035
+  },
+  {
+    "eligible": true,
+    "family": "address_1",
+    "q": 820
+  },
+  {
+    "eligible": false,
+    "family": "advertising_agencies",
+    "q": 2123
+  },
+  {
+    "eligible": true,
+    "family": "art_1",
+    "q": 1243
+  },
+  {
+    "eligible": false,
+    "family": "bakery_1",
+    "q": 1512
+  },
+  {
+    "eligible": true,
+    "family": "bbc_channels",
+    "q": 129
+  },
+  {
+    "eligible": false,
+    "family": "bike_racing",
+    "q": 1483
+  },
+  {
+    "eligible": false,
+    "family": "boat_1",
+    "q": 887
+  },
+  {
+    "eligible": false,
+    "family": "book_1",
+    "q": 556
+  },
+  {
+    "eligible": false,
+    "family": "book_press",
+    "q": 1997
+  },
+  {
+    "eligible": true,
+    "family": "book_review",
+    "q": 603
+  },
+  {
+    "eligible": false,
+    "family": "car_racing",
+    "q": 1610
+  },
+  {
+    "eligible": false,
+    "family": "car_road_race",
+    "q": 1316
+  },
+  {
+    "eligible": false,
+    "family": "club_leader",
+    "q": 652
+  },
+  {
+    "eligible": false,
+    "family": "conference",
+    "q": 1058
+  },
+  {
+    "eligible": false,
+    "family": "country_language",
+    "q": 1396
+  },
+  {
+    "eligible": false,
+    "family": "cre_Doc_Workflow",
+    "q": 2025
+  },
+  {
+    "eligible": true,
+    "family": "cre_Doc_and_collections",
+    "q": 677
+  },
+  {
+    "eligible": true,
+    "family": "cre_Students_Information_Systems",
+    "q": 485
+  },
+  {
+    "eligible": false,
+    "family": "customers_and_orders",
+    "q": 314
+  },
+  {
+    "eligible": false,
+    "family": "district_spokesman",
+    "q": 1179
+  },
+  {
+    "eligible": false,
+    "family": "e_commerce",
+    "q": 59
+  },
+  {
+    "eligible": false,
+    "family": "government_shift",
+    "q": 364
+  },
+  {
+    "eligible": false,
+    "family": "headphone_store",
+    "q": 960
+  },
+  {
+    "eligible": false,
+    "family": "institution_sports",
+    "q": 1674
+  },
+  {
+    "eligible": false,
+    "family": "movie_2",
+    "q": 1820
+  },
+  {
+    "eligible": false,
+    "family": "online_exams",
+    "q": 213
+  },
+  {
+    "eligible": false,
+    "family": "pilot_1",
+    "q": 1142
+  },
+  {
+    "eligible": true,
+    "family": "planet_1",
+    "q": 1910
+  },
+  {
+    "eligible": false,
+    "family": "real_estate_rentals",
+    "q": 1404
+  },
+  {
+    "eligible": false,
+    "family": "region_building",
+    "q": 324
+  },
+  {
+    "eligible": true,
+    "family": "restaurant_bills",
+    "q": 638
+  },
+  {
+    "eligible": false,
+    "family": "sing_contest",
+    "q": 758
+  },
+  {
+    "eligible": false,
+    "family": "soccer_3",
+    "q": 10
+  },
+  {
+    "eligible": false,
+    "family": "tv_shows",
+    "q": 138
+  },
+  {
+    "eligible": true,
+    "family": "university_rank",
+    "q": 1775
+  },
+  {
+    "eligible": true,
+    "family": "vehicle_driver",
+    "q": 188
+  },
+  {
+    "eligible": true,
+    "family": "vehicle_rent",
+    "q": 437
+  },
+  {
+    "eligible": false,
+    "family": "video_game",
+    "q": 1948
+  },
+  {
+    "eligible": false,
+    "family": "warehouse_1",
+    "q": 1722
+  },
+  {
+    "eligible": true,
+    "family": "aan_1",
+    "q": 997
+  },
+  {
+    "eligible": false,
+    "family": "address_1",
+    "q": 798
+  },
+  {
+    "eligible": true,
+    "family": "advertising_agencies",
+    "q": 2109
+  },
+  {
+    "eligible": false,
+    "family": "art_1",
+    "q": 1274
+  },
+  {
+    "eligible": false,
+    "family": "bakery_1",
+    "q": 1525
+  },
+  {
+    "eligible": false,
+    "family": "bbc_channels",
+    "q": 120
+  },
+  {
+    "eligible": false,
+    "family": "bike_racing",
+    "q": 1476
+  },
+  {
+    "eligible": false,
+    "family": "boat_1",
+    "q": 917
+  },
+  {
+    "eligible": false,
+    "family": "book_1",
+    "q": 535
+  },
+  {
+    "eligible": false,
+    "family": "book_press",
+    "q": 1975
+  },
+  {
+    "eligible": false,
+    "family": "book_review",
+    "q": 596
+  },
+  {
+    "eligible": true,
+    "family": "car_racing",
+    "q": 1628
+  },
+  {
+    "eligible": false,
+    "family": "car_road_race",
+    "q": 1347
+  },
+  {
+    "eligible": false,
+    "family": "club_leader",
+    "q": 651
+  },
+  {
+    "eligible": false,
+    "family": "conference",
+    "q": 1064
+  },
+  {
+    "eligible": true,
+    "family": "country_language",
+    "q": 1379
+  },
+  {
+    "eligible": false,
+    "family": "cre_Doc_Workflow",
+    "q": 2033
+  },
+  {
+    "eligible": true,
+    "family": "cre_Doc_and_collections",
+    "q": 735
+  },
+  {
+    "eligible": false,
+    "family": "cre_Students_Information_Systems",
+    "q": 507
+  },
+  {
+    "eligible": false,
+    "family": "customers_and_orders",
+    "q": 249
+  },
+  {
+    "eligible": false,
+    "family": "district_spokesman",
+    "q": 1197
+  },
+  {
+    "eligible": false,
+    "family": "e_commerce",
+    "q": 62
+  },
+  {
+    "eligible": false,
+    "family": "government_shift",
+    "q": 385
+  },
+  {
+    "eligible": true,
+    "family": "headphone_store",
+    "q": 935
+  },
+  {
+    "eligible": false,
+    "family": "institution_sports",
+    "q": 1662
+  },
+  {
+    "eligible": false,
+    "family": "movie_2",
+    "q": 1829
+  },
+  {
+    "eligible": true,
+    "family": "online_exams",
+    "q": 226
+  },
+  {
+    "eligible": false,
+    "family": "pilot_1",
+    "q": 1115
+  },
+  {
+    "eligible": false,
+    "family": "planet_1",
+    "q": 1875
+  },
+  {
+    "eligible": false,
+    "family": "real_estate_rentals",
+    "q": 1452
+  },
+  {
+    "eligible": false,
+    "family": "region_building",
+    "q": 350
+  },
+  {
+    "eligible": false,
+    "family": "restaurant_bills",
+    "q": 621
+  },
+  {
+    "eligible": true,
+    "family": "sing_contest",
+    "q": 755
+  },
+  {
+    "eligible": false,
+    "family": "soccer_3",
+    "q": 36
+  },
+  {
+    "eligible": true,
+    "family": "tv_shows",
+    "q": 140
+  },
+  {
+    "eligible": false,
+    "family": "university_rank",
+    "q": 1762
+  },
+  {
+    "eligible": false,
+    "family": "vehicle_driver",
+    "q": 184
+  },
+  {
+    "eligible": false,
+    "family": "vehicle_rent",
+    "q": 435
+  },
+  {
+    "eligible": false,
+    "family": "video_game",
+    "q": 1969
+  },
+  {
+    "eligible": false,
+    "family": "warehouse_1",
+    "q": 1720
+  },
+  {
+    "eligible": true,
+    "family": "aan_1",
+    "q": 1008
+  },
+  {
+    "eligible": false,
+    "family": "address_1",
+    "q": 763
+  },
+  {
+    "eligible": false,
+    "family": "advertising_agencies",
+    "q": 2075
+  },
+  {
+    "eligible": false,
+    "family": "art_1",
+    "q": 1201
+  },
+  {
+    "eligible": true,
+    "family": "bakery_1",
+    "q": 1504
+  },
+  {
+    "eligible": false,
+    "family": "bbc_channels",
+    "q": 132
+  },
+  {
+    "eligible": false,
+    "family": "bike_racing",
+    "q": 1475
+  },
+  {
+    "eligible": false,
+    "family": "boat_1",
+    "q": 873
+  },
+  {
+    "eligible": false,
+    "family": "book_1",
+    "q": 573
+  },
+  {
+    "eligible": true,
+    "family": "book_press",
+    "q": 2009
+  },
+  {
+    "eligible": true,
+    "family": "book_review",
+    "q": 597
+  },
+  {
+    "eligible": false,
+    "family": "car_racing",
+    "q": 1617
+  },
+  {
+    "eligible": false,
+    "family": "car_road_race",
+    "q": 1335
+  },
+  {
+    "eligible": false,
+    "family": "club_leader",
+    "q": 650
+  },
+  {
+    "eligible": false,
+    "family": "conference",
+    "q": 1076
+  },
+  {
+    "eligible": false,
+    "family": "country_language",
+    "q": 1363
+  },
+  {
+    "eligible": false,
+    "family": "cre_Doc_Workflow",
+    "q": 2036
+  },
+  {
+    "eligible": false,
+    "family": "cre_Doc_and_collections",
+    "q": 726
+  },
+  {
+    "eligible": true,
+    "family": "cre_Students_Information_Systems",
+    "q": 441
+  },
+  {
+    "eligible": false,
+    "family": "customers_and_orders",
+    "q": 280
+  },
+  {
+    "eligible": false,
+    "family": "district_spokesman",
+    "q": 1191
+  },
+  {
+    "eligible": false,
+    "family": "e_commerce",
+    "q": 90
+  },
+  {
+    "eligible": false,
+    "family": "government_shift",
+    "q": 365
+  },
+  {
+    "eligible": false,
+    "family": "headphone_store",
+    "q": 924
+  },
+  {
+    "eligible": false,
+    "family": "institution_sports",
+    "q": 1678
+  },
+  {
+    "eligible": false,
+    "family": "movie_2",
+    "q": 1818
+  },
+  {
+    "eligible": true,
+    "family": "online_exams",
+    "q": 207
+  },
+  {
+    "eligible": true,
+    "family": "pilot_1",
+    "q": 1156
+  },
+  {
+    "eligible": false,
+    "family": "planet_1",
+    "q": 1915
+  },
+  {
+    "eligible": true,
+    "family": "real_estate_rentals",
+    "q": 1461
+  },
+  {
+    "eligible": false,
+    "family": "region_building",
+    "q": 335
+  },
+  {
+    "eligible": true,
+    "family": "restaurant_bills",
+    "q": 637
+  },
+  {
+    "eligible": false,
+    "family": "sing_contest",
+    "q": 753
+  },
+  {
+    "eligible": false,
+    "family": "soccer_3",
+    "q": 38
+  },
+  {
+    "eligible": false,
+    "family": "tv_shows",
+    "q": 145
+  },
+  {
+    "eligible": true,
+    "family": "university_rank",
+    "q": 1770
+  },
+  {
+    "eligible": true,
+    "family": "vehicle_driver",
+    "q": 187
+  },
+  {
+    "eligible": false,
+    "family": "vehicle_rent",
+    "q": 428
+  },
+  {
+    "eligible": false,
+    "family": "video_game",
+    "q": 1942
+  },
+  {
+    "eligible": false,
+    "family": "warehouse_1",
+    "q": 1757
+  },
+  {
+    "eligible": true,
+    "family": "aan_1",
+    "q": 1041
+  },
+  {
+    "eligible": false,
+    "family": "address_1",
+    "q": 786
+  },
+  {
+    "eligible": false,
+    "family": "advertising_agencies",
+    "q": 2074
+  },
+  {
+    "eligible": false,
+    "family": "art_1",
+    "q": 1227
+  },
+  {
+    "eligible": false,
+    "family": "bakery_1",
+    "q": 1576
+  },
+  {
+    "eligible": false,
+    "family": "bbc_channels",
+    "q": 134
+  },
+  {
+    "eligible": false,
+    "family": "bike_racing",
+    "q": 1472
+  },
+  {
+    "eligible": true,
+    "family": "boat_1",
+    "q": 862
+  },
+  {
+    "eligible": false,
+    "family": "book_1",
+    "q": 536
+  },
+  {
+    "eligible": false,
+    "family": "book_press",
+    "q": 1998
+  },
+  {
+    "eligible": false,
+    "family": "book_review",
+    "q": 594
+  },
+  {
+    "eligible": false,
+    "family": "car_racing",
+    "q": 1602
+  },
+  {
+    "eligible": false,
+    "family": "car_road_race",
+    "q": 1318
+  },
+  {
+    "eligible": false,
+    "family": "club_leader",
+    "q": 653
+  },
+  {
+    "eligible": false,
+    "family": "conference",
+    "q": 1093
+  },
+  {
+    "eligible": true,
+    "family": "country_language",
+    "q": 1389
+  },
+  {
+    "eligible": false,
+    "family": "cre_Doc_Workflow",
+    "q": 2024
+  },
+  {
+    "eligible": false,
+    "family": "cre_Doc_and_collections",
+    "q": 689
+  },
+  {
+    "eligible": false,
+    "family": "cre_Students_Information_Systems",
+    "q": 458
+  },
+  {
+    "eligible": false,
+    "family": "customers_and_orders",
+    "q": 263
+  },
+  {
+    "eligible": false,
+    "family": "district_spokesman",
+    "q": 1195
+  },
+  {
+    "eligible": true,
+    "family": "e_commerce",
+    "q": 74
+  }
+]

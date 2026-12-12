@@ -6,7 +6,7 @@ import time
 import pandas as pd
 import torch
 from transformers import AutoTokenizer, T5ForConditionalGeneration
-from common import HERE, RT, released, subset, verify, lines, write
+from common import HERE, RT, released, subset, verify, lines
 
 
 def main(device):
@@ -64,7 +64,7 @@ def main(device):
                 print('native',len(scores),round(time.perf_counter()-started),flush=True)
     assert len(scores)==len(all_indices)
     lines(HERE/'native.jsonl',scores)
-    write(HERE/'native-cost.json',dict(device=device,forwards=forwards,positions=sum(len(r['logs']) for r in scores),tokens=inputs,seconds=round(time.perf_counter()-started,3),generate_logp_check=generate_error))
+    print('Positions scored:',sum(len(r['logs']) for r in scores))
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--device',default='mps')
+    p=argparse.ArgumentParser();p.add_argument('--device',default='cuda')
     main(p.parse_args().device)

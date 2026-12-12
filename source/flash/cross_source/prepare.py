@@ -1,8 +1,6 @@
 """Assemble the precommitted public projections, never emitting reference fields."""
-import argparse
 import csv
 import hashlib
-import io
 import json
 import sqlite3
 import urllib.request

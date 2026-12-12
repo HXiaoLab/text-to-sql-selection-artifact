@@ -1,7 +1,7 @@
 """Optional author-side projection of original receipts to anonymous numeric inputs.
 
-Requires the private return folder, frozen follow-up directory and original
-public reference ledger. The two generated files suffice for public replay.
+Requires the private return folder, frozen follow-up directory and public
+BIRD transfer records. The two generated files suffice for public replay.
 """
 from pathlib import Path
 import csv, gzip, hashlib, json, sys
@@ -27,34 +27,29 @@ def sha(f):
 def main(returned, followup, public, output):
     output.mkdir(parents=True, exist_ok=True)
     assert not any((output/k).exists() for k in ('pools.json.gz', 'service.json.gz'))
-    ledger = loadgz(public/'a100/pairwise/ledger.json.gz')
-    with gzip.open(public/'measurements/systems/schedules/bird-transfer.jsonl.gz') as f:
+    with gzip.open(public/'schedules/bird-transfer.jsonl.gz') as f:
         src = {str(r['id']):r for r in map(json.loads, f)}
     with gzip.open(followup/'lever/Sys-BIRD.csv.gz', 'rt') as f:
         lever = {r['question']:int(r['R']) for r in csv.DictReader(f)}
-    db = sorted({src[q]['db'] for q in ledger['pools']})
     roster = loadgz(followup/'a100-rerun/panel.json.gz')['questions']
+    db = sorted({src[str(entry['id'])]['db'] for entry in roster})
     frozen = loadgz(followup/'a100-rerun/references.json.gz')
     gold = loadgz(followup/'judge-gold.json.gz')
     pools, ids = {}, {}
     for entry in roster:
         i = str(entry['id'])
-        p = ledger['pools'][i]
         q = src[i]
         assert q['db'] == entry['db'] and q['gold_status']=='ok'
-        assert p['sqlite']==entry['labels'] and p['cluster']==db.index(q['db'])
-        assert gold[i]['sha']==p['text_sha256']==[hashlib.sha256(t.encode()).hexdigest() for t in entry['texts']]
+        assert gold[i]['sha']==[hashlib.sha256(t.encode()).hexdigest() for t in entry['texts']]
         keys = {s['sha']:s for s in q['slots']}
         assert list(keys)==gold[i]['sha'] and len(q['slots'])==5
         assert gold[i]['ex']==[s['ex'] for s in keys.values()]
         assert all((s['ex'],s['status'])==(keys[s['sha']]['ex'],keys[s['sha']]['status']) for s in q['slots'])
-        assert [sum(v['sha']==s for v in q['slots']) for s in keys]==p['freq']
-        pools[i] = dict(db=p['cluster'], labels=p['sqlite'], ex=gold[i]['ex'],
-                        success=[int(s['status']=='ok') for s in keys.values()], freq=p['freq'],
+        freq = [sum(v['sha']==s for v in q['slots']) for s in keys]
+        pools[i] = dict(db=db.index(q['db']), labels=entry['labels'], ex=gold[i]['ex'],
+                        success=[int(s['status']=='ok') for s in keys.values()], freq=freq,
                         lever=lever[i], judgments={})
         for model in ('7','14','32'):
-            for orient in ['canonical','reverse']:
-                assert ledger['judges'][model][orient][i]==frozen[model][orient][i]
             pools[i]['judgments'][model]=[frozen[model][k][i] for k in ['canonical','reverse']]
         ids[i] = [pair[4] for pair in entry['pairs']]
     assert len(pools)==len(lever)==132

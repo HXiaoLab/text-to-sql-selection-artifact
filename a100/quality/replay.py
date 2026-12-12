@@ -5,13 +5,14 @@ import gzip
 import json
 from pathlib import Path
 import random
+import numpy as np
 import sys
 
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
 DATA = HERE / 'data'
 ROOT = HERE.parents[1]
-SCHEDULES = ROOT / 'measurements/systems/schedules'
+SCHEDULES = ROOT / 'schedules'
 sys.path.insert(0, str(SCHEDULES))
 import approximate
 import bounds
@@ -43,57 +44,31 @@ def split(bills):
 
 
 def vote():
-    known = {(x['panel'], x['q']): x for x in lines(DATA / 'vote-ex.jsonl.gz')}
-    assert len(known) == 2147 + 2 * 1534
+    """Verify the eight-draw BIRD vote on the same interface used for work counts."""
+    known = {x["q"]: x for x in lines(DATA / "vote-ex.jsonl.gz")}
+    assert len(known) == 1534
     rng = random.Random(42)
-    results = defaultdict(dict)
+    result = {}
     for pool in vote_replay.pools(ROOT):
-        name, q, _, _, slots, _, _ = pool
-        if name.startswith('TableQA/'):
-            break
-        if name not in ('Spider/OmniSQL-7B/8', 'BIRD/OmniSQL-7B/8/spider',
-                        'BIRD/OmniSQL-7B/8/bird'):
+        name, i, _, _, slots, _, _ = pool
+        if name != "BIRD/OmniSQL-7B/8/spider":
             continue
-        panel = 'Spider' if name.startswith('Spider/') else name.split('/')[-1]
-        i = q - 1 if panel == 'Spider' else q
-        x = known.pop((name, i))
+        x = known.pop(i)
+        assert x["panel"] == name
         decision = vote_replay.replay(pool, rng)[0]
-        for arm, key in (('winner', 'exhaustive_slot'), ('G', 'G_pick'), ('R', 'R_pick')):
+        for arm, key in (("winner", "exhaustive_slot"), ("G", "G_pick"), ("R", "R_pick")):
             k = decision[key]
             assert x[arm] == (slots.index(k) if k >= 0 else -1)
-        if x['ex'][0] is None:
-            assert panel != 'Spider' and i == 701 and x['ex'] == [None] * 8
-            extra = [s['ex'] for s in LONG['raw' if panel == 'bird' else 'form']]
-            assert extra == [1] * 8 and x['winner'] >= 0
+        if x["ex"][0] is None:
+            assert i == 701 and x["ex"] == [None]*8 and x["winner"] >= 0
+            assert [s["ex"] for s in LONG["form"]] == [1]*8
             continue
         def ex(j):
-            return x['ex'][j] if j >= 0 else 0
-        y = ex(x['winner'])
-        assert y == ex(x['G']) == ex(x['R'])
-        results[panel][i] = y
-    assert not known and results['spider'] == results['bird']
-    assert sum(results['Spider'].values()) == 1830 and sum(results['bird'].values()) == 1015
-    return results['bird'], dict(Spider=gold(list(results['Spider'].values())),
-                                 BIRD=gold(list(results['spider'].values())))
-
-
-def flash(lookup):
-    seals = json.loads((ROOT / 'source/flash/cross_source/slot-sha256.json').read_bytes())
-    tape = list(lines(ROOT / 'tapes/flash.jsonl.gz'))
-    out = {}
-    for name, panel in [('qwen', 'DPC'), ('luthor', 'Luthor'), ('omni', 'Spider2Lite')]:
-        bits = []
-        for seal, q in zip(seals[name], [r for r in tape if r['panel'] == name], strict=True):
-            key = 'flash_' + name, str(seal['id']).split(':')[-1]
-            qa = lookup.pop(key)
-            assert seal['hashes'] == qa['hashes']
-            counts = Counter(q['native'])
-            reps = [(counts[k] * (1 if len(q['scores']) == 1 else p), counts[k], -k) for k, p in q['scores']]
-            w = -max(reps)[2] if reps else 0
-            bits.append(qa['ex'][w])
-        out[panel] = gold(bits)
-    assert [(s['correct'], s['n']) for s in out.values()] == [(388, 480), (26, 28), (4, 32)]
-    return out
+            return x["ex"][j] if j >= 0 else 0
+        result[i] = ex(x["winner"])
+        assert result[i] == ex(x["G"]) == ex(x["R"])
+    assert not known and sum(result.values()) == 1015
+    return result, dict(BIRD=gold(list(result.values())))
 
 
 def certify(row, scores):
@@ -127,30 +102,56 @@ def certify(row, scores):
         labels = {}
         for k, j in first.items():
             s = slots[j]
-            eligible = tier and (mode == 'G' or row['executions'][s['text']]['conservative'])
+            eligible = tier and (mode == 'G' or row['eligible'][s['text']])
             labels[k] = ('result', s['result']) if eligible else ('text', s['text'])
         odd = [k for k in keys if labels[k] != labels[keys[0]]]
         triggers[mode] = len(keys) >= 3 and len(odd) == 1
         order = odd + [k for k in keys if k != odd[0]] if triggers[mode] else keys
         bills[mode] = stop(keys, labels)
         bills[mode+'_first'] = stop(order, labels)
+        if mode == "guard" and triggers[mode]:
+            bills["last"] = stop([keys[-1]] + keys[:-1], labels)
         assert bills[mode+'_first'][0] <= bills[mode][0] + 1
     assert bills['G'][0] <= bills['guard'][0] <= bills['R'][0]
     return bills, triggers
 
 
+def guarded_order(bird, triggers):
+    """Resample databases and retain all arrivals, including the zero differences."""
+    prior = set(json.loads((ROOT/"source/bird/inputs/prior600.json").read_bytes()))
+    assert len(prior) == 600 and prior == {q["q"] for q in bird if q["prior600"]}
+    totals = {k:sum(x[k] for x in triggers) for k in ("source", "exception", "last")}
+    assert (len(triggers), *totals.values()) == (73, 167, 110, 187)
+    arrivals = Counter(q["family"] for q in bird if q["q"] not in prior)
+    held = [x for x in triggers if x["q"] not in prior]
+    net = Counter()
+    for x in held:
+        net[x["db"]] += x["source"] - x["exception"]
+    groups = [(arrivals[db], net[db]) for db in sorted(arrivals)]
+    rng = random.Random(61201)
+    samples = []
+    for _ in range(20000):
+        n, delta = map(sum, zip(*rng.choices(groups, k=len(groups))))
+        samples.append(100*delta/n)
+    low, high = np.percentile(samples, [2.5, 97.5]).tolist()
+    n, delta = sum(arrivals.values()), sum(net.values())
+    assert (len(held), n, delta) == (43, 934, 36)
+    assert [round(x,2) for x in (100*delta/n, low, high)] == [3.85, 0.94, 7.83]
+    heldout = dict(questions=n, triggers=len(held), net=delta, net_per100=100*delta/n,
+                   db95_per100=[low, high], databases=len(groups), draws=20000, seed=61201)
+    return dict(triggers=len(triggers), **totals, heldout=heldout, records=triggers)
+
+
 def grade(lookup, voter):
-    capture = ROOT / 'new/bird-purchase-order/evidence/capture.json.gz'
+    capture = ROOT / 'source/bird/inputs/evidence/capture.json.gz'
     with gzip.open(capture) as fp:
         bird = json.load(fp)
-    with gzip.open(capture.with_name('paired.json.gz')) as fp:
-        overlap = {x['q']: x for x in json.load(fp) if x['union_trigger']}
-    assert len(overlap) == 180
-    old_audit = Counter()
-    spider = json.loads((ROOT / 'new/gradesql-7b/evidence/ledger.json').read_bytes())
-    native = {q['q']: q for q in lines(ROOT / 'a100/pointwise/data/gradesql.jsonl.gz')}
+    for q in bird:
+        q['eligible'] = [v['conservative'] for v in q['executions']]
+    spider = list(lines(ROOT / 'a100/pointwise/data/gradesql.jsonl.gz'))
+    triggers = []
     fresh = {q['q']: q['scores'] for q in lines(DATA / 'grade-scores.jsonl.gz')}
-    assert len(bird) == len(fresh) == 1534 and len(spider) == len(native) == 120
+    assert len(bird) == len(fresh) == 1534 and len(spider) == 120
     quality = defaultdict(list)
     data = defaultdict(list)
     transfer = Counter()
@@ -160,9 +161,9 @@ def grade(lookup, voter):
         for row in rows:
             i = row['q']
             audit = lookup.pop(('grade_'+name, str(i)))
-            slots, obs = row['slots'], row['executions']
-            assert audit['hashes'] == [obs[s['text']]['sql_hash'] for s in slots]
+            slots = row['slots']
             if name == 'bird':
+                assert audit['hashes'] == [row['executions'][s['text']]['sql_hash'] for s in slots]
                 panel = 'BIRD'
                 transfer['all_input_hashes'] += len(row['inputs'])
                 for v in fresh[i]:
@@ -175,27 +176,15 @@ def grade(lookup, voter):
                 assert len(scores) == len(fresh[i])
                 transfer['top_tier_scores'] += len(scores)
             else:
-                z = native[i]
-                panel = 'balanced' if z['role'] == 'natural' else 'competitive'
-                assert slots == z['slots']
+                assert audit["hashes"] == [row["sql_hashes"][s["text"]] for s in slots]
+                panel = 'balanced' if row['role'] == 'natural' else 'competitive'
                 tier = max(s['tier'] for s in slots)
                 keys = {s['key'] for s in slots if s['tier'] == tier}
-                scores = {k: p for k, p in zip(z['keys'], z['native'], strict=True) if k in keys}
+                scores = {k: p for k, p in zip(row['keys'], row['native'], strict=True) if k in keys}
             bills, active = certify(row, scores)
-            if name == 'spider':
-                old = {s['key']: s['score'] for s in row['verifications'] if s['key'] in scores}
-                assert certify(row, old)[0]['R'][1] == bills['R'][1]
-            elif i in overlap:
-                prior = overlap[i]
-                old_audit['pools'] += 1
-                assert prior['reference_slot'] == bills['R'][1]
-                for k, score in zip(prior['source_order'], prior['scores_in_source_order'], strict=True):
-                    old_audit['scores'] += 1
-                    old_audit['numeric_changes'] += scores[k] != score
-                for key, ep in [('G', 'materialized'), ('guard', 'guarded')]:
-                    earlier = prior['endpoints'][ep]
-                    assert bills[key] == (earlier['source_calls'], earlier['source_slot'])
-                    assert bills[key+'_first'] == (earlier['new_calls'], earlier['new_slot'])
+            if name == "bird" and active["guard"]:
+                triggers.append(dict(q=i, db=row["family"], source=bills["guard"][0],
+                                     exception=bills["guard_first"][0], last=bills["last"][0]))
             w = bills['R'][1]
             ties[panel] += sum(s == max(scores.values()) for s in scores.values()) > 1
             ex = audit['ex']
@@ -218,8 +207,6 @@ def grade(lookup, voter):
             if name == 'bird':
                 outcome['rescued'] += ex[w] > voter[i]
                 outcome['harmed'] += ex[w] < voter[i]
-    assert old_audit == dict(pools=180, scores=977, numeric_changes=31)
-    old_audit.update(winner_changes=0, source_or_exception_bill_changes=0)
     assert outcome == dict(rescued=53, harmed=53)
     assert transfer == dict(all_input_hashes=8458, top_tier_scores=7895, G_text_changes=211,
                             G_triggers=168, G_saved=142, G_added=35,
@@ -227,7 +214,7 @@ def grade(lookup, voter):
     assert [(sum(quality[p]), len(quality[p])) for p in ('BIRD', 'balanced', 'competitive')] == [
         (1015, 1533), (70, 80), (30, 40)]
     return dict(EX={p: gold(bits) for p, bits in quality.items()}, BIRD_vs_vote=outcome,
-                BIRD=transfer, overlap_audit=old_audit, tied_for_highest_among_distinct_keys=ties,
+                BIRD=transfer, guarded_order=guarded_order(bird,triggers), tied_for_highest_among_distinct_keys=ties,
                 costs={p: {k: split(data[p, k]) for k in ('G', 'guard')} for p in quality})
 
 
@@ -275,9 +262,8 @@ def main(out):
     assert LONG['question'] == 701 and LONG['verified_via_independent_scan']
     assert LONG['old_cutoff_s'] == 120 < LONG['extended_s'] < LONG['extended_cutoff_s']
     lookup = {(x['panel'], str(x['q'])): x for x in lines(DATA / 'slot-ex.jsonl.gz')}
-    assert len(lookup) == 2194
+    assert len(lookup) == 1654
     votes, vote_ex = vote()
-    flash_ex = flash(lookup)
     grades = grade(lookup, votes)
     assert not lookup
     lev = lever()
@@ -293,10 +279,13 @@ def main(out):
     for key, x in [('vote', vote_ex['BIRD']), ('GradeSQL', grades['EX']['BIRD']),
                    ('LEVER_transfer', lev['BIRD']['EX'])]:
         extended[key] = dict(correct=x['correct']+1, n=x['n']+1)
-    result = dict(vote=vote_ex, Flash=flash_ex, GradeSQL=grades, LEVER=lev,
+    result = dict(vote=vote_ex, GradeSQL=grades, LEVER=lev,
                   credit=credit, extended_gold_BIRD=extended)
-    out.write_text(json.dumps(result, indent=2, sort_keys=True, allow_nan=False)+'\n')
-    print('Checked vote, Flash, GradeSQL and LEVER execution labels, source-order bills and entry splits.')
+    out.parent.mkdir(exist_ok=True, parents=True)
+    with out.open("x") as f:
+        json.dump(result, f, indent=2, sort_keys=True, allow_nan=False)
+        f.write("\n")
+    print('Verified BIRD voting, GradeSQL and LEVER, including 73 guarded order comparisons.')
 
 
 if __name__ == '__main__':

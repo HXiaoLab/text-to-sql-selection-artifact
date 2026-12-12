@@ -1,47 +1,33 @@
-# BIRD Copeland judgments and repeated A100 service
+# Copeland judgments and service latency
 
-Run the following command from the artifact root with Python 3.11 or later and NumPy installed. Use a new output path.
+Run from the artifact root with a fresh output path.
 
 ```sh
-python3 -B a100/judges/replay.py --output judges.json
+python3 a100/judges/replay.py --output results/a100/judges.json
 ```
 
-This offline replay checks the stopping decisions and recomputes the statistics from recorded observations. It requires no GPU, model download, SQL text or database. It does not rerun model inference or measure new latencies.
+The 132 BIRD questions comprise 12 five-draw pools from each of 11 databases. The pools contain 605 distinct SQL candidates counted within questions and 1,129 unordered pairs. The judges used greedy BF16 Qwen2.5-Coder-Instruct models with automatic prefix caching on vLLM 0.11.1.
 
-## Reading the output
+## Frozen references
 
-| Evidence | Field in the output |
-|---|---|
-| Fixed-order bills, both schedules and both prompt protocols (Tables 2 and 4) | `frozen.judges[model][mode]`, including `source`, `cross` and `full` |
-| One-direction pruning, reversed winners and cycles | `frozen.judges[model].diagnostics` |
-| Calls on pools that admit a row decision at entry (Figure 3) | `frozen.judges[model].dual.source.entry` |
-| Live order effects, paired clocks and confidence intervals (Figures 4–5, Table 5) | `live.timing` for all 36 contrasts and `live.blocks` for individual rounds |
-| Exhaustive execution accuracy (Table 7) | `frozen.baselines` and `frozen.judges[model][mode].gold`, including rescues and harms against the one-direction selector and LEVER |
-| Mismatches against frozen and separately served references (Table 9) | `live.drift` with 2,112 deliveries per contract per configuration |
-| Plot inputs | `plot_data` contains the three Copeland entries of Figure 3 and all of Figures 4–5 |
+In `frozen.judges[model][mode]`, model keys are `7`, `14` and `32`. The `single` protocol uses one prompt order. The `dual` protocol charges both prompt orders and checks the certificate after both calls return. Each win earns a point. Ties favor the earliest SQL in source order.
 
-Model keys are `7`, `14` and `32`. In `single` each unordered pair incurs one call in its frozen prompt orientation. In `dual` the service submits both orientations, charges each direction and checks the certificate at the pair boundary. Each directed win contributes one point. Ties favor the earliest source text. Cross-group order stably moves pairs with different result labels ahead of within-group matches. The pruning comparison retains the earliest candidate in each group and reuses surviving matches.
+- `full`, `source` and `cross` give Full, source order and cross-group first. The latter stably moves pairs with different result labels ahead of the other pairs.
+- `gold` and `frozen.baselines` give EX on the common 132 questions. Gold labels play no role in stopping.
+- `diagnostics` under each model covers one prompt order, including the effect of keeping the earliest candidate per result group and reusing the surviving comparisons.
 
-In `live.timing`, positive A minus B means B was faster. Percentage savings divide by A. For Figure 4 the plotted change is cross-group first minus source, divided by source. For Figure 5 the reduction is exact text minus rows, divided by exact text. The median of the eight round percentages and the percentage based on pooled means use different denominators. The primary paired mean difference includes every round, including the slow 14B rounds.
+## Repeated service
 
-## Measurements and replay
+Each model and prompt protocol has eight paired rounds of five arms. Full, source-order R and G, and cross-group first R and G share question order and planned arrivals within a round. Adjacent rounds reversed the arm permutation. One prompt order used the calibrated arrival rates. Both prompt orders used 90% of separately calibrated drained Full throughput. See `live.rates` for requests per second.
 
-The panel comprises 12 five-draw DPC pools from each of 11 BIRD databases. There are 605 distinct texts within pools and 1,129 unordered pairs. The judges are greedy BF16 Qwen2.5-Coder-Instruct models served with automatic prefix caching on an A100 PCIe 80 GB using vLLM 0.11.1. No gold label enters the stopping test.
+The replay checks 240 blocks, 31,680 deliveries and 317,018 judge calls. Up to eight questions and two calls per question were in flight. With one prompt order, a call outstanding at delivery is charged and its outcome remains unknown to the certificate. The replay checks the first certifying checkpoint and the selected SQL using only available observations. The replay cross-checks [subset constraints](possible.py) against reachable win vectors and [integral maximum flow](flow.py).
 
-The repeated service protocol used eight paired rounds of five arms per model and orientation. The arms were exhaustive, source order for each contract, and cross-group order for each contract. Adjacent rounds reversed the arm permutation. Arms in each round shared question order and planned arrivals. One-direction loads were retained from calibration. Bidirectional loads were 90% of separately calibrated drained exhaustive throughput. See `live.rates` for the offered rates in requests per second. Compare policies within a model and orientation. Earlier two-run timing controls do not enter these estimates.
+- `live.blocks` retains every round, including round eight for 14B with one prompt order. Latency starts at scheduled arrival and includes admission wait.
+- `live.timing` reports A minus B in ms per question. A positive value favors B. Percentages divide by A. `round_median_pct` takes the median of eight round percentages and `mean_ratio_pct` uses the two pooled means. Paired 95% intervals resample entire rounds or entire databases with all rounds retained. Timing uses 10,000 draws from Python Random with seed 20261211. Database order follows first appearance after sorting by question ID. EX uses NumPy's default generator with the same seed and numeric database order.
+- `live.drift` compares each contract against frozen and separately served Full references on 2,112 deliveries per configuration. The fields `full_pair_R` and `full_pair_G` count disagreements among all 28 unordered pairs of Full rounds over 132 questions. The 3,696 comparisons reuse rounds and questions and serve as a descriptive baseline.
 
-The replay checks 240 service blocks, 31,680 deliveries and 317,018 paid directions. Up to eight questions and two directions per question were in flight. A one-direction service may have one unanswered call at delivery. The replay charges it and leaves its outcome unknown to the certificate. The Hall feasibility test in `possible.py` is checked against independent enumeration of reachable win vectors. The first certifying checkpoint and the selected text are checked for each arm against the observations available on that run. Mismatches with other invocations are reported separately.
+## Inputs
 
-Latencies start at scheduled arrival and include admission wait. The paired 95% intervals use 10,000 percentile replicates, sampling either entire rounds or entire database clusters with all rounds retained. The timing analysis uses Python Random with seed 20261211 and database order of first appearance after sorting by question ID. Paired EX changes use NumPy default_rng with the same seed and numeric database order.
+[pools.json.gz](pools.json.gz) holds question IDs, database clusters, source-order multiplicities, SQLite result labels, execution and EX bits, LEVER EX and both frozen winner vectors for each model. Failed executions have SQL-specific labels.
 
-## Inputs and provenance
-
-- `pools.json.gz` records BIRD question IDs, numeric database clusters, source-order multiplicities, positional SQLite labels, success and gold EX bits, the corresponding LEVER EX bit, and both frozen winner vectors for each model. Pair indices follow lexicographic source order. Unsuccessful results have text-specific labels.
-- `service.json.gz` contains the 240 timed blocks in execution order. Each question record holds planned offset, arrival slip, admission wait and post-admission duration in nanoseconds, followed by paid directions, selected text index, frozen champion and the observed sequence of direction-index/winner-index pairs. The dual sequence interleaves the two orientations of each pair. Relative durations omit wall-clock timestamps.
-- `extract.py` documents the projection from the original measurement return, frozen follow-up inputs and earlier public artifact. Custodians can use `python3 extract.py RETURN FOLLOWUP ORIGINAL_ARTIFACT EMPTY_DIRECTORY`. The extraction checks block hashes, the roster, candidate hashes and the recorded judgments. The public replay uses only the two compact files above. Original prompts, candidate queries, raw service logs and weights are excluded.
-
-### Independent flow check for Appendix A.1
-
-The recorded implementation enumerates subsets for pools of at most five texts. The offline verifier also checks each visited decision state by reachable win vectors and by integral maximum flow, using the [baseball elimination reduction](https://doi.org/10.1137/1008062) and [partial tournament feasibility](https://doi.org/10.1613/jair.4856). This additional implementation contributes no latency observations.
-
-To test a candidate, give it every unread incident point. Each remaining direction between rivals supplies one unit of flow to one of its two endpoints. Rival edges to the sink have capacity equal to the candidate's best possible total minus the rival's current score, reduced by one for a rival earlier in source order. Negative capacity rules out the candidate. Otherwise it can win exactly when the network routes all remaining points. Two orientations supply two units, which may split. In-flight judgments count as unknown until observed. With p pending directions and m texts, at most p unit augmentations each scan O(p + m) edges per target. The check is polynomial in the explicitly represented directions.
+[service.json.gz](service.json.gz) holds blocks in execution order. Each question gives the planned offset, arrival slip, admission wait and post-admission duration in nanoseconds, then paid calls, selected SQL index, frozen winner and observed pairs of call index and winner index. Both prompt orders are interleaved by pair. The optional [extract.py](extract.py) documents projection from the original receipts.

@@ -1,27 +1,7 @@
-"""Finite completion certificates. No mask reads an unpaid native or full outcome."""
-import argparse
-from collections import Counter
-from functools import lru_cache
-import itertools
+"""Finite completion certificates. A mask exposes only the results already observed."""
 
 FAIL=-1
 NEW=-2
-
-def prepare(row, interface):
-    obs=row["u"]
-    mapping={}
-    reps=[]
-    translated=[]
-    for i,item in enumerate(obs):
-        key=i if interface=="raw" else item["spaced" if interface=="space" else "lexical"]
-        if key not in mapping:
-            mapping[key]=len(reps)
-            reps.append(i)
-        rep=reps[mapping[key]]
-        assert obs[rep]["native"]==item["native"] and obs[rep]["full"]==item["full"]
-        translated.append(mapping[key])
-    slots=[translated[i] for i in row["slots"]]
-    return [obs[i] for i in reps], [slots.count(i) for i in range(len(reps))], reps
 
 def completion_winners(u,weights,seen):
     """Exact feasible (representative, native group) in a width/cap black-box relaxation.
@@ -107,58 +87,3 @@ def certificates(u,weights,mask,dynamic):
         if all(same(i,k) for i,k in opts):
             return (weak,d,None)
     return (weak,None,None)
-
-def compute(row,interface):
-    u,w,reps=prepare(row,interface)
-    for v in u: v["ordered"]=row["ordered"]
-    n=len(u)
-    allmask=(1<<n)-1
-    dynamic=row["clock"] or row["unordered_limit"]
-    cert=lru_cache(None)(lambda mask:certificates(u,w,mask,dynamic))
-    orders={"first":list(range(n)),"freq":sorted(range(n),key=lambda i:(-w[i],i))}
-    orders["interleave"]=orders["freq"]
-    orders["full"]=orders["first"]
-    winner=row["native_rep"]
-    target=row["u"][winner] if winner>=0 else None
-    def check(i):
-        if i==FAIL:
-            assert target is None
-            return [1]*7
-        v=u[i]
-        assert target
-        return [int(reps[i]==winner),int(v["form"]==target["form"]),int(v["native"]==target["native"]),
-                int(v["full"]==target["full"] and v["fstatus"]=="ok"),int(v["seq"]==target["seq"] and v["fstatus"]=="ok"),
-                int(v["typed"]==target["typed"] and v["fstatus"]=="ok"),int(v["rawhash"]==target["rawhash"])]
-    # Raw, delivered format, native and dense outcomes retain separate checks.
-    result={}
-    for cname,initial in (("cold",0),("first",1),("hot",allmask)):
-        plans={}
-        minima=[n]*3
-        for mask in range(1<<n):
-            if mask&initial!=initial:continue
-            cost=(mask^initial).bit_count()
-            for j,pick in enumerate(cert(mask)):
-                if pick is not None:minima[j]=min(minima[j],cost)
-        for name,order in orders.items():
-            mask=initial
-            trace=[]
-            stops={}
-            while True:
-                weak,g,r=cert(mask)
-                for tag,pick in (("w",weak),("g",g),("r",r)):
-                    if tag in stops or pick is None or (name=="full" and mask!=allmask):
-                        continue
-                    count=0 if pick<0 else len({u[i]["form"] for i in range(pick) if not(mask&(1<<i)) and u[i]["form"]!=u[pick]["form"]})
-                    stops[tag]=[len(trace),reps[pick] if pick>=0 else -1,count,check(pick)]
-                if "r" in stops:
-                    assert "g" in stops
-                    break
-                rank=orders["first"] if name=="interleave" and weak is not None else order
-                j=next(i for i in rank if not mask&(1<<i))
-                trace.append(reps[j]);mask|=1<<j
-            assert stops["r"][3][1]
-            assert stops["g"][3][1] or (stops["g"][3][3] and not dynamic)
-            plans[name]=dict(trace=trace,stops=stops)
-        result[cname]={"build":initial.bit_count(),"min":minima,"plans":plans}
-    return result
-

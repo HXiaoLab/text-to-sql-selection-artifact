@@ -1,8 +1,7 @@
 """Restore the author-supplied external documents to the first archived projection."""
 import json
-from omni import BASE, HERE, PRED, QUEST, RUNTIME
+from omni import archive, BASE, HERE, PRED, QUEST, RUNTIME
 from prepare import digest, save
-from zip_source import archive
 
 
 def main():

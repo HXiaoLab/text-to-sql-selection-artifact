@@ -4,7 +4,7 @@ import gzip
 import json
 from pathlib import Path
 
-from project_observations import ids, vote, fields
+from project_observations import ids, vote
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -46,61 +46,12 @@ def lever(folder,expected):
                               same_individual_winner=winner,total=len(expected))))
 
 
-def external(folder, expected):
-    raw=records(folder/'measurements.jsonl.gz')
-    measured={(r['panel'],r['id']):r for r in raw}
-    # The question and family numbers in the publication use the full, eligible
-    # public release. TableQA-8 is a subset so it introduces no additional IDs.
-    base=lambda p:'TableQA' if p.startswith('TableQA') else p
-    ids_={k:i+1 for i,k in enumerate(sorted({(base(r['panel']),r['id']) for r in raw}))}
-    cls={k:i+1 for i,k in enumerate(sorted({(base(r['panel']),r['family']) for r in raw}))}
-    names='panel slots shape weak full width nrows nweak status order_sensitive dynamic'
-    got=[fields(r,names)|dict(question=ids_[base(r['panel']),r['id']],cluster=cls[base(r['panel']),r['family']]) for r in measured.values()]
-    panels={r['panel'] for r in raw}
-    assert panels in ({'Spider2','TableQA'},{'Spider2','TableQA','TableQA-8'})
-    truth=[fields(r,names+' question cluster') for r in expected if r['panel'] in panels]
-    by_id=lambda r:(r['panel'],r['question'])
-    compare('external-sql',sorted(got,key=by_id),sorted(truth,key=by_id))
-
-
-def flash(folder,expected,panel):
-    source=ROOT/'source'/'flash'/'cross_source'/'slot-sha256.json'
-    seal=json.loads(source.read_text())[panel]
-    raw=records(folder/'groups.jsonl')
-    data={str(q['qid']):q for q in raw if q.get('panel','primary')=='primary'}
-    truth=[r for r in expected if r['panel']==panel]
-    compared=0
-    largest=0
-    matches=0
-    for s,r in zip(seal,truth,strict=True):
-        bank=data[str(s['id'])]
-        groups=bank['groups']
-        native=[None]*len(r['native'])
-        for g in groups:
-            for slot in g['slots']:native[slot]=g['slot']
-        assert native==r['native'], (s['id'],'native groups')
-        stored=dict(r['scores'])
-        assert set(stored)=={g['slot'] for g in groups}
-        for g in groups:
-            old=stored[g['slot']]
-            if old is None:assert g['p_yes'] is None
-            else:
-                delta=abs(old-g['p_yes'])
-                largest=max(largest,delta)
-                matches+=int(delta==0)
-                compared+=1
-    print(json.dumps(dict(panel=panel,matched_group_structures=len(truth),compared_scores=compared,
-                          identical_fresh_probabilities=matches,max_abs_difference=largest)))
-
-
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('mode',choices=['vote','lever','external','qwen','omni','luthor'])
+    parser.add_argument('mode',choices=['vote','lever'])
     parser.add_argument('folder',type=Path)
     a=parser.parse_args()
-    tape=a.mode if a.mode in ['vote','lever','external'] else 'flash'
+    tape=a.mode
     expected=records(ROOT/'tapes'/(tape+'.jsonl.gz'))
     if a.mode=='vote':compare('omni-vote',vote(a.folder),expected)
     elif a.mode=='lever':lever(a.folder,expected)
-    elif a.mode=='external':external(a.folder,expected)
-    else:flash(a.folder,expected,a.mode)

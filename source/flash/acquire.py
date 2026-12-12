@@ -2,11 +2,9 @@ from pathlib import Path
 import json,hashlib,shutil,zipfile
 from urllib.request import urlopen
 DPC = "f75c759e58cc5b2b2a0d9b5227e38536e9a248ad"
-EVAL = "e97acc546ecbee8fa27fa8dbf025ef61493a876c"
 CAND = "Qwen2.5-Coder-7B-Instruct_SPIDER_Test.json"
 GDRIVE = "https://drive.usercontent.google.com/download?export=download&confirm=t&id="
 SPIDER_URL = GDRIVE + "1403EGqzIDoHMdQF4c9Bkyl7dZLZ5Wt6J"
-SUITE_URL = GDRIVE + "1mkCx2GOFIqNesD4y8TDAO1yX1QZORP5w"
 CAND_URL = f"https://raw.githubusercontent.com/HKUSTDial/DPC/{DPC}/results/candidates/{CAND}"
 SOURCE_SHA = "00636695dabed6b5f4b8328a16b13e069a2f16591d5efcce57660669c85b121b"
 CAND_SHA = "d03e3cbf06a8b1a8d972b745cdb562853d463e54d3d21dfd0e3007eba5e2873d"

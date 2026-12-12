@@ -39,5 +39,3 @@ def write(path, obj):
 
 def lines(path, rows):
     path.write_text(''.join(json.dumps(r, sort_keys=True, separators=(',',':'),ensure_ascii=False)+'\n' for r in rows))
-
-

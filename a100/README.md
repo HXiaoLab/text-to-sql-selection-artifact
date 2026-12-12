@@ -1,18 +1,23 @@
-# A100 evidence and fidelity checks
+# A100 evidence
 
-The local live studies used NVIDIA A100 PCIe 80 GB hardware. Run `python3 run.py --a100-only --output server-results` from the repository root. This command verifies recorded evidence on CPU with Python 3.11+ and NumPy. The files below are written under `server-results/a100/`.
+Run each module from the artifact root with Python 3.11 or newer, NumPy and assertions enabled. Use a fresh output path. The commands below replay recorded observations on CPU. They require no model weights, inference server or running database.
 
-| Report | Measurement and role |
+```sh
+python3 a100/judges/replay.py --output results/a100/judges.json
+python3 a100/pairwise/replay.py --output results/a100/pairwise.json
+python3 a100/quality/replay.py --output results/a100/quality.json
+python3 a100/pointwise/replay.py --output results/a100/pointwise.json
+python3 a100/engines/replay.py --output results/a100/engines.json
+```
+
+| Module | Evidence |
 |---|---|
-| [judges.json](judges/README.md) | Primary vLLM judge experiment for Tables 4, 5 and 9. Qwen2.5-Coder-Instruct 7B, 14B and 32B, one or two orientations. Eight paired rounds per setting over the same 132 BIRD pools. Includes frozen pruning, EX, in-run certificates and independent reference comparisons. |
-| [quality.json](quality/README.md) | BIRD GradeSQL census, 7,895 distinct top-tier scores on 1,534 questions. Rebuilds entry and contested bills, execution accuracy, gold coverage, Spider controls and the common 132-pool baselines. The attached vote, Flash and LEVER gold inputs also use historical evidence. |
-| [pointwise.json](pointwise/README.md) | LEVER re-scoring, 120 Spider GradeSQL checks, four Flash checks, 100 Spider pools for batching, SQLite acquisition, shared service and fresh generation. Includes the separate dense-input sweep. |
-| [engines.json](engines/README.md) | PostgreSQL and DuckDB on original tables, 132 BIRD and 100 Spider questions. Two passes and three policies give 2,784 deliveries. |
-| [pairwise.json](pairwise/README.md) | Original single-orientation reference and knockout in Table 2. Its earlier two-pass serving controls are kept separate from the eight-round clock and drift estimates. |
-| [plot-data.json](../figures/README.md) | Inputs for Figures 3–6 reconstructed from the four primary reports and checked against the paper. |
+| [Judges](judges/README.md) | Frozen Copeland decisions, EX and eight rounds of five service arms for each model size and prompt protocol on 132 BIRD questions |
+| [Knockout](pairwise/README.md) | Source order with the same 32B judgments and one prompt order |
+| [Quality](quality/README.md) | GradeSQL, LEVER and BIRD voting, including EX coverage, work at entry and the guarded order comparison |
+| [Pointwise](pointwise/README.md) | Verifier score checks, SQLite retrieval, batch widths and five-draw generation |
+| [Engines](engines/README.md) | PostgreSQL and DuckDB retrieval with LEVER on Spider and BIRD |
 
-The [model manifest](models.json) gives upstream revisions and weight digests. Numeric projections preserve question-local result classes, paid work and measured durations. Extraction scripts document the conversion from original returns for authorized custodians. The replay requires only the public inputs. It never launches an inference server.
+Full evaluates all eligible inputs of the selector. R certifies the winning SQL and G certifies its result group. Each module counts its own unit of work. Compare times within a workload, model and prompt protocol. Repeated rounds use the same questions.
 
-Each judge size has its own reference. The one- and two-direction configurations also use different offered loads. Pair arms within a configuration. Database intervals resample whole databases, while paired-round intervals resample entire rounds on the same questions. Neither treats the eight repetitions as fresh independent test questions.
-
-The [remote SQLite experiment](../measurements/systems/README.md) used a local M3 Pro verifier and is outside this directory. Historical replay, new forwards and repeated clocks have distinct provenance. In particular, the fresh Flash check covers four pools. The 540-pool score comparison uses the historical tape.
+The recorded server used an NVIDIA A100 PCIe 80 GB. The [model manifest](models.json) gives upstream revisions and file digests. The optional projection scripts document how the authors converted the original records to public inputs. They require source records outside this distribution. All inputs for the replay commands are included.

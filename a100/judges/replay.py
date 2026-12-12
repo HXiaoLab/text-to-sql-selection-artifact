@@ -301,7 +301,17 @@ def live(pools,refs,blocks):
                     labels=pools[q]['labels'] if arm.endswith('G') else range(len(pools[q]['labels']))
                     mismatch['frozen_'+arm[-1]]+=labels[j]!=labels[refs[m,mode][q]]
                     mismatch['full_'+arm[-1]]+=labels[j]!=labels[block['full']['selected'][q]]
-        drift.append(dict(model=m,mode=mode,n_per_contract=2*132*8,**mismatch))
+        # Table 7 compares each unordered pair of Full runs on the same question.
+        # Comparisons share questions and rounds.
+        pairs = list(combinations([r["full"]["selected"] for r in rounds], 2))
+        mismatch.update(dict(full_pair_R=0, full_pair_G=0))
+        for left, right in pairs:
+            for q, pool in pools.items():
+                i, j = left[q], right[q]
+                mismatch["full_pair_R"] += i != j
+                mismatch["full_pair_G"] += pool["labels"][i] != pool["labels"][j]
+        drift.append(dict(model=m,mode=mode,n_per_contract=2*132*8,
+                          n_full_pairs=len(pairs)*len(pools),**mismatch))
     return dict(requests=delivered,paid=paid_total,paired_rounds=len(by_run),
                 rates={m:{mode:rates[m,mode] for mode in MODES} for m in SIZES},
                 timing=timing,blocks=cells,drift=drift)
@@ -345,7 +355,7 @@ def main():
     with dest.open('x') as f:
         json.dump(result,f,indent=2,allow_nan=False)
         f.write('\n')
-    print('Verified 132 tournament pools, 240 service blocks, 31,680 deliveries and 317,018 paid directions.')
+    print('Verified 132 tournament pools, 240 service blocks, 31,680 deliveries and 317,018 judge calls.')
 
 
 if __name__ == '__main__':

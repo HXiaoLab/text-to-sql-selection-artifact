@@ -1,0 +1,12 @@
+selector,panel,schedule,unit,questions,Full,R,G,Full_minus_R,R_minus_G
+OmniSQL 7B vote,Spider,frequency first,execution,2147,6744,3783,3698,2961,85
+OmniSQL 7B vote,BIRD,frequency first,execution,1534,7722,4538,4453,3184,85
+Flash-SQLite,Three samples,largest group first,verifier score,540,443,393,393,50,0
+LEVER,Spider,highest bound first,verifier score,1032,14213,2786,2176,11427,610
+GradeSQL,Spider balanced,source order,verifier score,80,277,96,39,181,57
+GradeSQL,Spider competitive,source order,verifier score,40,184,81,78,103,3
+GradeSQL,BIRD,source order,verifier score,1534,7895,3890,2018,4005,1872
+GradeSQL,BIRD guarded,source order,verifier score,1534,7895,3890,2829,4005,1061
+Knockout 32B,BIRD,source order,judge call,132,473,473,357,0,116
+Copeland 32B one prompt order,BIRD,source order,judge call,132,1129,878,628,251,250
+Copeland 32B both prompt orders,BIRD,source order,judge call,132,2258,1844,1358,414,486

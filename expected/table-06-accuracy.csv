@@ -1,0 +1,12 @@
+reference,correct,scorable,EX_pct
+first,44,132,33.333333333333336
+first_executable,54,132,40.90909090909091
+vote,53,132,40.15151515151515
+lever,58,132,43.93939393939394
+Copeland 7B one prompt order,49,132,37.121212121212125
+Copeland 7B both prompt orders,52,132,39.39393939393939
+Copeland 14B one prompt order,52,132,39.39393939393939
+Copeland 14B both prompt orders,53,132,40.15151515151515
+Copeland 32B one prompt order,57,132,43.18181818181818
+Copeland 32B both prompt orders,60,132,45.45454545454545
+upper_bound,70,132,53.03030303030303

@@ -3,7 +3,7 @@
 Run `python examples.py` from any directory. No database or font downloads
 are needed. Each PDF is 240 PostScript points wide with TrueType subsets.
 The driver witness is OmniSQL-7B Spider test 1607 (car_racing); the second
-example is a constructed, one-direction-per-pair Copeland tournament.
+example is a constructed Copeland tournament using one prompt order per pair.
 """
 from pathlib import Path
 from itertools import product
@@ -71,19 +71,19 @@ def save(ax, name, title):
 def driver():
     ax = page(119)
     label(ax, 2, 7, "How many drivers have fewer than 150 points?", 8.55, INK, True)
-    for x, v, a in [(2, "Predicate on a text column", "left"),
+    for x, v, a in [(2, "SQL predicate", "left"),
                     (186, "Draws", "center"), (222, "Count", "center")]:
         label(ax, x, 23, v, 7.95, MID, True, a)
     line(ax, 2, 30, 238, 30)
-    for y, key, query, draws in [(40.5, "A", "Points < 150", 2),
+    for y, candidate, predicate, draws in [(40.5, "A", "Points < 150", 2),
                                  (57, "B", "CAST(Points AS INTEGER) < 150", 6)]:
-        dot(ax, 9, y, key, INK, r=6.2)
-        label(ax, 21, y, query, 8.1, mono=True)
+        dot(ax, 9, y, candidate, INK, r=6.2)
+        label(ax, 21, y, predicate, 8.1, mono=True)
         label(ax, 186, y, str(draws), 8.6, INK, False, "center")
         label(ax, 222, y, "4", 8.6, INK, True, "center")
     for x, c, bg, k, header, reason in [
-            (2, PLUM, LILAC, "G", "1 read  ·  return B", "Six votes settle the count."),
-            (125, RUST, PEACH, "R", "2 reads  ·  return A", "A is first in source order.")]:
+            (2, PLUM, LILAC, "G", "1 execution → B", "Six votes settle the count."),
+            (125, RUST, PEACH, "R", "2 executions → A", "A is in position 1.")]:
         rect(ax, x, 69, 113, 32, bg, 3)
         dot(ax, x+11, 79, k, c, r=6.2)
         label(ax, x+22, 79, header, 8.1, c, True)
@@ -110,8 +110,8 @@ def copeland():
         label(ax, x, 7, t, 8.35, INK, True, a)
     line(ax, 2, 15, 238, 15)
     centers = [26.5, 46.5, 66.5, 86.5]
-    for y, color, back, title in [(66.5, PLUM, LILAC, "G   Same rows"),
-                                  (86.5, RUST, PEACH, "R   Exact SQL")]:
+    for y, color, back, title in [(66.5, PLUM, LILAC, "Same rows (G)"),
+                                  (86.5, RUST, PEACH, "Exact SQL (R)")]:
         rect(ax, 2, y-9, 236, 18, back, 2)
         label(ax, 169, y, title, 8.0, color, True)
     for y, t in zip(centers, ["Start", "A beats C", "B beats C", "A beats B"]):

@@ -52,7 +52,8 @@ def lever():
         decisions = {}
         for layout, scores in all_scores.items():
             assert len(scores) == len(slots) and max(scores) <= 0
-            w = winner(priors, scores)
+            w = winner(priors, [scores[j] for j in first])
+            assert w == winner(priors, scores)
             decisions[layout] = [w]
             for contract, labels in (("G", rows), ("R", texts)):
                 chosen, keys = shared(texts, rows, priors, tokens,
@@ -105,9 +106,7 @@ def grade_flash():
     stats = Counter()
     for x in data:
         role = {"natural": "balanced", "stress": "competitive"}[x["role"]]
-        old, _ = grade_bills(x, x["archived"])
         native, bill = grade_bills(x, x["native"])
-        assert old == native
         costs[role].update(bill)
         costs[role].update(pools=1, keys=len(x["keys"]))
         control = [grade_bills(x, [yes(p) for p in x[b]]) for b in ("singleton", "mixed")]
@@ -130,7 +129,7 @@ def grade_flash():
             assert -max(scores)[2] == x["archived_slot"]
     n = sum(len(x["groups"]) for x in flash)
     assert len(flash) == 4 and n == 12
-    return dict(grade_bills=costs, first_token_control=stats, native_legacy_winner_changes=0,
+    return dict(grade_bills=costs, first_token_control=stats,
                 flash=dict(pools=len(flash), keys=n, winner_changes=0))
 
 
@@ -181,7 +180,7 @@ class Spider:
         for row in data:
             self.check(row, row["selected"], row["arm"])
             assert row["paid"] == len(row["inputs"])
-        audit = json.loads((ROOT / "new/snapshot-audit/manifest.json").read_text())
+        audit = json.loads((ROOT / "snapshot/manifest.json").read_text())
         expected = {p["id"]: p for p in audit["pairs"]}
         for rep in range(2):
             changed = {i for i in self.ids if index[i, rep, "G"]["literal"] != index[i, rep, "R"]["literal"]}
@@ -192,14 +191,7 @@ class Spider:
                     s = index[i, rep, goal]
                     assert expected[i][goal]["slot"] == s["selected"]
                     assert expected[i][goal]["sql_sha256"] == s["literal"]
-        v, cells = {}, {}
-        for a in ("Full", "G", "R"):
-            group = [x for x in data if x["arm"] == a]
-            v[a] = self.vector(group, lambda x: x["elapsed_ns"]/1e6)
-            cells[a] = dict(paid=sum(x["paid"] for x in group), ms=stats_ms([x["elapsed_ns"] for x in group]))
-        assert [c["paid"] for c in cells.values()] == [2880, 386, 500]
-        return dict(cells=cells, R_minus_G_ms=self.interval(v["R"] - v["G"]),
-                    changed_paths=paths, matched_snapshot_pairs=sorted(changed))
+        return dict(changed_paths=paths, matched_snapshot_pairs=sorted(changed))
 
     def batches(self):
         data = load("batch")
@@ -229,76 +221,8 @@ class Spider:
                             S_minus_U_ms=self.interval(t["S"]-t["U"]),
                             extra_ms_per_read=self.interval(t["S"]-t["U"], reads["U"]-reads["S"]),
                             U_cost_per_read_ms=arm["U"]["acquisition_ms"]*100/1780)
-        recorded = json.loads((HERE / "reported-headroom.json").read_text())
-        for b in WIDTHS:
-            est = cells[b]["extra_ms_per_read"]
-            old = recorded[str(b)]
-            cells[b]["reported_extra_ms_per_read"] = old
-            assert abs(est[0] - old[0]) < .000051
-            assert np.array_equal(np.sign(est), np.sign(old))
         assert [cells[b]["arms"]["PG"]["overshoot_per_100"] for b in WIDTHS] == [0,65,209,433,760]
         return cells
-
-    def cache(self):
-        data = load("cache")
-        builds = load("builds")
-        assert len(data) == 2400 and len(builds) == 6
-        build = {}
-        totals = {}
-        for state in ("empty", "partial", "all"):
-            alloc = []
-            for x in builds:
-                if x["state"] != state:
-                    continue
-                by_q = {y["id"]: y["ms"] for y in x["by_question"]}
-                overhead = (x["ms"] - sum(by_q.values()))/len(self.ids)
-                alloc.append([by_q.get(i, 0.0) + overhead for i in self.ids])
-            assert len(alloc) == 2
-            build[state] = np.mean(alloc, axis=0)
-            totals[state] = float(np.sum(alloc))
-        cells, first, revisit = {}, {}, {}
-        for state in build:
-            for arm in ("R", "C", "S", "U"):
-                k = state + "_" + arm
-                group = [x for x in data if x["state"] == state and x["arm"] == arm]
-                for row in group:
-                    for step in ("initial", "revisit"):
-                        self.check(row, row[step]["slot"], arm)
-                first[k] = build[state] + self.vector(group, lambda x: x["initial"]["ms"])
-                revisit[k] = self.vector(group, lambda x: x["revisit"]["ms"])
-                cells[k] = dict(first_including_build_ms=float(first[k].mean()),
-                                revisit_ms=float(revisit[k].mean()),
-                                paid=sum(x["initial"]["paid"] for x in group),
-                                reads=sum(x["initial"]["reads"] for x in group),
-                                revisit_captures=sum(x["revisit"]["captures"] for x in group))
-        for k, cell in cells.items():
-            horizons = [1, 2] if cell["revisit_captures"] else [1, 2, 4, 8, 16, 32, 64, 128]
-            initial = first[k] - first["empty_R"]
-            later = revisit[k] - revisit["empty_R"]
-            cell["projected_total_minus_empty_zero_ms"] = {
-                h: self.interval(initial + (h-1)*later) for h in horizons}
-        assert round(cells["all_R"]["projected_total_minus_empty_zero_ms"][128][0], 2) == 284.84
-        return dict(build_ms_both_passes=totals, cells=cells,
-                    memo_lookup_mean_ms=float(np.mean([x["memo_ms"] for x in data])))
-
-    def load_test(self):
-        blocks = load("open-loop")
-        assert len(blocks) == 12
-        services = {}
-        for fraction in (0.5, 0.9, 1.2):
-            cell = {}
-            for arm in ("PG", "PR"):
-                pair = [x for x in blocks if x["offered_fraction"] == fraction and x["arm"] == arm]
-                assert {x["rep"] for x in pair} == {0, 1}
-                for x in pair:
-                    assert x["B"] == 4 and sorted(y["id"] for y in x["rows"]) == self.ids
-                    for row in x["rows"]:
-                        self.check(row, row["slot"], arm, x["B"])
-                ns = [y["end_to_end_ns"] for x in pair for y in x["rows"]]
-                cell[arm] = dict(offered_qps=pair[0]["offered_qps"], latency_ms=stats_ms(ns),
-                                 completed_qps=len(ns)*1e9/sum(x["makespan_ns"] for x in pair))
-            services[fraction] = cell
-        return services
 
 
 def generation():
@@ -313,34 +237,13 @@ def generation():
         assert (inline["arm"], inline["B"]) == (r["inline_arm"], r["inline_width"])
         t = [r["gen_ns"], inline["forward_ns"], r["preview_ns"]+inline["exec_ns"]]
         timing.append([r["inline_total_ns"], *t, r["inline_total_ns"]-sum(t)])
-    # Interpolate each contribution at the same two rows bracketing the total P95.
     clocks = np.asarray(sorted(timing), dtype=float)/1e6
-    pos = (count-1)*.95
-    tail = clocks[int(pos)] + (pos-int(pos))*(clocks[int(pos)+1]-clocks[int(pos)])
     names = ("total", "generation", "forward", "sql", "orchestration")
     result[n] = dict(questions=count, fresh_draws=sum(x["fresh_draws"] for x in rows),
-                     mean_ms=dict(zip(names, clocks.mean(axis=0).tolist())),
-                     at_total_p95_ms=dict(zip(names, tail.tolist())),
-                     cached_width4_mean_ms={arm: float(np.mean(
-                         [s["select_ns"] for x in rows for s in x["services"]
-                          if s["arm"] == arm and s["B"] == 4]))/1e6 for arm in ("PG", "R")})
+                     mean_ms=dict(zip(names, clocks.mean(axis=0).tolist())))
     assert round(result[5]["mean_ms"]["total"], 2) == 455.15
+    assert round(result[5]["mean_ms"]["generation"], 2) == 431.12
     return result
-
-
-def saturation():
-    clocks = load("saturation")
-    cells = {}
-    for b in WIDTHS:
-        rows = [r for r in clocks if r["B"] == b]
-        assert all(0 < r["n"] <= b and r["elapsed_ns"] > 0 for r in rows)
-        assert Counter(r["rep"] for r in rows) == {0: 1440//b, 1: 1440//b}
-        n = sum(r["n"] for r in rows)
-        assert n == 2880
-        cells[b] = dict(inputs=n, launches=len(rows),
-                        ms_per_input=sum(r["elapsed_ns"] for r in rows) / n / 1e6)
-    assert [round(cells[b]["ms_per_input"], 2) for b in [8,16]] == [5.22,4.62]
-    return cells
 
 
 def main():
@@ -352,10 +255,11 @@ def main():
     spider = Spider()
     report = dict(bootstrap=dict(seed=SEED, draws=DRAWS, clusters=19),
                   lever=lever(), controls=grade_flash(), prepaid=spider.prepaid(),
-                  batch=spider.batches(), saturation=saturation(), cache=spider.cache(), generation=generation(),
-                  open_loop=spider.load_test())
+                  batch=spider.batches(), generation=generation())
     args.output.parent.mkdir(exist_ok=True, parents=True)
-    args.output.write_text(json.dumps(report, allow_nan=False, indent=2) + "\n", encoding="utf-8")
+    with args.output.open("x") as f:
+        json.dump(report, f, indent=2, allow_nan=False)
+        f.write("\n")
     print("A100 scores and service traces verified. Wrote", args.output)
 
 

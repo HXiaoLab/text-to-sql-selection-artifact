@@ -23,18 +23,19 @@ def main(audit, returned, out):
     labels = {}
     with gzip.open(audit / 'pointwise/pools.jsonl.gz', 'rt') as stream:
         for q in map(json.loads, stream):
+            if q['panel'] not in ('grade_bird','grade_spider'):
+                continue
             key = q['panel'], q['id']
             assert key not in labels
             labels[key] = dict(panel=q['panel'], q=q['id'],
                                hashes=[s['sha'] for s in q['slots']],
                                ex=[s['ex'] for s in q['slots']])
-    assert len(labels) == 2194
+    assert len(labels) == 1654
     save(out / 'slot-ex.jsonl.gz', labels.values())
     vote = []
     with gzip.open(audit / 'votes/vote_questions.csv.gz', 'rt') as stream:
         for r in csv.DictReader(stream):
-            if r['panel'] in ('Spider/OmniSQL-7B/8', 'BIRD/OmniSQL-7B/8/spider',
-                              'BIRD/OmniSQL-7B/8/bird'):
+            if r['panel'] == 'BIRD/OmniSQL-7B/8/spider':
                 ex = [int(s) if s != '-' else None for s in r['slot_ex']]
                 vote.append(dict(panel=r['panel'], q=int(r['id']), ex=ex,
                                  winner=int(r['exhaustive_slot']), G=int(r['G_slot']),

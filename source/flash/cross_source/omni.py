@@ -4,7 +4,9 @@ import json
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from prepare import HERE, RUNTIME, digest, save, schema, select
+from prepare import HERE, RUNTIME, digest, save, select
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from zip_source import archive
 
 SOURCE = 'omni-spider2'

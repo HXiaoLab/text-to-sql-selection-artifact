@@ -1,84 +1,84 @@
-"""Verify the public archive and rebuild the reported comparisons without a GPU."""
+"""Rebuild the manuscript tables and figure inputs from recorded observations."""
 import argparse
+import csv
 import hashlib
-import json
 from pathlib import Path
 import subprocess
 import sys
 from time import monotonic
 
 sys.dont_write_bytecode = True
-import replay
-
-HERE = Path(__file__).resolve().parent
-PANELS = ('gradesql-7b', 'spider2-extension', 'tableqa-extension', 'third-vote',
-          'bird-purchase-order', 'bird-position', 'bird-vote-transfer',
-          'dpc-cross-generator', 'snapshot-audit')
+ROOT = Path(__file__).resolve().parent
 
 
-def verify(folder, manifest):
-    for row in (folder / manifest).read_text().splitlines():
-        digest, name = row.split('  ', 1)
-        target = folder / name
-        if (not target.resolve().is_relative_to(folder) or target.is_symlink()
-                or hashlib.sha256(target.read_bytes()).hexdigest() != digest):
-            raise ValueError(f'Checksum mismatch in {name}')
+def verify():
+    paths = set()
+    for line in (ROOT/"SHA256SUMS").read_text().splitlines():
+        digest, name = line.split("  ",1)
+        p = ROOT/name
+        if (p.resolve() != p or not p.is_relative_to(ROOT) or name in paths
+                or hashlib.sha256(p.read_bytes()).hexdigest() != digest):
+            raise ValueError(f"Invalid member or digest for {name}")
+        paths.add(name)
+    print(f"Verified {len(paths)} input files.", flush=True)
 
 
-def run(script, destination):
-    print(f'Replaying {script.parent.relative_to(HERE)} ...', flush=True)
-    subprocess.run([sys.executable, '-B', str(script), '--output', str(destination)],
-                   cwd=script.parent, check=True)
+def run(script, *args):
+    print(f"Running {script} ...", flush=True)
+    subprocess.run([sys.executable, "-B", str(ROOT/script), *map(str,args)], check=True, cwd=ROOT)
+
+
+def check_tables(out):
+    reference = sorted((ROOT/"expected").glob("table-*.csv"))
+    assert len(reference) == 9
+    for source in reference:
+        def read(p):
+            with p.open(newline="",encoding="utf-8") as f:
+                return list(csv.reader(f))
+        expected = read(source)
+        observed = read(out/"paper"/source.name)
+        if expected[0] != observed[0]:
+            raise ValueError(f"Unexpected columns in {source.name}")
+        for i,(row,actual) in enumerate(zip(expected, observed, strict=True)):
+            for left, right in zip(row, actual, strict=True):
+                if left == right:
+                    continue
+                try:
+                    if abs(float(left)-float(right)) < 1e-7:
+                        continue
+                except ValueError:
+                    pass
+                raise ValueError(f"Mismatch in {source.name} row {i}: {left!r} vs {right!r}")
+    print("Verified all nine tables against the reference CSV files.", flush=True)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output', type=Path, required=True, help='new or empty directory')
-    mode = parser.add_mutually_exclusive_group()
-    mode.add_argument('--a100-only', action='store_true', help='A100 modules plus linked gold and figure checks')
-    mode.add_argument('--measurement-panels-only', action='store_true',
-                      help='A100, WAN, voting orders, approximation and result shapes')
-    mode.add_argument('--upstream-candidates-only', '--public-sources-only', action='store_true',
-                      help='historical replay on publisher-released candidate pools')
+    parser.add_argument("--output", type=Path, required=True, help="new or empty directory")
+    parser.add_argument("--a100-only", action="store_true", help="only replay the A100 records and figure checks")
     args = parser.parse_args()
-    if not __debug__ or sys.version_info < (3, 11):
-        parser.error('Use Python 3.11+ with assertions enabled.')
+    if not __debug__ or sys.version_info < (3,11):
+        parser.error("Use Python 3.11 or newer with assertions enabled.")
     started = monotonic()
     out = args.output.resolve()
-    out.mkdir(parents=True, exist_ok=True)
-    if any(out.iterdir()):
-        parser.error('choose a new or empty output directory')
-    print('Checking input hashes ...', flush=True)
-    for manifest in ('SHA256SUMS', 'TAPE_SHA256SUMS'):
-        verify(HERE, manifest)
-    observed = HERE / 'measurements'
-    if not args.upstream_candidates_only:
-        (out / 'a100').mkdir()
-        for name in ('pointwise', 'engines', 'judges', 'quality', 'pairwise'):
-            run(HERE / 'a100' / name / 'replay.py', out / 'a100' / (name + '.json'))
-        subprocess.run([sys.executable, '-B', str(HERE / 'figures/check_data.py'),
-                        str(out / 'a100')], check=True)
-        if not args.a100_only:
-            for name in ('systems', 'appendices'):
-                run(observed / name / 'review.py', out / name)
-            order = (out / 'systems/schedules/vote-summary.csv').read_bytes()
-            if order != (observed / 'systems/vote-order.csv').read_bytes():
-                raise ValueError('Vote-order table differs from the released table')
-    if not (args.a100_only or args.measurement_panels_only):
-        print('Reconstructing historical paired bills ...', flush=True)
-        result = replay.run(observed, upstream_only=args.upstream_candidates_only)
-        (out / 'replayed-bills.json').write_text(json.dumps(result, indent=2, sort_keys=True)+'\n')
-        if not args.upstream_candidates_only:
-            with (out / 'summary.json').open('w') as stream:
-                subprocess.run([sys.executable, '-B', str(observed / 'reproduce.py')],
-                               stdout=stream, check=True)
-            for name in PANELS:
-                (out / name).mkdir()
-                run(HERE / 'new' / name / 'review.py', out / name)
-            subprocess.run([sys.executable, '-B', str(HERE / 'paper_tables.py'), str(out)], check=True)
-        print(json.dumps(result, indent=2, sort_keys=True))
-    print(f'Completed in {monotonic()-started:.1f} s. Results in {out}.')
+    if out.exists() and (not out.is_dir() or any(out.iterdir())):
+        parser.error("Choose a new or empty output directory.")
+    verify()
+    (out/"a100").mkdir(parents=True)
+    for stage in ("pointwise", "engines", "judges", "quality", "pairwise"):
+        run(f"a100/{stage}/replay.py", "--output", out/"a100"/(stage+".json"))
+    run("figures/check_data.py", out/"a100")
+    if not args.a100_only:
+        schedules = out/"schedules"
+        run("schedules/vote_replay.py", ROOT, schedules)
+        run("schedules/approximate.py", ROOT, ROOT/"schedules/bird-transfer.jsonl.gz",
+            ROOT/"schedules/spider-gold.jsonl.gz", schedules)
+        run("schedules/independent.py", ROOT, schedules, ROOT/"schedules")
+        run("snapshot/review.py","--output",out/"snapshot")
+        run("paper_tables.py",out)
+        check_tables(out)
+    print(f"Completed in {monotonic()-started:.1f} s. Results in {out}.")
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
