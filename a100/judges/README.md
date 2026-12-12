@@ -31,3 +31,17 @@ The replay checks 240 blocks, 31,680 deliveries and 317,018 judge calls. Up to e
 [pools.json.gz](pools.json.gz) holds question IDs, database clusters, source-order multiplicities, SQLite result labels, execution and EX bits, LEVER EX and both frozen winner vectors for each model. Failed executions have SQL-specific labels.
 
 [service.json.gz](service.json.gz) holds blocks in execution order. Each question gives the planned offset, arrival slip, admission wait and post-admission duration in nanoseconds, then paid calls, selected SQL index, frozen winner and observed pairs of call index and winner index. Both prompt orders are interleaved by pair. The optional [extract.py](extract.py) documents projection from the original receipts.
+
+## Holding the judgments fixed
+
+The original frozen judgments used in the work table and the 48 served Full blocks provide separate observations. To repeat Section 7.2, use a new directory.
+
+```sh
+python3 a100/judges/paired_replay.py --output paired-results
+```
+
+For each Full request, [the checker](paired_replay.py) restores call indices even when responses arrived out of order. It checks coverage and recomputes the Copeland winner from those judgments. It then reveals only the requested comparisons in source order and cross-group first, stopping at the first certificate. For two prompt orders, both votes become visible together. The routine checks feasible winners against an enumeration of reachable scores and a flow computation. At no point does stopping use the Full winner or the earlier frozen reference.
+
+The 132 questions, three sizes, two prompt protocols and eight rounds give 6,336 complete observations. Two schedules give 12,672 checks per contract. All R deliveries match Full's SQL and all G deliveries match its result group. The rows share questions and rounds. This is a consistency check conditional on the same judgments. A separate invocation can disagree with Full, as recorded in Table 7.
+
+The default runner places `paired-checks.csv`, `paired-summary.csv` and `paired.json` in `results/a100/`. The detailed CSV uses indices after removing duplicate SQL. Call counts here measure the judgments revealed in replay. Table 5 uses the measured service blocks and includes dispatched work.

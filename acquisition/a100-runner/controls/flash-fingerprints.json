@@ -1,0 +1,218 @@
+[
+  {
+    "q": 755,
+    "db": "sing_contest",
+    "groups": [
+      {
+        "slot": 0,
+        "votes": 3,
+        "slots": [
+          0,
+          1,
+          4
+        ],
+        "hash": "1e1c391e76ccac0cf3ce636999da632b4f562e2f7335033fa8e6e61367f42740",
+        "prompt_hash": "c2084a8dab37b26ca3be798285b358a2609c0d3b1fb3efb66e7f020acf664c19",
+        "tokens": 593,
+        "historical_logits": [
+          21.0,
+          23.125
+        ]
+      },
+      {
+        "slot": 2,
+        "votes": 1,
+        "slots": [
+          2
+        ],
+        "hash": "4ee6a45e41eeb067c9ce76a9064d14f66ae3d3fbeccec021e0b0b8f06f82def3",
+        "prompt_hash": "ec77f30722d377050f33effc385b7ef9fc78cb9ad94496b6ac0325cf7e580097",
+        "tokens": 599,
+        "historical_logits": [
+          17.625,
+          22.375
+        ]
+      },
+      {
+        "slot": 3,
+        "votes": 1,
+        "slots": [
+          3
+        ],
+        "hash": "bd4d5c7697c89ff0f4e10d3ffdb81d7db7477a65514b71c81a0316b218ae097c",
+        "prompt_hash": "58f1fabff4290213ee4997ad7fa3496f97e4f966ff99286ca0de323ecb050a32",
+        "tokens": 603,
+        "historical_logits": [
+          17.375,
+          22.875
+        ]
+      }
+    ],
+    "historical": {
+      "slot": 0,
+      "sql_sha256": "95e170363025d87beeb76ab692eb02ed36f949d91828fb5038db5c709f97decb"
+    }
+  },
+  {
+    "q": 1197,
+    "db": "district_spokesman",
+    "groups": [
+      {
+        "slot": 0,
+        "votes": 2,
+        "slots": [
+          0,
+          2
+        ],
+        "hash": "3c181f7a00bd6f576e7f7ad563717fdfc15196b891ccc889c89d9d83307e7621",
+        "prompt_hash": "e491f79f453f5566d46a3812d74a6d929a18f9a58bf37f336d02f8e42d42057b",
+        "tokens": 652,
+        "historical_logits": [
+          20.0,
+          23.125
+        ]
+      },
+      {
+        "slot": 1,
+        "votes": 1,
+        "slots": [
+          1
+        ],
+        "hash": "82540574685957916fbd92d27c405778d48d85bab39886613ddf77d7f5f4148c",
+        "prompt_hash": "7c9c775103b919b9add55180f0d73098d9a569d123b0586d79f9ab69dcc519ba",
+        "tokens": 659,
+        "historical_logits": [
+          18.25,
+          25.0
+        ]
+      },
+      {
+        "slot": 3,
+        "votes": 1,
+        "slots": [
+          3
+        ],
+        "hash": "be1bf0a9d26475bb0fec5dd0aecae471ab55f07fc559a4219efd72369da8fda7",
+        "prompt_hash": "1baa7ad50d9d0f937d3ea36a0c71a7bb0471521378d4d77e8f03db60933b5a53",
+        "tokens": 672,
+        "historical_logits": [
+          17.875,
+          24.125
+        ]
+      },
+      {
+        "slot": 4,
+        "votes": 1,
+        "slots": [
+          4
+        ],
+        "hash": "97eaba99f9eaad9a5ee9ff633aa43af821f15f0819f73f04a5d395078f4419b3",
+        "prompt_hash": "a662d9fc77cb21c51103a0ae996e865f9f94598219b41776cc8e6242751cc11c",
+        "tokens": 683,
+        "historical_logits": [
+          17.625,
+          22.875
+        ]
+      }
+    ],
+    "historical": {
+      "slot": 0,
+      "sql_sha256": "55a9288df0dc4dbe58c84cd2f6875e696122c96d230fb2f17bbf9489d2b5bd59"
+    }
+  },
+  {
+    "q": 1248,
+    "db": "art_1",
+    "groups": [
+      {
+        "slot": 0,
+        "votes": 4,
+        "slots": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "hash": "32d51ad32f0a793a63625f2c764ac1ee93d4b9075076ff8b5141c4e149299a8c",
+        "prompt_hash": "efa02afc2312ddafe5e4519f06616d4db179689e7bb71f1cdf287986bf64c01e",
+        "tokens": 779,
+        "historical_logits": [
+          18.625,
+          23.75
+        ]
+      },
+      {
+        "slot": 3,
+        "votes": 1,
+        "slots": [
+          3
+        ],
+        "hash": "2ec683d868a40ca497565aa2c80f720173ecc136760bd82783065fa2c5e126d0",
+        "prompt_hash": "5ad105de892738f24e53fce7f5a83ad4da3444ab0580a6b77a2c1680bb1671da",
+        "tokens": 786,
+        "historical_logits": [
+          20.75,
+          23.625
+        ]
+      }
+    ],
+    "historical": {
+      "slot": 3,
+      "sql_sha256": "cb1245b7f358a2707afebc2a7215ab2adcf90551cc53cc208bd74c32e5118532"
+    }
+  },
+  {
+    "q": 1484,
+    "db": "bike_racing",
+    "groups": [
+      {
+        "slot": 0,
+        "votes": 3,
+        "slots": [
+          0,
+          2,
+          3
+        ],
+        "hash": "f2015005655022e71f5bd0436c5dfaffd64c4b2e2237d5ece6afbae8bc4385b8",
+        "prompt_hash": "3fce9c7e8d722ef6847a7ee2e411506ea569e25431d192bb16dcb041e267a4c2",
+        "tokens": 806,
+        "historical_logits": [
+          18.625,
+          23.625
+        ]
+      },
+      {
+        "slot": 1,
+        "votes": 1,
+        "slots": [
+          1
+        ],
+        "hash": "5fda71cf359211c078efb61992f474b91314b516c5de79234e8596d2a1d8e8dd",
+        "prompt_hash": "b6a58674facebe7d4a67e252aace596016a6fb275437841a3f029f9a4f5e51ce",
+        "tokens": 671,
+        "historical_logits": [
+          21.375,
+          22.625
+        ]
+      },
+      {
+        "slot": 4,
+        "votes": 1,
+        "slots": [
+          4
+        ],
+        "hash": "9950eeb9b822bb55431c56bdca474439a43cbcb7fb5648951197fbaf5c19b4a0",
+        "prompt_hash": "7dd3f4724710d96fc3fb2aa4acaa4b9ebfaab92aa27708522cfb467bf89768c1",
+        "tokens": 786,
+        "historical_logits": [
+          18.25,
+          24.25
+        ]
+      }
+    ],
+    "historical": {
+      "slot": 1,
+      "sql_sha256": "c35dd5533e837796019374d0e674c4a9e5cbbe43726beaa434200bdd236800d4"
+    }
+  }
+]

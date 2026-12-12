@@ -2,7 +2,20 @@
 
 The [offline replay](README.md) uses the numerical observations included in the ZIP. It reconstructs selection decisions, counts and paired statistics. No original SQL, database images or model weights are needed for that step.
 
-Fresh execution requires the upstream databases and candidate lists. This guide describes which inputs can be reacquired. [A100 measurements](a100/README.md) include the [model revisions and hashes](a100/models.json), score records and service traces. The conversion scripts document how author-held logs were projected into these files. They require the original logs. The public replay cannot reproduce hardware timings from scratch.
+Fresh execution requires the upstream databases and candidate lists. This guide describes which inputs can be reacquired. [A100 measurements](a100/README.md) include the [model revisions and hashes](a100/models.json), score records and service traces. The projection scripts document the conversion of historical logs and require those logs. The fresh collection path below starts from upstream data and writes a separate set of observations. Even at the same seed, a new run can change the scores, winners and times.
+
+## Choose a reconstruction
+
+| Task | Start here | Additional inputs |
+|---|---|---|
+| Recompute all 211 syntax labels | [SQL audit](changes/README.md) | The original eight-draw BIRD predictions and SQLGlot 30.31.0 |
+| Recheck all 48 Full blocks on identical judgments | [Paired replay](a100/judges/README.md) | None beyond the offline environment |
+| Prepare the four main A100 inputs, then the three controls | [Build the panels](source/rebuild/README.md) and [verify the controls](acquisition/README.md#rebuild-and-check-the-inputs) | Original archives, SQLite images, tokenizer and model metadata. Local files may contain reversible tokens. |
+| Recompute execution accuracy | [GradeSQL and voting](source/gold/README.md) and [LEVER and five-draw BIRD](source/rebuild/README.md) | Candidate lists, database files and references |
+| Collect new scores, judge decisions and service times | [A100 run](acquisition/README.md) | Rebuilt inputs, the pinned weights and the measurement environment |
+| Regenerate Luthor candidates and score the three Flash panels | [Flash instructions](source/flash/inference/README.md) | Database files, prompts and a compatible model environment. Fresh draws must pass the fingerprint checks to match historical inputs. |
+
+Two inputs depend on the date. For the 500-question transfer panel, question 194 uses a timestamp consistent with the rounded values. For Flash, `local299` has an optional explicit date for prompt reconstruction. Both recipes check token or prompt digests. Neither identifies the historical clock time. Live SQL checks retain the current clock.
 
 ## Original sources and use terms
 
@@ -65,11 +78,11 @@ python3 "$CROSS/omni_evidence.py"
 python3 "$ART/source/flash/check_sql.py" omni omni/inputs-v2.jsonl omni --output omni-sql.json
 ```
 
-**Luthor, 28 questions.** The upstream databases and questions are public. The preparation step assembles 32 prompts. The archived study covers the 28 questions with retained candidate lists. The SQL comparison requires the original project-generated candidate lists, which are held by the authors. The numerical comparison in Table 2 is fully included.
+**Luthor, 28 questions.** Prepare the 32 prompts, then follow the [generation instructions](source/flash/inference/README.md#luthor-generation) for the 28 retained questions. The original 896 draws remain with the authors. The optional generator checks each new position against the original SHA-256. A different draw is a new observation. The offline replay includes all numerical inputs to Table 2.
 
 ```sh
 python3 "$ART/source/flash/cross_source/prepare.py"
-python3 "$ART/source/flash/check_sql.py" luthor /path/to/original/pool.jsonl luthor/databases --output luthor-sql.json
+python3 "$ART/source/flash/inference/generate.py" luthor
 ```
 
 For each complete candidate, the checker compares against the contract study's full-result capture. Where the original scoring run also recorded an ordered digest, it checks that earlier observation separately. The query in zero-based slot 6 of Spider 2.0-Lite `local299` computes a date from SQLite's current clock. Its result differs across capture dates even when it remains in the same question-local group. Review its reported digest difference with the date of the rerun. Opaque slots preserve their historical status in the offline replay.

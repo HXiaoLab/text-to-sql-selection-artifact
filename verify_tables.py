@@ -1,6 +1,7 @@
-"""Check numeric data rows of the revised TeX tables against an offline replay."""
+"""Check numerical table rows and both Section 7 audits against an offline replay."""
 import argparse
 import csv
+import json
 import re
 from pathlib import Path
 
@@ -34,6 +35,38 @@ def verify(tex, name, expected, positions):
             raise ValueError((name, i, present, required))
     print(f"{name:12s} {len(expected):2} rows verified")
 
+def verify_audits(tex, results):
+    # Restrict the checks to the two paragraphs reporting the observations.
+    paired = json.loads((results / "a100/paired.json").read_text())
+    changes = json.loads((results / "changes/summary.json").read_text())
+    categories = changes["categories"]
+    if paired["R_SQL_mismatch"] or paired["G_rows_mismatch"]:
+        raise ValueError("At least one same-record check disagrees with Full")
+    if categories["unclassified"] or categories["unquoted_case"]:
+        raise ValueError("The text omits a nonempty category")
+    n, different = changes["changed"], categories["different_tree"]
+    same = "one" if categories["same_tree"] == 1 else str(categories["same_tree"])
+    checks = {
+        r"\brief{Holding judgments fixed}": [
+            f"{paired['full_observations']:,} records",
+            f"{paired['checks_per_contract']:,} checks per contract",
+            r"zero SQL disagreements for $\R$", r"zero result disagreements for $\G$"],
+        f"All {n} GradeSQL substitutions": [
+            f"{n} GradeSQL substitutions", f"{categories['spacing_or_comments']} differ only",
+            f"{same} more has the same parse tree",
+            f"{categories['alias_form']} more match after alias normalization",
+            f"{different} pairs ({100*different/n:.1f}" + r"\%)",
+            f"{changes['overlapping']['predicate']} with different",
+            f"question {changes['first_question']['different_tree']} (zero-based)"],
+    }
+    for key, phrases in checks.items():
+        paragraph = tex[tex.index(key):].split("\n\n", 1)[0]
+        for phrase in phrases:
+            if phrase not in " ".join(paragraph.split()):
+                raise ValueError(f"Check the Section 7 paragraph for {phrase!r}")
+    print("Verified both Section 7 findings against the replay.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("main_tex", type=Path)
@@ -64,6 +97,7 @@ def main():
                               for r in rows("08-intervals")], range(2,5))
     verify(tex, "preview", [cells(r,"preview_ms capped_ms eager_ms",2)
                             for r in rows("09-previews")], range(2,5))
+    verify_audits(tex, args.results)
 
 
 if __name__ == "__main__":

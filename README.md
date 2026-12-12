@@ -2,7 +2,7 @@
 
 [Download the reviewer ZIP](https://github.com/HXiaoLab/text-to-sql-selection-artifact/raw/refs/heads/main/reviewer-artifact.zip) · [Tables](expected/) · [Figures](figures/README.md) · [Source guide](SOURCE_GUIDE.md) · [License](LICENSE.md)
 
-This package reproduces the manuscript comparisons on fixed candidate lists. **Full** evaluates all eligible inputs. **R** preserves the SQL selected by Full. **G** preserves its complete ordered rows on the same database snapshot. The work unit depends on the selector and can be a SQL execution, a verifier score or a judge call.
+This package reproduces the manuscript comparisons on fixed candidate lists. **Full** evaluates all eligible inputs. **R** preserves the SQL selected by Full. **G** preserves the rows on the same database snapshot. Voting compares bags unless order is required. Verifiers and judges compare typed row sequences. A failed execution permits only identical SQL. The work unit depends on the selector and can be a SQL execution, a verifier score or a judge call.
 
 ## Run the offline replay
 
@@ -14,6 +14,17 @@ python3 run.py --output results
 ```
 
 Choose a new or empty output directory. The runner verifies the input hashes, reconstructs stopping decisions, checks the figure inputs and compares all nine CSV exports with the [reference tables](expected/). The reference tables are used only after computation. Times come from recorded A100 service runs. The replay does not measure new inference latency.
+
+## Check the two additional findings
+
+The [analysis protocol](AUDIT_PROTOCOL.md) records the sample, checks and classification rules before these two analyses of existing data. The default command above runs both.
+
+| Question | Output | Interpretation |
+|---|---|---|
+| Would stopping change a decision on the same judgments? | `results/a100/paired.json` and `paired-checks.csv` | [Replay both orders](a100/judges/README.md) on 6,336 Full observations from all eight rounds. R changes the SQL in 0 of 12,672 checks and G changes the result in 0 of 12,672. Independent calls can disagree, as Table 7 shows. |
+| How often does keeping the rows change the SQL? | `results/changes/summary.json` and `pairs.csv` | [Reconstruct the GradeSQL decisions](changes/README.md) on 1,534 BIRD questions and tally the archived labels for all 211 substitutions. After token, tree and alias checks, 166 pairs still have different trees. This is a syntax check. Semantic differences require other evidence. |
+
+To recompute the [syntax labels](changes/README.md#rebuild-the-labels-from-the-public-predictions), supply the pinned OmniSQL predictions. To collect new observations, start with the [input builder](source/rebuild/README.md), [SQLite accuracy checks](source/gold/README.md), [A100 instructions](acquisition/README.md) or [Flash generation and scoring](source/flash/inference/README.md). The [source guide](SOURCE_GUIDE.md) explains access restrictions and conditions for matching the archived inputs.
 
 ## Find a result
 
@@ -52,4 +63,4 @@ shasum -a 256 -c SHA256SUMS
 python3 assemble.py ../reviewer-copy.zip
 ```
 
-The packager includes the manifest and its listed files only. Choose a new archive name. With the revised manuscript source available separately, `python3 verify_tables.py /path/to/main.tex results` compares its 54 numerical rows in Tables 2–9 with the replay. The [source guide](SOURCE_GUIDE.md) distinguishes public upstream inputs, author-held records and the observations required for offline reproduction.
+The packager includes the manifest and its listed files only. Choose a new archive name. With the revised manuscript source available separately, `python3 verify_tables.py /path/to/main.tex results` compares its 54 numerical rows in Tables 2–9 and the two additional findings with the replay. The [source guide](SOURCE_GUIDE.md) distinguishes public upstream inputs, author-held records and the observations required for offline reproduction.

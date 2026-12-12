@@ -67,6 +67,8 @@ def main():
     (out/"a100").mkdir(parents=True)
     for stage in ("pointwise", "engines", "judges", "quality", "pairwise"):
         run(f"a100/{stage}/replay.py", "--output", out/"a100"/(stage+".json"))
+    run("a100/judges/check_paired.py")
+    run("a100/judges/paired_replay.py", "--output", out/"a100")
     run("figures/check_data.py", out/"a100")
     if not args.a100_only:
         schedules = out/"schedules"
@@ -75,6 +77,8 @@ def main():
             ROOT/"schedules/spider-gold.jsonl.gz", schedules)
         run("schedules/independent.py", ROOT, schedules, ROOT/"schedules")
         run("snapshot/review.py","--output",out/"snapshot")
+        run("source/flash/inference/check.py")
+        run("changes/replay.py", "--output", out/"changes")
         run("paper_tables.py",out)
         check_tables(out)
     print(f"Completed in {monotonic()-started:.1f} s. Results in {out}.")

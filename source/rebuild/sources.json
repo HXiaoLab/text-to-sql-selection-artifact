@@ -1,0 +1,71 @@
+{
+  "annotations": {
+    "sha256": "88ceb0710163cae46a256ecea8f0a8c98286599530b60587fda5c3cfe57d45d2",
+    "size": 278513,
+    "url": "https://huggingface.co/datasets/birdsql/bird_mini_dev/resolve/5b256b5a9c17478f06ed6912612e9a14d17065c8/archive/bird_mini_dev_2025-07-04/data/mini_dev_sqlite-00000-of-00001.json"
+  },
+  "candidates": {
+    "sha256": "b45fd3525346437c8a8fef4cb094c607ec85b6b93d26f9631c09f4b3a4e29f7c",
+    "url": "https://raw.githubusercontent.com/HKUSTDial/DPC/f75c759e58cc5b2b2a0d9b5227e38536e9a248ad/results/candidates/Qwen2.5-Coder-7B-Instruct_BIRD_Mini_Dev.json"
+  },
+  "full_dev": {
+    "annotation": "dev_20240627/dev.json",
+    "annotation_sha256": "630272f2b1c44d8cef2c3b246f623355cf0bbc1e832c81061df895530dfc2f06",
+    "bytes": 346207293,
+    "inner_zip": "dev_20240627/dev_databases.zip",
+    "sha256": "cdd6d19faeb45a23970b98d3ef6c40a87987c95459c2cf12076897a60cf5a630",
+    "url": "https://bird-bench.oss-cn-beijing.aliyuncs.com/dev.zip"
+  },
+  "tokenizer": {
+    "config.json": {
+      "sha256": "9dd023a929a143bc0f35f5c4efd248619d2656c596d824433c98d95e577c97ce",
+      "url": "https://huggingface.co/niansong1996/lever-spider-codex/resolve/3b7e3f57eddbea4591cb77bce1a0bdaedc29445d/config.json"
+    },
+    "special_tokens_map.json": {
+      "sha256": "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f",
+      "url": "https://huggingface.co/niansong1996/lever-spider-codex/resolve/3b7e3f57eddbea4591cb77bce1a0bdaedc29445d/special_tokens_map.json"
+    },
+    "spiece.model": {
+      "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+      "url": "https://huggingface.co/niansong1996/lever-spider-codex/resolve/3b7e3f57eddbea4591cb77bce1a0bdaedc29445d/spiece.model"
+    },
+    "tokenizer_config.json": {
+      "sha256": "959b72032922fa1d92d29b543f86dc12ff92b89ff939b57bc4b995d1eb769f5c",
+      "url": "https://huggingface.co/niansong1996/lever-spider-codex/resolve/3b7e3f57eddbea4591cb77bce1a0bdaedc29445d/tokenizer_config.json"
+    }
+  },
+  "grade_tokenizer": {
+    "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+    "url": "https://huggingface.co/seeklhy/OmniSQL-7B/resolve/af4eed67f561bbeea555c017dae4b38b93bac2eb/tokenizer.json"
+  },
+  "spider": {
+    "sha256": "00636695dabed6b5f4b8328a16b13e069a2f16591d5efcce57660669c85b121b",
+    "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1403EGqzIDoHMdQF4c9Bkyl7dZLZ5Wt6J"
+  },
+  "lever": {
+    "sha256": "6ac87f614a49b2c5d295f74459b100491a6d59c98dc6d44e7a02a042a4fd8ae7",
+    "origin": "https://github.com/niansong1996/lever/tree/8173b747e6e1351176fe8ae6e3885db1bc63ab04#data",
+    "download_page": "https://drive.google.com/file/d/1pxFSnQVZKTJ9uAeZWiMopMbP8pdWK7GI/view"
+  },
+  "transfer": {
+    "url": "https://bird-bench.oss-cn-beijing.aliyuncs.com/minidev.zip",
+    "images": {
+      "california_schools.sqlite": "c0903eec662e63068fd1d14403d3d6c1d473287fc10c4356333ea58f878db983",
+      "card_games.sqlite": "c98bdb57fe7474da798b407785544b9af0daaad5d61fd21e2a73309493bc1227",
+      "codebase_community.sqlite": "92101be6d2a9f6adceea59d38f6d1c556087f9eea1432432a21268cb1348036d",
+      "debit_card_specializing.sqlite": "b3d149ad05746dbbe5116e229e17e18f09c39db43cf117d9ef3441753608b691",
+      "european_football_2.sqlite": "f72f5c9b990371417288a67b27a02e601ef904d45525c2c9f7931fb01001c536",
+      "financial.sqlite": "d15d89cdb068a202b6f2b99342af44dffc1d52545b39ceaf62efdc0ba570101e",
+      "formula_1.sqlite": "79770caf966707e35516fa566e24b40ae515c74ec1ec4631235245645b87b24d",
+      "student_club.sqlite": "eb89bcfe97eefa386a27904ec5aa15159811a7eac894ec659a36e48fa9f76b77",
+      "superhero.sqlite": "75e94a2c3236ee3bb2c01fb97a1c4b4c1c269bcefd4eab1d04be323d2d0825b1",
+      "thrombosis_prediction.sqlite": "87583183c3dc472fba04de702965560a9d7c0a548836613f242317e0eeb83f00",
+      "toxicology.sqlite": "35ef27ae6bdfda530e125ed369666ac0abb8bc8c0bcc0ad09407f547ecb61a93"
+    }
+  },
+  "checkpoint": {
+    "bytes": 891697151,
+    "sha256": "702bf7547170b2f912e186f4ad9375ef1d6d06f6266fcbdd67f037a2734992bf",
+    "url": "https://huggingface.co/niansong1996/lever-spider-codex/resolve/3b7e3f57eddbea4591cb77bce1a0bdaedc29445d/pytorch_model.bin"
+  }
+}

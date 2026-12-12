@@ -3,6 +3,7 @@
 Run each module from the artifact root with Python 3.11 or newer, NumPy and assertions enabled. Use a fresh output path. The commands below replay recorded observations on CPU. They require no model weights, inference server or running database.
 
 ```sh
+python3 a100/judges/paired_replay.py --output results/a100
 python3 a100/judges/replay.py --output results/a100/judges.json
 python3 a100/pairwise/replay.py --output results/a100/pairwise.json
 python3 a100/quality/replay.py --output results/a100/quality.json
@@ -20,4 +21,4 @@ python3 a100/engines/replay.py --output results/a100/engines.json
 
 Full evaluates all eligible inputs of the selector. R certifies the winning SQL and G certifies its result group. Each module counts its own unit of work. Compare times within a workload, model and prompt protocol. Repeated rounds use the same questions.
 
-The recorded server used an NVIDIA A100 PCIe 80 GB. The [model manifest](models.json) gives upstream revisions and file digests. The optional projection scripts document how the authors converted the original records to public inputs. They require source records outside this distribution. All inputs for the replay commands are included.
+The recorded server used an NVIDIA A100 PCIe 80 GB. The [model manifest](models.json) gives upstream revisions and file digests. The optional projection scripts document how the authors converted the original records to public inputs. They require source records outside this distribution. All inputs for the replay commands are included. For a new measurement, [rebuild the inputs](../source/rebuild/README.md) and use the [acquisition guide](../acquisition/README.md). The paired replay holds each Full record fixed. Table 7 compares separate invocations.

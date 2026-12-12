@@ -1,0 +1,39 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "files": {
+    "config.json": {
+      "git_sha1": "1a2ea88621f4248fccfb575beaf64c1ea5d9587f"
+    },
+    "generation_config.json": {
+      "git_sha1": "b7849b3dad857bc1e227afd6ca21d1e4cb3f8f82"
+    },
+    "merges.txt": {
+      "git_sha1": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+    },
+    "model-00001-of-00004.safetensors": {
+      "sha256": "0b6f069918b07c064cbba8ae4f00f529aa9bbf84b7cdfcb7fc2694a40f6aa8ef"
+    },
+    "model-00002-of-00004.safetensors": {
+      "sha256": "c3d46733e7aa054ea7b063fbccd0a5a08446e7bd1814bef26936c5aa1331da62"
+    },
+    "model-00003-of-00004.safetensors": {
+      "sha256": "9fe45dacee087385b3d2d6dd27a7413a8a56d95f145772facc148fa86fc73446"
+    },
+    "model-00004-of-00004.safetensors": {
+      "sha256": "5aa6e5cbe642377fd441fb4e60e83cca96b2bcd9820e245b9ea06d94653f17f2"
+    },
+    "model.safetensors.index.json": {
+      "git_sha1": "6ca5084b88f1a95fef37f1b94c6e87ff69422bb7"
+    },
+    "tokenizer.json": {
+      "git_sha1": "443909a61d429dff23010e5bddd28ff530edda00"
+    },
+    "tokenizer_config.json": {
+      "git_sha1": "acee076f49bf3c0298e15de0909d1da7b392f0c3"
+    },
+    "vocab.json": {
+      "git_sha1": "4783fe10ac3adce15ac8f358ef5462739852c569"
+    }
+  }
+}
