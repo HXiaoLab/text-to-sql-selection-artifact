@@ -21,3 +21,7 @@ On Mini-Dev, compare the same 132 questions with the other 368 of 500 DPC questi
 ## Relation to the study
 
 The question is whether a change of order reveals a difference in required information or an avoidable cost of the particular schedule. The earlier 20 fixed orders, same-group credit and latency contrasts remain unchanged. The new checks reuse the same labels and cannot establish the effect on other generators or deployments. Any additional comparisons will be identified as exploratory.
+
+## Exploratory cross-tabulation, December 11
+
+After seeing the separate counts of opposite changes and incompatible minima, also tabulate their intersection on the frozen mixed lists. The two marginal counts can be similar. The intersection tests whether they identify the same lists. Keep all six settings. This comparison was added after the primary analysis.
