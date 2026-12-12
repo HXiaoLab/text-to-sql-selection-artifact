@@ -3,7 +3,7 @@
 Run `python examples.py` from any directory. No database or font downloads
 are needed. Each PDF is 240 PostScript points wide with TrueType subsets.
 The driver witness is OmniSQL-7B Spider test 1607 (car_racing); the second
-example is a constructed Copeland tournament using one prompt order per pair.
+example is BIRD question 769 with both prompt orders at 7B.
 """
 from pathlib import Path
 from itertools import product
@@ -96,36 +96,47 @@ def driver():
 
 
 def copeland():
-    # C is earliest in source order, so a three-way tie leaves C as champion.
-    matches = [("A", "C"), ("B", "C"), ("A", "B")]
-    for n, expected in enumerate(["ABC", "ABC", "AB", "A"]):
-        possible = set()
-        for rest in product(*matches[n:]):
-            wins = [m[0] for m in matches[:n]] + list(rest)
-            possible.add(max("CAB", key=wins.count))
-        assert possible == set(expected)
-    ax = page(112)
-    for x, t, a in [(3, "Match", "left"), (117, "Possible winners", "center"),
-                    (202, "First stop", "center")]:
-        label(ax, x, 7, t, 8.35, INK, True, a)
-    line(ax, 2, 15, 238, 15)
-    centers = [26.5, 46.5, 66.5, 86.5]
-    for y, color, back, title in [(66.5, PLUM, LILAC, "Same rows (G)"),
-                                  (86.5, RUST, PEACH, "Exact SQL (R)")]:
-        rect(ax, 2, y-9, 236, 18, back, 2)
-        label(ax, 169, y, title, 8.0, color, True)
-    for y, t in zip(centers, ["Start", "A beats C", "B beats C", "A beats B"]):
-        label(ax, 4, y, t, 8.25)
-    for x, k, last, c in [(93, "A", 3, PLUM), (117, "B", 2, PLUM), (141, "C", 1, MID)]:
-        line(ax, x, centers[0], x, centers[last], c, 1)
-        for i, y in enumerate(centers):
-            if i <= last:
-                dot(ax, x, y, k, c, k=="C", 6.25)
+    import json
+    from itertools import combinations
+    example = json.loads((HERE / 'plot-data.json').read_text())['witness']
+    assert example['question'] == 769 and example['groups'] == [0, 0, 0, 3]
+    pairs = [''.join(pair) for pair in combinations("ABCD", 2)]
+    votes = [''.join('ABCD'[i] for i in pair) for pair in example['votes']]
+    assert votes == ['BA', 'AC', 'AA', 'BC', 'BB', 'CC']
+    winners = {}
+    for mask in range(64):
+        allowed = [[v] if (mask >> i) & 1 else [a+a, a+b, b+b]
+                   for i, ((a, b), v) in enumerate(zip(pairs, votes))]
+        winners[mask] = {max('ABCD', key=''.join(x).count) for x in product(*allowed)}
+    def smallest(group):
+        good = [k for k, w in winners.items() if w <= set(group)]
+        return [k for k in good if k.bit_count() == min(t.bit_count() for t in good)]
+    assert smallest('A') == [15] and smallest('ABC') == [20, 36, 48]
+    assert all(winners[k] == set('ABC') for k in smallest('ABC'))
+    ax = page(111)
+    xs = [70+26*i for i in range(6)]
+    label(ax, 2, 7, 'Pair', 8.2, INK, True)
+    label(ax, 2, 21, 'Points', 8.0, MID)
+    for x, pair, v in zip(xs, pairs, votes):
+        label(ax, x, 7, pair, 8.2, INK, True, 'center')
+        label(ax, x, 21, '2–0' if v[0] == v[1] else '1–1', 7.95, MID, False, 'center')
+    line(ax, 2, 29, 238, 29)
+    label(ax, 226, 7, 'Calls', 7.6, INK, True, 'center')
+    for y, title, k, c, bg in [(41, 'Exact SQL', 15, RUST, PEACH),
+                               (62, 'Same rows', 20, PLUM, LILAC),
+                               (81, '', 36, PLUM, LILAC),
+                               (100, '', 48, PLUM, LILAC)]:
+        rect(ax, 2, y-8.4, 236, 16.8, bg, 2)
+        label(ax, 5, y, title, 7.7, c, True)
+        for i, x in enumerate(xs):
+            if k & (1 << i):
+                rect(ax, x-8.7, y-6.25, 17.4, 12.5, c, 2)
+                label(ax, x, y, pairs[i], 7.9, 'white', True, 'center')
             else:
-                line(ax, x-3, y, x+3, y, "#A2969F", .8)
-    label(ax, 120, 105, "A and B return the same rows. C wins a three-way tie.",
-          8.05, MID, False, "center")
-    save(ax, "copeland", "Possible champions after each Copeland comparison")
+                line(ax, x-2.5, y, x+2.5, y, '#ab9eaa', .75)
+        label(ax, 226, y, str(2*k.bit_count()), 8.6, c, True, 'center')
+    save(ax, 'copeland', 'Minimum certificates on BIRD question 769')
+
 
 
 if __name__ == "__main__":

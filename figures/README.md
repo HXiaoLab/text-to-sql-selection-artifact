@@ -5,7 +5,7 @@ The seven linked PDFs are the reference figures. The numerical checks and render
 | Figure | What the figure shows |
 |---|---|
 | 1 · [Driver count](driver.pdf) | Eight Spider candidates produce two SQL predicates. A single update separates their counts. |
-| 2 · [Copeland example](copeland.pdf) | Three candidates, one prompt order and the possible winners after each comparison. |
+| 2 · [Copeland example](copeland.pdf) | Minimum certificates on BIRD 769 with the 7B judge and both prompt orders. |
 | 3 · [Entry check](credit.pdf) | Of the additional verifier scores or judge calls required for exact SQL (R), how many occur when same rows (G) can stop at entry? |
 | 4 · [Evaluation order](order.pdf) | Cross-group first minus source order for each contract with both prompt orders. Negative changes favor cross-group first. |
 | 5 · [Latency](latency.pdf) | Left, the saving from R to G as a percentage of R latency in source order. Right, all eight paired rounds for the 14B judge with one prompt order, including the exhaustive selector (Full). |
@@ -27,7 +27,7 @@ To render directly from the included inputs, omit `--data`. The renderer checks 
 ## What the check covers
 
 - Figure 1 uses zero-based Spider test index 1607, question 1608 in `tapes/vote.jsonl.gz`. The check verifies the two candidates, their counts, the original agreement and the winning position. The public tape stores result identities. The absolute driver counts and the edit are recorded examples in `examples.py`. Re-executing the original queries requires the upstream database and predictions.
-- Figure 2 is a constructed example. During rendering, `examples.py` enumerates all remaining outcomes at each step.
+- Figure 2 uses [BIRD 769](../workloads/evidence.md#reproduce-figure-2). The input check reads all four candidates and the six pairs of votes from the archived 7B judge. During rendering, `examples.py` enumerates the possible winners on all 64 subsets and checks all four minimum certificates.
 - Figures 3–5 use `quality.json` and `judges.json`. The checker derives the shares and call differences from the frozen comparisons and the latency changes from paired round means in `live.blocks`. It writes the eight Full means for Figure 5 separately to `full-14b.json`. Each round covers 132 requests.
 - Figure 6 uses the original block order in [the service record](../a100/judges/service.json.gz). The check reconstructs each mean from all 132 requests and matches the corresponding block in the judge replay. S denotes source order and X denotes cross-group first.
 - Figure 7 and Table 12 use `pointwise.json` and `engines.json`. The three means in `policies_mean_ms` follow Preview only, Capped and Eager order. Each `U_minus_S_ms_95` array gives the Eager minus Capped estimate and its lower and upper 95% bounds. SQLite records the opposite difference, so the checker reverses the bounds after changing their signs.

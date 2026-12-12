@@ -45,7 +45,17 @@ def compare(results):
         row['opposite'] = select(joint, **key)['up_down']
         rows.append(row)
     assert len(rows) == 6
-    write(results/'paper/table-06-controls.csv', rows)
+    folder = results / 'evidence'
+    write(folder / 'fixed-controls.csv', rows)
+    cost = read(folder / 'evidence-totals.csv')
+    comparisons = []
+    for control in rows:
+        item = select(cost, prompts=control['prompts'], size_B=control['size_B'], round='0', stratum='all')
+        assert control['opposite'] == item['opposite']
+        columns = ('prompts', 'size_B', 'min_R', 'min_G', 'loss_R', 'loss_G',
+                   'cross_loss_R', 'cross_loss_G', 'opposite', 'incompatible', 'intersection')
+        comparisons.append({k: item[k] for k in columns})
+    write(results / 'paper/table-06-evidence.csv', comparisons)
 
 
 

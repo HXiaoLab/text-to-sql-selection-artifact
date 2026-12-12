@@ -4,7 +4,9 @@ The [offline replay](README.md) uses the numerical observations included in the 
 
 Fresh execution requires the upstream databases and candidate lists. This guide describes which inputs can be reacquired. [A100 measurements](a100/README.md) include the [model revisions and hashes](a100/models.json), score records and service traces. The projection scripts document the conversion of historical logs and require those logs. The fresh collection path below starts from upstream data and writes a separate set of observations. Even at the same seed, a new run can change the scores, winners and times.
 
-The default replay exports twelve tables. Relative to revision `24fcae49d55f`, Tables 1–5 keep their numbers, Table 6 adds the fixed pair orders and execution subsets, and Tables 6–11 move to 7–12. The vote called Table 8 in the [follow-up protocol](BOUNDARY_PROTOCOL.md) appears in Table 9. The original Copeland counts remain in `results/checks/copeland-calls.csv`.
+The default replay exports twelve tables. Table 6 now shows minimum evidence and adaptive orders. The fixed controls from the previous release (`76024febbd08`) are in `results/evidence/fixed-controls.csv`. The vote called Table 8 in the [earlier protocol](BOUNDARY_PROTOCOL.md) appears in Table 9. The original Copeland counts remain in `results/checks/copeland-calls.csv`.
+
+The [minimum evidence audit](workloads/evidence.md) needs only the archived pairwise judgments, result groups and existing replay outputs. The [structural comparison](workloads/exposure.md) uses the existing Mini-Dev and OmniSQL candidate and execution records without new judgments. The adaptive schedules were never timed. The [analysis plan](EVIDENCE_PROTOCOL.md) separates the primary checks from the later exploratory intersection.
 
 The [workload analysis](STRUCTURE_PROTOCOL.md), [pair-order controls](workloads/orders.md), [GradeSQL and service checks](workloads/boundaries.md), [snapshot reconstruction](source/snapshots/README.md) and [cold voting regression](source/omni/ORDER.md) all run from the packaged records or fixtures. The optional upstream checks below re-read the original predictions or rerun SQL.
 

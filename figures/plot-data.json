@@ -1,12 +1,12 @@
 {
   "credit": [
     {
-      "label": "LEVER \u00b7 Spider",
+      "label": "LEVER · Spider",
       "entry": 396,
       "total": 610
     },
     {
-      "label": "GradeSQL \u00b7 BIRD",
+      "label": "GradeSQL · BIRD",
       "entry": 1727,
       "total": 1872
     },
@@ -16,7 +16,7 @@
       "total": 1061
     },
     {
-      "label": "Spider \u00b7 balanced",
+      "label": "Spider · balanced",
       "entry": 55,
       "total": 57
     },
@@ -26,7 +26,7 @@
       "total": 3
     },
     {
-      "label": "Copeland \u00b7 7B",
+      "label": "Copeland · 7B",
       "entry": 328,
       "total": 420
     },
@@ -542,5 +542,40 @@
       "arm": "cross-R",
       "mean_ms": 403.48362143181816
     }
-  ]
+  ],
+  "witness": {
+    "question": 769,
+    "groups": [
+      0,
+      0,
+      0,
+      3
+    ],
+    "votes": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
 }

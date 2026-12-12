@@ -1,4 +1,4 @@
-"""Reconstruct and check the measured inputs for Figures 3–7 offline."""
+"""Reconstruct and check the measured inputs for Figures 2–7 offline."""
 import argparse
 import gzip
 import json
@@ -144,6 +144,11 @@ def chronological(judges):
 def build(root):
     data, full = judges_data(read(root/"judges.json"), read(root/"quality.json"))
     data["engines"] = retrieval(read(root/"pointwise.json"), read(root/"engines.json"))
+    with gzip.open(HERE.parent/'a100/judges/pools.json.gz') as stream:
+        pool = json.load(stream)['769']
+    assert all(pool['success'])
+    data['witness'] = dict(question=769, groups=pool['labels'],
+                           votes=[list(p) for p in zip(*pool['judgments']['7'], strict=True)])
     data["chronology"] = chronological(read(root/"judges.json"))
     return data, full
 

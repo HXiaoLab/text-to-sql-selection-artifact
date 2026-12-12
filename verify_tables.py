@@ -160,6 +160,53 @@ def verify_boundaries(tex, results, unstable):
     print("Verified score endpoints, snapshot differences, fixed orders, direct credit and paired omissions.")
 
 
+def verify_evidence(tex, results):
+    path = results / "evidence"
+    def read(filename):
+        return records(path / (filename + ".csv"))
+    def one(rows, **key):
+        r, = [x for x in rows if all(x[k] == v for k, v in key.items())]
+        return r
+    totals = read("evidence-totals")
+    rounds = [r for r in totals if r["round"] != "0" and r["stratum"] == "all"]
+    omissions = [r for r in read("evidence-omit-db") if r["stratum"] == "all"]
+    assert len(rounds) == 48 and len(omissions) == 66
+    assert all(r["cross_reversal"] == r["cross_loss_reversal"] == "1" for r in rounds + omissions)
+    fixed = read("fixed-controls")
+    assert len(fixed) == 6
+    assert [min(int(r["delta_R"]) for r in fixed), max(int(r["delta_R"]) for r in fixed)] == [13, 46]
+    assert [min(int(r["delta_G"]) for r in fixed), max(int(r["delta_G"]) for r in fixed)] == [-64, -20]
+    pooled = [r for r in totals if r["round"] == "0" and r["stratum"] == "all"]
+    assert len(pooled) == 6
+    for row in pooled:
+        assert all(int(row[base+"_"+c]) > int(row[adaptive+"_"+c])
+                   for base, adaptive in (("source", "loss"), ("cross", "cross_loss"))
+                   for c in ("R", "G"))
+        assert row["cross_loss_reversal"] == "1"
+    assert sorted(int(r["incompatible"]) for r in pooled) == [5, 9, 12, 13, 15, 16]
+    ex = one(pooled, size_B="32", prompts="dual")
+    assert cells(ex, "min_gap source_gap cross_gap opposite incompatible intersection") == [
+        "434", "486", "714", "17", "16", "6"]
+    assert cells(ex, "source_R loss_R") == ["1,844", "1,446"]
+    assert cells(one(totals, size_B="7", prompts="dual", stratum="mixed", round="0"),
+                 "min_gap source_gap") == ["124", "92"]
+    repeats = [r for r in rounds if r["size_B"] == "32" and r["prompts"] == "dual"]
+    assert len(repeats) == 8
+    for k, span in [("min_gap", (432, 436)), ("incompatible", (15, 16))]:
+        vals = [int(r[k]) for r in repeats]
+        assert (min(vals), max(vals)) == span
+    exposure = read("exposure")
+    panels = ["DPC-132", "DPC-368", "OmniSQL-5", "OmniSQL-8"]
+    assert [int(one(exposure, panel=name, subset="all")["changed_schedule"])
+            for name in panels] == [62, 181, 502, 699]
+    prose = " ".join(tex.split())
+    for phrase in ["5--16", "only six of the 17", "432 to 436 calls", "181 of the other 368",
+                   "1,844 to 1,446", "502 (32.7", "699 (45.6", "124 calls", "92 extra calls"]:
+        if phrase not in prose:
+            raise ValueError(f"Check the manuscript claim containing {phrase!r}")
+    print("Verified minima, adaptive calls, overlap, omissions and the four structural panels.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("main_tex", type=Path)
@@ -194,15 +241,10 @@ def main():
     verify(tex, "tournament", [cells(r, "source_R source_G cross_R cross_G")
                                + [signed(r, f) for f in ("round_R", "round_G", "db_R", "db_G")]
                                for r in rows("05-copeland")], range(2,10))
-    def shuffled(r, key):
-        name = "random_" + key
-        limits = cells(r, name + "_min " + name + "_max")
-        return f"{float(r[name + '_mean']):,.1f} [{', '.join(limits)}]"
-
-    verify(tex, "controls", [cells(r, "within_R within_G reverse_R reverse_G")
-                             + [shuffled(r, key) for key in ("R", "G")]
-                             + ["$%+d$" % int(r[k]) for k in ("delta_R", "delta_G")]
-                             + [r["opposite"]] for r in rows("06-controls")], range(2,11))
+    verify(tex, "evidence", [cells(r, "min_R min_G loss_R loss_G cross_loss_R cross_loss_G "
+                                   "opposite incompatible intersection")
+                             for r in rows("06-evidence")], range(2, 11))
+    verify_evidence(tex, args.results)
     verify(tex, "clocks", [cells(r, "Full_ms R_ms G_ms Full_minus_R_ms FR_sd",1) + [ci(r,"FR")] +
                             cells(r,"R_minus_G_ms RG_sd",1) + [ci(r,"RG")]
                             for r in rows("07-latency")], range(1,10))

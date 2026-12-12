@@ -88,6 +88,10 @@ def main():
         run("workloads/orders.py", "--output", bounds)
         for module in ("endpoints", "chronology"):
             run(f"workloads/{module}.py", "--results", out, "--output", bounds)
+        evidence = out / "evidence"
+        run("workloads/evidence.py", "--results", out, "--output", evidence)
+        run("workloads/check_evidence.py", evidence)
+        run("workloads/exposure.py", "--output", evidence)
         run("workloads/export.py", out)
         check_tables(out)
     print(f"Completed in {monotonic()-started:.1f} s. Results in {out}.")

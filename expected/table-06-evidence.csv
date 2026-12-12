@@ -1,0 +1,7 @@
+prompts,size_B,min_R,min_G,loss_R,loss_G,cross_loss_R,cross_loss_G,opposite,incompatible,intersection
+single,7,523,383,698,553,798,533,14,5,1
+single,14,494,362,652,511,768,492,14,12,2
+single,32,506,361,664,512,793,471,14,15,4
+dual,7,1416,1020,1596,1276,1778,1172,12,9,3
+dual,14,1228,838,1426,1102,1680,1060,19,13,7
+dual,32,1270,836,1446,1096,1692,990,17,16,6

@@ -1,4 +1,4 @@
-# Same Rows or Same SQL? The Cost of Exact Reproduction in LLM Text-to-SQL Selection
+# Same Rows or Same SQL? The Cost of Preserving a Text-to-SQL Selector's Choice
 
 [Download the reviewer ZIP](https://github.com/HXiaoLab/text-to-sql-selection-artifact/raw/refs/heads/main/reviewer-artifact.zip) · [Tables](expected/) · [Figures](figures/README.md) · [Source guide](SOURCE_GUIDE.md) · [License](LICENSE.md)
 
@@ -14,6 +14,14 @@ python3 run.py --output results
 ```
 
 Choose a new or empty output directory. The runner verifies the input hashes, reconstructs stopping decisions, checks the figure inputs and compares all twelve CSV exports with the [reference tables](expected/). The reference tables are used only after computation. Times come from recorded A100 service runs. The replay does not measure new inference latency.
+
+## Required evidence and evaluation order
+
+The [protocol](EVIDENCE_PROTOCOL.md) identifies which comparisons were known before this analysis. The [minimum certificate guide](workloads/evidence.md) explains the hindsight calculation, two adaptive policies, an independent matching check and the four-candidate example in Figure 2.
+
+- Start with [Table 5](expected/table-05-copeland.csv) for fixed orders and [Table 6](expected/table-06-evidence.csv) for minimum calls and adaptive orders. On all six frozen configurations, ranking by fewest observed losses cuts calls for both contracts relative to the corresponding fixed orders. Giving priority to cross-group pairs still raises total R and lowers total G calls. Only the fixed orders have service measurements.
+- A reversal of total calls can occur even when most lists admit a common order attaining both minima in hindsight. At 32B with both prompt orders, 17 of 67 mixed lists show the two changes individually and 16 have incompatible minima. Six lists have both properties. The intersection is exploratory.
+- The six CSV files under `results/evidence/` include the [other candidate lists](workloads/exposure.md) and the earlier fixed controls. On unjudged lists the replay checks whether two schedules differ. It cannot infer the number of calls saved.
 
 ## Check what drives the comparisons
 
@@ -54,7 +62,7 @@ The files in `results/paper/` follow the revised manuscript numbering. The links
 | [3](expected/table-03-structure.csv) | Work by candidate structure | [GradeSQL](workloads/grade.md) and [Copeland](workloads/copeland.md) |
 | [4](expected/table-04-voting.csv) | Frequency first and position 1 first | [Voting replay](schedules/vote_replay.py) |
 | [5](expected/table-05-copeland.csv) | Frozen calls, ranges by round and by omitted database | [Judgments](a100/judges/README.md) and [order checks](workloads/copeland.md) |
-| [6](expected/table-06-controls.csv) | Within-group first, reverse and shuffled pair orders, plus the all-success subset and mixed lists | [Frozen controls](workloads/orders.md) |
+| [6](expected/table-06-evidence.csv) | Minimum calls, adaptive orders and conflicts on mixed lists | [Evidence and schedules](workloads/evidence.md) |
 | [7](expected/table-07-latency.csv) | A100 mean latency with both prompt orders | [Paired service rounds](a100/judges/README.md) |
 | [8](expected/table-08-tails.csv) | Latency percentiles and mean savings after omitting each round | [Service analysis](workloads/latency.md) |
 | [9](expected/table-09-accuracy.csv) | Execution accuracy on Mini-Dev, including the delivery-group vote | [Accuracy checks](a100/quality/README.md) |
@@ -83,4 +91,4 @@ shasum -a 256 -c SHA256SUMS
 python3 assemble.py ../reviewer-copy.zip
 ```
 
-The packager includes the manifest and its listed files only. Choose a new archive name. With the revised manuscript source available separately, `python3 verify_tables.py /path/to/main.tex results` compares its 76 data rows in Tables 2–12 and the two Section 7 findings with the replay. The [source guide](SOURCE_GUIDE.md) distinguishes public upstream inputs, author-held records and the observations required for offline reproduction.
+The packager includes the manifest and its listed files only. Choose a new archive name. With the revised manuscript source available separately, `python3 verify_tables.py /path/to/main.tex results` compares its 76 data rows in Tables 2–12 and checks the new evidence results and the two Section 7 findings with the replay. The [source guide](SOURCE_GUIDE.md) distinguishes public upstream inputs, author-held records and the observations required for offline reproduction.
