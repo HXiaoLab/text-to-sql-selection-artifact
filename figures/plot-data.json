@@ -400,5 +400,147 @@
         65.86557576
       ]
     }
-  }
+  },
+  "chronology": [
+    {
+      "block": 141,
+      "mode": "single",
+      "rep": 7,
+      "arm": "cross-R",
+      "mean_ms": 405.5955548106061
+    },
+    {
+      "block": 142,
+      "mode": "single",
+      "rep": 7,
+      "arm": "full",
+      "mean_ms": 531.8273962272727
+    },
+    {
+      "block": 143,
+      "mode": "single",
+      "rep": 7,
+      "arm": "source-G",
+      "mean_ms": 280.75716563636365
+    },
+    {
+      "block": 144,
+      "mode": "single",
+      "rep": 7,
+      "arm": "source-R",
+      "mean_ms": 388.4960606060606
+    },
+    {
+      "block": 145,
+      "mode": "single",
+      "rep": 7,
+      "arm": "cross-G",
+      "mean_ms": 261.8423522424242
+    },
+    {
+      "block": 146,
+      "mode": "dual",
+      "rep": 7,
+      "arm": "full",
+      "mean_ms": 16843.14562339394
+    },
+    {
+      "block": 147,
+      "mode": "dual",
+      "rep": 7,
+      "arm": "source-R",
+      "mean_ms": 8515.757309469696
+    },
+    {
+      "block": 148,
+      "mode": "dual",
+      "rep": 7,
+      "arm": "cross-R",
+      "mean_ms": 11082.967203287879
+    },
+    {
+      "block": 149,
+      "mode": "dual",
+      "rep": 7,
+      "arm": "cross-G",
+      "mean_ms": 2222.1788732651517
+    },
+    {
+      "block": 150,
+      "mode": "dual",
+      "rep": 7,
+      "arm": "source-G",
+      "mean_ms": 3313.4855959621214
+    },
+    {
+      "block": 151,
+      "mode": "dual",
+      "rep": 8,
+      "arm": "source-G",
+      "mean_ms": 2522.8682252803032
+    },
+    {
+      "block": 152,
+      "mode": "dual",
+      "rep": 8,
+      "arm": "cross-G",
+      "mean_ms": 2408.0562687878787
+    },
+    {
+      "block": 153,
+      "mode": "dual",
+      "rep": 8,
+      "arm": "cross-R",
+      "mean_ms": 12260.892714469697
+    },
+    {
+      "block": 154,
+      "mode": "dual",
+      "rep": 8,
+      "arm": "source-R",
+      "mean_ms": 9604.100377386363
+    },
+    {
+      "block": 155,
+      "mode": "dual",
+      "rep": 8,
+      "arm": "full",
+      "mean_ms": 17359.168526643938
+    },
+    {
+      "block": 156,
+      "mode": "single",
+      "rep": 8,
+      "arm": "cross-G",
+      "mean_ms": 489.8135231969697
+    },
+    {
+      "block": 157,
+      "mode": "single",
+      "rep": 8,
+      "arm": "source-R",
+      "mean_ms": 4071.1619119242423
+    },
+    {
+      "block": 158,
+      "mode": "single",
+      "rep": 8,
+      "arm": "source-G",
+      "mean_ms": 298.5080705757576
+    },
+    {
+      "block": 159,
+      "mode": "single",
+      "rep": 8,
+      "arm": "full",
+      "mean_ms": 529.2729029015152
+    },
+    {
+      "block": 160,
+      "mode": "single",
+      "rep": 8,
+      "arm": "cross-R",
+      "mean_ms": 403.48362143181816
+    }
+  ]
 }

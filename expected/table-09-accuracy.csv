@@ -1,7 +1,7 @@
 reference,correct,scorable,EX_pct
 first,44,132,33.333333333333336
 first_executable,54,132,40.90909090909091
-vote,53,132,40.15151515151515
+delivery_group_vote,53,132,40.15151515151515
 lever,58,132,43.93939393939394
 Copeland 7B one prompt order,49,132,37.121212121212125
 Copeland 7B both prompt orders,52,132,39.39393939393939

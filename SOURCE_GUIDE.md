@@ -4,12 +4,16 @@ The [offline replay](README.md) uses the numerical observations included in the 
 
 Fresh execution requires the upstream databases and candidate lists. This guide describes which inputs can be reacquired. [A100 measurements](a100/README.md) include the [model revisions and hashes](a100/models.json), score records and service traces. The projection scripts document the conversion of historical logs and require those logs. The fresh collection path below starts from upstream data and writes a separate set of observations. Even at the same seed, a new run can change the scores, winners and times.
 
-The [workload analysis](STRUCTURE_PROTOCOL.md) requires no upstream acquisition. All its inputs, including the service records, are in this package. The default replay exports eleven tables. To compare with the preceding release, Tables 1–2 keep their numbers, Tables 3–5 move to 4–6, and Tables 6–9 move to 8–11. Tables 3 and 7 are new. Table 5 extends the earlier Copeland comparison. Its original counts are in `results/checks/copeland-calls.csv`.
+The default replay exports twelve tables. Relative to revision `24fcae49d55f`, Tables 1–5 keep their numbers, Table 6 adds the fixed pair orders and execution subsets, and Tables 6–11 move to 7–12. The vote called Table 8 in the [follow-up protocol](BOUNDARY_PROTOCOL.md) appears in Table 9. The original Copeland counts remain in `results/checks/copeland-calls.csv`.
+
+The [workload analysis](STRUCTURE_PROTOCOL.md), [pair-order controls](workloads/orders.md), [GradeSQL and service checks](workloads/boundaries.md), [snapshot reconstruction](source/snapshots/README.md) and [cold voting regression](source/omni/ORDER.md) all run from the packaged records or fixtures. The optional upstream checks below re-read the original predictions or rerun SQL.
 
 ## Choose a reconstruction
 
 | Task | Start here | Additional inputs |
 |---|---|---|
+| Recheck all Table 4 order flags | [Cold voting audit](source/omni/ORDER.md) | Three OmniSQL Spider projections, five-draw DPC Spider predictions and eight-draw OmniSQL BIRD predictions |
+| Re-execute the 132 judge lists on both snapshots | [SQLite reconstruction](source/snapshots/README.md#optional-cpu-check-from-upstream-files) | Mini-Dev annotations, DPC candidate lists and both sets of eleven database images |
 | Recompute all 211 syntax labels | [SQL audit](changes/README.md) | The original eight-draw BIRD predictions and SQLGlot 30.31.0 |
 | Recheck all 48 Full blocks on identical judgments | [Paired replay](a100/judges/README.md) | None beyond the offline environment |
 | Prepare the four main A100 inputs, then the three controls | [Build the panels](source/rebuild/README.md) and [verify the controls](acquisition/README.md#rebuild-and-check-the-inputs) | Original archives, SQLite images, tokenizer and model metadata. Local files may contain reversible tokens. |

@@ -301,7 +301,7 @@ def live(pools,refs,blocks):
                     labels=pools[q]['labels'] if arm.endswith('G') else range(len(pools[q]['labels']))
                     mismatch['frozen_'+arm[-1]]+=labels[j]!=labels[refs[m,mode][q]]
                     mismatch['full_'+arm[-1]]+=labels[j]!=labels[block['full']['selected'][q]]
-        # Table 9 compares each unordered pair of Full runs on the same question.
+        # Table 10 compares each unordered pair of Full runs on the same question.
         # Comparisons share questions and rounds.
         pairs = list(combinations([r["full"]["selected"] for r in rounds], 2))
         mismatch.update(dict(full_pair_R=0, full_pair_G=0))

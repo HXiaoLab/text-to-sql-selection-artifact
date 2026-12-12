@@ -114,7 +114,7 @@ def capture(job):
         return capped[sql]
 
     forms = [spider.fmt(s) for s in texts]
-    ordered = any(spider.ORDER.search(s) for s in texts)
+    ordered = spider.requires_order(texts)
     clock = any(spider.CLOCK.search(s) for s in texts)
     risk = any(spider.risky_limit(s) for s in texts)
     groups = {}

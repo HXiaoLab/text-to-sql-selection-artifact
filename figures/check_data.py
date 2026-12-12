@@ -1,4 +1,4 @@
-"""Reconstruct and check the measured inputs for Figures 3–6 offline."""
+"""Reconstruct and check the measured inputs for Figures 3–7 offline."""
 import argparse
 import gzip
 import json
@@ -126,9 +126,25 @@ def retrieval(point, engines):
     return result
 
 
+def chronological(judges):
+    cells = {(v['model'],v['mode'],v['rep'],v['arm']): v['mean'] for v in judges['live']['blocks']}
+    with gzip.open(HERE.parent/'a100/judges/service.json.gz') as f:
+        tape = json.load(f)
+    rows = []
+    for index,b in enumerate(tape, 1):
+        key = (b['model'],b['mode'],b['rep'],b['arm'])
+        mean = sum(sum(r[1:4]) for r in b['rows'].values())/(132*10**6)
+        same(mean, cells.pop(key), f'block {index}')
+        if b['model']=='14' and b['rep'] >= 7:
+            rows.append(dict(block=index, mode=b['mode'], rep=b['rep'], arm=b['arm'], mean_ms=mean))
+    assert not cells and [r['block'] for r in rows] == list(range(141,161))
+    return rows
+
+
 def build(root):
     data, full = judges_data(read(root/"judges.json"), read(root/"quality.json"))
     data["engines"] = retrieval(read(root/"pointwise.json"), read(root/"engines.json"))
+    data["chronology"] = chronological(read(root/"judges.json"))
     return data, full
 
 

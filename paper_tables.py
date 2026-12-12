@@ -185,9 +185,9 @@ def export(results):
            *[["Flash-SQLite", name, flash_counts[k], "complete"] for k,name in
              (("qwen","Spider"),("luthor","Luthor"),("omni","Spider 2.0-Lite"))],
            *[[r["selector"], r["panel"], r["questions"], "complete"] for r in results_by_question[3:7]],
-           ["Pairwise judging", "BIRD development", len(pools), "complete"],
+           ["Pairwise judging", "BIRD Mini-Dev questions, Full Dev groups", len(pools), "complete"],
            ["Preview study", "Spider development", 100, "partial"],
-           ["Preview study", "BIRD development", len(pools), "partial"]])
+           ["Preview study", "BIRD Mini-Dev questions", len(pools), "partial"]])
 
     schedules = []
     for name in panels:
@@ -225,19 +225,19 @@ def export(results):
         diffs = [float(gap[f"round{i}_ms"]) for i in range(1,9)]
         sensitivity.append([*config,gap["median_round_pct"],gap["pooled_pct"],max(diffs)/sum(diffs),
                             sum(sorted(diffs)[-2:])/sum(diffs),*diffs])
-    write(paper, "table-06-latency.csv", "size_B Full_ms R_ms G_ms Full_minus_R_ms FR_sd FR_lo FR_hi "
+    write(paper, "table-07-latency.csv", "size_B Full_ms R_ms G_ms Full_minus_R_ms FR_sd FR_lo FR_hi "
           "R_minus_G_ms RG_sd RG_lo RG_hi", clocks)
     write(checks, "round-sensitivity.csv", "size_B prompts median_saved_pct pooled_saved_pct largest_share "
           "top_two_share "+" ".join(f"gap_ms_{i}" for i in range(1,9)), sensitivity)
-    write(paper, "table-10-intervals.csv", "prompts size_B R_minus_G_ms round_lo round_hi db_lo db_hi", intervals)
+    write(paper, "table-11-intervals.csv", "prompts size_B R_minus_G_ms round_lo round_hi db_lo db_hi", intervals)
 
     baselines = frozen["baselines"]
     accuracy = [(k, baselines[k]) for k in ("first","first_executable","vote","lever")]
     accuracy += [(f"Copeland {size}B {MODES[mode]}",frozen["judges"][size][mode]["gold"]["correct"])
                  for size in ("7","14","32") for mode in MODES]
     accuracy.append(("upper_bound", baselines["upper_bound"]))
-    write(paper, "table-08-accuracy.csv", "reference correct scorable EX_pct",
-          [[name, v, len(pools), 100*v/len(pools)] for name,v in accuracy])
+    write(paper, "table-09-accuracy.csv", "reference correct scorable EX_pct",
+          [["delivery_group_vote" if name == "vote" else name, v, len(pools), 100*v/len(pools)] for name,v in accuracy])
 
     drift = {(r["mode"],r["model"]):r for r in judges["live"]["drift"]}
     rows = []
@@ -250,10 +250,10 @@ def export(results):
         assert cell["full_pair_G"] == int(pairs["G_result_differences"])
         rows.append([MODES[mode], size, cell["n_per_contract"],cell["full_R"],cell["full_G"],
                      pairs["comparisons"],pairs["R_SQL_differences"],pairs["G_result_differences"]])
-    write(paper, "table-09-drift.csv", "prompts size_B n_per_contract same_round_R same_round_G "
+    write(paper, "table-10-drift.csv", "prompts size_B n_per_contract same_round_R same_round_G "
           "n_Full_pairs Full_pair_SQL Full_pair_rows", rows)
     engines = json.loads((results/"a100/plot-data.json").read_bytes())["engines"]
-    write(paper,"table-11-previews.csv","workload preview_ms capped_ms eager_ms eager_minus_capped_ms db_lo db_hi",
+    write(paper,"table-12-previews.csv","workload preview_ms capped_ms eager_ms eager_minus_capped_ms db_lo db_hi",
           [[name,*engines[name]["policies_mean_ms"],*engines[name]["U_minus_S_ms_95"]]
            for name in ("spider_sqlite","spider_pg","spider_duck","bird_pg","bird_duck")])
     print("Exported the original comparisons, all 240 service blocks and 36 paired contrasts.", flush=True)

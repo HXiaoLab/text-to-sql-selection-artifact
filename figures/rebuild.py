@@ -1,4 +1,4 @@
-"""Render the six published figures in an empty directory and compare PDF hashes."""
+"""Render the seven published figures in an empty directory and compare PDF hashes."""
 import argparse
 import hashlib
 from pathlib import Path

@@ -30,7 +30,7 @@ def run(script, *args):
 
 def check_tables(out):
     reference = sorted((ROOT/"expected").glob("table-*.csv"))
-    assert len(reference) == 11
+    assert len(reference) == 12
     for source in reference:
         def read(p):
             with p.open(newline="",encoding="utf-8") as f:
@@ -49,7 +49,7 @@ def check_tables(out):
                 except ValueError:
                     pass
                 raise ValueError(f"Mismatch in {source.name} row {i}: {left!r} vs {right!r}")
-    print("Verified all eleven tables against the reference CSV files.", flush=True)
+    print("Verified all twelve tables against the reference CSV files.", flush=True)
 
 
 def main():
@@ -82,6 +82,12 @@ def main():
         run("paper_tables.py",out)
         for module in ("grade", "copeland", "latency"):
             run(f"workloads/{module}.py", "--results", out, "--output", out/"workloads")
+        run("source/omni/check_order.py")
+        bounds = out/"boundaries"
+        run("source/snapshots/check.py", "--output", bounds)
+        run("workloads/orders.py", "--output", bounds)
+        for module in ("endpoints", "chronology"):
+            run(f"workloads/{module}.py", "--results", out, "--output", bounds)
         run("workloads/export.py", out)
         check_tables(out)
     print(f"Completed in {monotonic()-started:.1f} s. Results in {out}.")

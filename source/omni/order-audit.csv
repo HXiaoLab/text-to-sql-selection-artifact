@@ -1,0 +1,7 @@
+panel,lists,slots,distinct_texts,ordered,differences
+Spider/OmniSQL-7B/8,2147,17176,8246,516,0
+Spider/OmniSQL-14B/8,2147,17176,8807,514,0
+Spider/OmniSQL-32B/8,2147,17176,8886,510,0
+Spider/DPC-Qwen7B/5,2147,10735,7350,515,0
+Spider/OmniSQL-7B/5,2147,10735,6176,512,0
+BIRD/OmniSQL-7B/8/spider,1534,12272,8458,318,0

@@ -1,8 +1,8 @@
-"""Rebuild Figures 3–6 with Python 3, Matplotlib and NumPy.
+"""Rebuild Figures 3–7 with Python 3, Matplotlib and NumPy.
 
 Keep plot-data.json and full-14b.json beside this file. The latter contains
 the eight Full means from a100/judges.json, live.blocks, for the 14B judge
-with one prompt order.
+with one prompt order. The archived plot-data.json is unchanged.
 """
 import json
 from pathlib import Path
@@ -203,8 +203,51 @@ def local():
     save(fig, 'local')
 
 
+def chronology():
+    """The final 20 recorded 14B blocks in execution order."""
+    data = DATA['chronology']
+    assert [b['block'] for b in data] == list(range(141, 161))
+    fig = make(494, 119)
+    ax = fig.add_axes([.096, .148, .9, .67])
+    ax.set_yscale('log')
+    ax.set_xlim(-.5, 19.5)
+    ax.set_ylim(180, 42000)
+    labels = {'full': 'Full', 'source-R': 'S-R', 'cross-R': 'X-R',
+              'source-G': 'S-G', 'cross-G': 'X-G'}
+    ticks = [250, 1000, 4000, 16000]
+    ax.set_yticks(ticks, ['250', '1,000', '4,000', '16,000'])
+    ax.minorticks_off()
+    ax.set_ylabel('Mean (ms)', fontsize=8, labelpad=2)
+    ax.set_xticks(range(20), [labels[r['arm']] for r in data])
+    ax.tick_params(axis='x', pad=4, labelsize=7.6)
+    grid(ax, 'y')
+    for block in range(4):
+        start = block * 5
+        segment = data[start:start+5]
+        assert {r['arm'] for r in segment} == set(labels)
+        rep, mode = segment[0]['rep'], segment[0]['mode']
+        assert all((r['rep'], r['mode']) == (rep, mode) for r in segment)
+        label = 'One order' if mode == 'single' else 'Both orders'
+        if block in (1,2):
+            ax.axvspan(start-.5, start+4.5, color=TINT, zorder=-2, ec='none')
+        if block:
+            ax.axvline(start-.5, lw=.75, color='#b9afb6')
+        ax.text(start+2, 1.075, f'{label} · round {rep}', transform=ax.get_xaxis_transform(),
+                fontsize=8.25, ha='center', va='bottom', weight='bold')
+    for i, row in enumerate(data):
+        color = {'G': PLUM, 'R': RUST, 'l': SLATE}[row['arm'][-1]]
+        value = row['mean_ms']
+        ax.vlines(i, 180, value, lw=1.35, color=color, alpha=.52)
+        ax.plot(i, value, marker='o', ms=4.8, color=color, mec='white', mew=.45)
+        ax.annotate(f'{value:,.0f}', (i, value), xytext=(0,10.8 if i in (7,10,12) else 4.2), textcoords='offset points',
+                    ha='center', va='bottom', size=6.75, color=color, weight='bold')
+    save(fig, 'chronology')
+
+
+
 if __name__ == '__main__':
     credit()
     schedule()
     latency()
+    chronology()
     local()

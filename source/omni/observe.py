@@ -10,15 +10,11 @@ import re
 import sqlite3
 import time
 
-import sqlglot
-from sqlglot import exp
-
 DATA = HERE = Path.cwd()
 
 # Keep every token boundary, including the presence of any separating trivia.
 # Ignore only SQLite whitespace/comments outside quoted literals and identifiers.
 LEX = re.compile(r"""(?:[ \t\r\n\f]+|--[^\n]*|/\*[\s\S]*?\*/|'(?:[^']|'')*'|"(?:""|[^"])*"|`(?:``|[^`])*`|\[[^\]]*\]|[^\s/'"`[\-]+|/|-)""")
-ORDER = re.compile(r"\border\s+by\b",re.I)
 LIMIT = re.compile(r"\blimit\b",re.I)
 CLOCK = re.compile(r"""\b(?:random|randomblob|current_date|current_time|current_timestamp|changes|last_insert_rowid|total_changes)\b|['"](?:now|localtime|utc)['"]|\b(?:datetime|date|time|julianday|unixepoch|timediff)\s*\(\s*\)""",re.I)
 
@@ -61,7 +57,38 @@ def fmt(sql):
     sql = re.sub(r"--.*$","",sql,flags=re.M)
     return sql.replace("\n"," ").replace("\t"," ").strip() or "Error SQL"
 
+def order_sensitive(sql):
+    """Look for adjacent unquoted ORDER and BY tokens, including nested queries."""
+    tokens = lex(sql)
+    if tokens is None:
+        # The restricted lexer can reject an entire candidate. Rule out order
+        # only if even a possible keyword prefix is absent. After ORDER and
+        # ASCII whitespace, allow BY, either comment opener or non-ASCII
+        # trivia. Ignore word boundaries and quoting here to err on the
+        # side of requiring a sequence.
+        return bool(re.search(r"order[ \t\r\n\f]*(?:by|--|/\*|[^\x00-\x7f])", sql, re.I | re.ASCII))
+    previous_order = False
+    for kind, value in tokens:
+        if previous_order and kind == "word" and value.lower() == "by":
+            return True
+        previous_order = kind == "word" and value.lower() == "order"
+    return False
+
+
+def requires_order(texts):
+    """The entire list uses sequence equality if a raw or delivered query may sort."""
+    for sql in texts:
+        if order_sensitive(sql):
+            return True
+        rendered = fmt(sql)
+        if rendered != sql and order_sensitive(rendered):
+            return True
+    return False
+
+
 def static(sql):
+    import sqlglot
+    from sqlglot import exp
     # Direct aggregate projections avoid subquery, correlated or window ambiguity.
     try:
         tree = sqlglot.parse(sql,read="sqlite")
@@ -83,6 +110,7 @@ def static(sql):
 def risky_limit(sql):
     if not LIMIT.search(sql):
         return False
+    import sqlglot
     try:
         trees=sqlglot.parse(sql,read="sqlite")
         return any(not isinstance(q.parent,exp.Query) or not q.parent.args.get("order")
@@ -124,7 +152,7 @@ def observe(size,row,author):
     ix={s:i for i,s in enumerate(texts)}
     path=DATA/"db"/(row["db"]+".sqlite")
     forms=[fmt(s) for s in texts]
-    ordered=any(ORDER.search(s) for s in texts)
+    ordered=requires_order(texts)
     unstable=bool(any(CLOCK.search(s) for s in texts))
     ndlimit=any(risky_limit(s) for s in texts)
     cache={}

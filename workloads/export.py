@@ -1,4 +1,4 @@
-"""Export the structure, order and tail tables after the three descriptive checks."""
+"""Export the structure, order and tail tables and the frozen controls."""
 import argparse
 import csv
 from pathlib import Path
@@ -14,6 +14,39 @@ def write(p, data):
         w = csv.DictWriter(f, fieldnames=list(data[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(data)
+
+
+def compare(results):
+    root = results/'boundaries'
+    def select(items, **key):
+        r, = [r for r in items if all(r[k]==v for k,v in key.items())]
+        return r
+    totals = read(root/'orders-totals.csv')
+    slices = read(root/'orders-slices.csv')
+    joint = read(root/'orders-joint.csv')
+    snap = read(root/'snapshot-lists.csv')
+    success = {r['question'] for r in snap if int(r['full_all_ok'])}
+    for x in read(root/'orders-questions.csv'):
+        assert (x['question'] in success) == bool(int(x['all_success']))
+    assert len(success) == 60
+    rows = []
+    for summary in read(root/'orders-random.csv'):
+        key = {k: summary[k] for k in ('prompts','size_B')}
+        row = dict(key)
+        for name in ('within','reverse'):
+            t = select(totals, **key, rule='original', order=name)
+            row.update({name+'_'+k: t[k] for k in ('R','G')})
+        for col in ('R','G'):
+            for k in ('mean','min','max'):
+                row['random_'+col+'_'+k] = summary[col+'_'+k]
+        part = select(slices, **key, slice='all_success')
+        assert int(part['questions']) == len(success)
+        row.update({k: part[k] for k in ('delta_R','delta_G')})
+        row['opposite'] = select(joint, **key)['up_down']
+        rows.append(row)
+    assert len(rows) == 6
+    write(results/'paper/table-06-controls.csv', rows)
+
 
 
 def export(results):
@@ -73,7 +106,8 @@ def export(results):
         row.update({k: c[k] for k in ("loo_min_ms", "loo_max_ms")})
         tails.append(row)
     assert len(tails) == 6
-    write(out / "table-07-tails.csv", tails)
+    write(out / "table-08-tails.csv", tails)
+    compare(results)
     print("Exported the structure, Copeland and latency distribution tables.")
 
 
