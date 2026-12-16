@@ -1,0 +1,136 @@
+{
+  "G_cross_priority": {
+    "mean_change_pct": [
+      -10.2,
+      -1.1
+    ],
+    "p99_change_pct": [
+      0.5,
+      8.3
+    ],
+    "rounds_lower_mean": 63,
+    "rounds_lower_p99": 17
+  },
+  "cross_loss-G": {
+    "max_abs_wait_delta_ms": 0.002,
+    "mean_drop_pct": [
+      11.6,
+      26.7
+    ],
+    "same_process": 52,
+    "same_process_first_try": 46
+  },
+  "directed_judgments": 213648,
+  "dpc": {
+    "G_cross_loss_changed_SQL": [
+      61.0,
+      117.0
+    ],
+    "all_success": 202,
+    "full_q14_dual_fixed_first_errors": 44,
+    "full_q14_dual_introduced_errors": 16,
+    "lists": 368,
+    "lists_with_both_signs": [
+      40.0,
+      55.0
+    ],
+    "mixed": 197,
+    "order_changes": 179,
+    "prompt_swap_pct": [
+      40.2,
+      54.5
+    ],
+    "same_group_credit_changed_group": [
+      3.0,
+      13.0
+    ],
+    "unanimous_share_pct": [
+      74.0,
+      86.7
+    ]
+  },
+  "dual_drift": {
+    "Full_sql_mismatch": 183,
+    "Full_sql_pairs": 7392,
+    "sql_mismatch": 96,
+    "sql_pairs": 4224
+  },
+  "historical_only": {
+    "last_single_source_R_ms": 4071.2,
+    "top_two_dual_gap_pct": 86.5
+  },
+  "live_loss_R_vs_independent_Full": {
+    "different_sql_max": 32,
+    "different_sql_min": 2,
+    "paired_per_setting": 1188
+  },
+  "loss-R": {
+    "max_abs_wait_delta_ms": 1.176,
+    "mean_drop_pct": [
+      14.9,
+      37.7
+    ],
+    "same_process": 52,
+    "same_process_first_try": 44
+  },
+  "mixed_calls_pct": {
+    "contract": [
+      2.7,
+      5.1
+    ],
+    "order": [
+      31.7,
+      39.7
+    ]
+  },
+  "ops": {
+    "G_cross_loss_changed_SQL": [
+      412.0,
+      713.0
+    ],
+    "all_success": 1358,
+    "full_q14_dual_fixed_first_errors": 68,
+    "full_q14_dual_introduced_errors": 90,
+    "lists": 1534,
+    "lists_with_both_signs": [
+      129.0,
+      164.0
+    ],
+    "mixed": 751,
+    "order_changes": 699,
+    "prompt_swap_pct": [
+      45.4,
+      53.2
+    ],
+    "same_group_credit_changed_group": [
+      57.0,
+      86.0
+    ],
+    "unanimous_share_pct": [
+      92.4,
+      95.6
+    ]
+  },
+  "q14_dual_G_cross_priority_call_delta": {
+    "all": -536,
+    "all_success": -568,
+    "exact8": 526,
+    "mixed": -536,
+    "under8": -1062
+  },
+  "verifier": {
+    "additional_lists_per_pass": 83,
+    "additional_mean_ms_on_affected": 298.6,
+    "additional_p99_ms": 263.4,
+    "additional_scores_per_pass": 145,
+    "entry_share_pct": {
+      "mean_ms": 92.21,
+      "p99_ms": 33.88,
+      "scores": 92.25
+    },
+    "omitted_db_mean_entry_pct": [
+      91.66,
+      92.56
+    ]
+  }
+}

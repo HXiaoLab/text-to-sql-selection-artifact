@@ -1,35 +1,30 @@
-# Figures for Same Rows or Same SQL?
+# Drawing the three figures
 
-The seven linked PDFs are the reference figures. The numerical checks and rendering run offline. Use Python 3.11 or later. Rendering also requires NumPy and Matplotlib.
-
-| Figure | What the figure shows |
-|---|---|
-| 1 · [Driver count](driver.pdf) | Eight Spider candidates produce two SQL predicates. A single update separates their counts. |
-| 2 · [Copeland example](copeland.pdf) | Minimum certificates on BIRD 769 with the 7B judge and both prompt orders. |
-| 3 · [Entry check](credit.pdf) | Of the additional verifier scores or judge calls required for exact SQL (R), how many occur when same rows (G) can stop at entry? |
-| 4 · [Evaluation order](order.pdf) | Cross-group first minus source order for each contract with both prompt orders. Negative changes favor cross-group first. |
-| 5 · [Latency](latency.pdf) | Left, the saving from R to G as a percentage of R latency in source order. Right, all eight paired rounds for the 14B judge with one prompt order, including the exhaustive selector (Full). |
-| 6 · [Service sequence](chronology.pdf) | The final 20 recorded blocks at 14B, in execution order. Each marker is a block mean. |
-| 7 · [Result retrieval](local.pdf) | Eager minus Capped mean latency at batch width one, in milliseconds per request. A filled point indicates that the database bootstrap interval excludes zero. |
-
-## Rebuild and verify
-
-Run these commands from the repository root. The numerical replay already calls the figure check. To repeat the check independently after the replay, use the second command. Choose an empty or new render directory.
+The figures share a single script, marker vocabulary and column width. In the review package, generate the input CSVs by running `python run.py` from the root. Alternatively, use `expected/paper` for a quick redraw. The LaTeX and figure archives already contain the CSVs next to the script.
 
 ```sh
-python3 run.py --output results
-python3 figures/check_data.py results/a100
-python3 figures/rebuild.py --data results/a100/plot-data.json --output plots
+python -m pip install -r figures/requirements.txt
+python figures/plot.py results/paper --output plots
 ```
 
-To render directly from the included inputs, omit `--data`. The renderer checks both JSON files before drawing and compares each output to `expected-pdfs.sha256`. Add `--strict` to fail on any PDF byte difference. The reference build used Python 3.13, Matplotlib 3.10.1, NumPy 2.5.5 and DejaVu Sans. Font and renderer versions can affect the PDF bytes even when the numerical inputs agree.
+From a directory containing `plot.py` and the three CSVs, use `python plot.py . --output redraw`. Keep assertions enabled. Each figure produces a vector PDF with embedded fonts and a 300 dpi PNG. The source canvas is 89 mm wide. The paper scales each PDF to one column. Regeneration uses Matplotlib 3.10.1, tested with Python 3.12. Arial, Helvetica, Liberation Sans and DejaVu Sans are tried in that order. The author renders with Arial and the Python wheels on macOS. Font substitution and the version of FreeType can change glyphs and file digests.
 
-## What the check covers
+## Reading the figures
 
-- Figure 1 uses zero-based Spider test index 1607, question 1608 in `tapes/vote.jsonl.gz`. The check verifies the two candidates, their counts, the original agreement and the winning position. The public tape stores result identities. The absolute driver counts and the edit are recorded examples in `examples.py`. Re-executing the original queries requires the upstream database and predictions.
-- Figure 2 uses [BIRD 769](../workloads/evidence.md#reproduce-figure-2). The input check reads all four candidates and the six pairs of votes from the archived 7B judge. During rendering, `examples.py` enumerates the possible winners on all 64 subsets and checks all four minimum certificates.
-- Figures 3–5 use `quality.json` and `judges.json`. The checker derives the shares and call differences from the frozen comparisons and the latency changes from paired round means in `live.blocks`. It writes the eight Full means for Figure 5 separately to `full-14b.json`. Each round covers 132 requests.
-- Figure 6 uses the original block order in [the service record](../a100/judges/service.json.gz). The check reconstructs each mean from all 132 requests and matches the corresponding block in the judge replay. S denotes source order and X denotes cross-group first.
-- Figure 7 and Table 12 use `pointwise.json` and `engines.json`. The three means in `policies_mean_ms` follow Preview only, Capped and Eager order. Each `U_minus_S_ms_95` array gives the Eager minus Capped estimate and its lower and upper 95% bounds. SQLite records the opposite difference, so the checker reverses the bounds after changing their signs.
+| Figure | Input | Meaning of a mark |
+|---|---|---|
+| 1 | `example.csv` | BIRD 837, the three distinct OmniSQL candidates, 14B, one prompt order. Each mark is the first safe stop along that row. Both marks at one call mean both contracts can stop there. |
+| 2 | `mixed.csv` | Each row compares totals on the same 751 mixed OmniSQL lists. The circle changes Source to Losses under R. The diamond then changes R to G while keeping Losses. |
+| 3 | `tail.csv` | Each row compares Losses to Cross+Losses for G. The circle is the change in the mean. The diamond is the change in the pooled 99th percentile. Each policy has 132 requests in each of nine paired rounds. |
 
-The checker compares reconstructed values with `plot-data.json` and `full-14b.json` before writing both files beside the four replay reports. It uses the Python standard library. To check the distributed files themselves, run `(cd figures && shasum -a 256 -c SHA256SUMS)`.
+The eight rows in Figures 2 and 3 are settings. Within each row, percentage change is 100 times (new minus previous) divided by previous. The two quantities in Figure 2 use different denominators. The 14B example discussed in each section carries direct numeric labels. The CSVs contain the other values. Segments connect the two marks for a setting and have no uncertainty interpretation. Table 3 reports intervals for its stated comparisons of means. There are no significance tests in these plots.
+
+## Design and checks
+
+The typography, palette and export baselines follow [Academic Figure Skill](https://github.com/TingxiYu/academic-figure-skill/tree/1df9940dd01ac939f072b12fe28d6353b79b90f9). The layouts adapt its annotation and group-spacing conventions to a call sequence and two paired comparisons. Each chart prints the units and directly identifies its series. Filled circles and hollow diamonds retain their distinction in monochrome. The zero line in each quantitative chart anchors the sign.
+
+The release checks the plotting source against the skill's anti-pattern and code checks, AP-0 through AP-7 and CL-1 through CL-7. The drawing code checks input dimensions, values, percentages, safe stops, label bounds and pairwise text overlap. The example's unneeded call is explicitly marked. The quantitative panels preserve the full observed range.
+
+Visual review covers VI-1 through VI-7 and VV-1 through VV-5. We reviewed the vector render at column size, the 300 dpi previews and grayscale copies. The checks cover the focal comparison, marker contrast, axes, margins, legibility, label occlusion, missing observations and consistency across figures. Cases 4, 6 and 10 of the skill's revision guide inform the common layout, contrast and schematic notation.
+
+The baseline code is under the [Apache 2.0 license](LICENSE-Apache-2.0.txt). Original plotting logic and research measurements follow the [artifact terms](https://github.com/HXiaoLab/text-to-sql-selection-artifact/blob/main/LICENSE.md).

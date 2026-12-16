@@ -12,3 +12,4 @@ scratch/
 .DS_Store
 .env
 .env.*
+plots/
