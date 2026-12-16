@@ -12,6 +12,10 @@ import fixed
 import grade
 import live
 import mechanisms
+import orders
+import rules
+import exchanges
+import paired
 import paper
 import replay
 import summaries
@@ -34,6 +38,11 @@ def build(destination):
     retries = live.audit(panel, root)
     summaries.summarize(root, destination / "tables", retries)
     mechanisms.build(destination, panels)
+    print("  service and mechanism diagnostics verified", flush=True)
+    orders.build(destination, panels)
+    rules.build(destination, panels)
+    exchanges.build(destination, panels)
+    paired.build(destination)
     paper.build(destination)
     checks.facts(destination)
 

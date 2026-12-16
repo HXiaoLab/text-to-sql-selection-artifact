@@ -151,6 +151,69 @@ def facts(root):
         additional_p99_ms=round(float(z.p99_ms.Entry - z.p99_ms.G), 1),
         omitted_db_mean_entry_pct=span(100 * sensitivity.query('by=="omit_db"').entry_share, 2),
     )
+
+    # All rule-specific checks share the two primary panels and the original labels.
+    def diagnostic(name):
+        return pd.read_csv(root / "diagnostics" / (name + ".csv"))
+
+    orders = diagnostic("orders")
+    assert len(orders) == 16 and (orders.databases == 11).all()
+    saving = {}
+    for col in ["beretta", "beretta_R", "swap_R", "random_R", "beretta_G"]:
+        base = "loss_G" if col.endswith("_G") else "loss_R"
+        assert orders[f"{base}_vs_{col}_omit_max"].lt(0).all()
+        saving[col] = span(100 * (1 - orders[base] / orders[col]))
+    phases = diagnostic("phases").groupby(["panel", "model", "k"]).sum(numeric_only=True)
+    assert (phases.elimination + phases.verification == phases.beretta).all()
+    phase = phases.loc[("ops", "q14", 2)]
+    assert phase.beretta == 38192 and phase.beretta_R == 31178 and phase.loss_R == 26666
+    out["losses_saving_pct"] = saving
+    sw = diagnostic("switch").query('subset=="all"')
+    assert len(sw) == 32 and sw.loss_omit_max.lt(0).all()
+    main = sw[sw.suite == "OmniSQL-8"]
+    assert main.priority_omit_max.lt(0).all()
+    out["switch"] = {
+        "better_than_both": (sw.switch < sw[["loss", "priority"]].min(axis=1))
+        .groupby(sw.suite)
+        .sum()
+        .to_dict(),
+        "OmniSQL_8_saving_pct": {
+            a: span(100 * (1 - main.switch / main[a])) for a in ("loss", "priority")
+        },
+    }
+    controls = diagnostic("rules").query('subset=="all"')
+    assert len(controls) == 144
+    assert (controls.G <= controls.R).all() and (controls.R <= controls.paid).all()
+    reps = controls[controls.rule.isin(["first_proxy", "random_proxy", "weighted"])]
+    assert (reps.G == reps.R).all()
+    for panel in ("dpc", "ops"):
+        c = controls[controls.panel == panel]
+        out[panel]["EX_pct"] = {rule: span(part.ex_pct, 2) for rule, part in c.groupby("rule")}
+        by_rule = c[c.k == 2].pivot(index="model", columns="rule", values="paid")
+        assert (by_rule.split == by_rule.across).all()
+    exchanges = diagnostic("exchanges")
+    z = exchanges.query('rule=="across_to_split" and subset=="all"')
+    assert len(z) == 8 and (z.groups == z.bigger).all()
+    z = exchanges.query('rule=="valid_vote_to_grade"').set_index("subset")
+    assert z.loc["all", ["fixed", "harmed", "groups"]].tolist() == [53, 52, 231]
+    assert (z.fixed - z.harmed).to_dict() == {
+        "all": 1,
+        "all_success": -4,
+        "unique": -7,
+        "tied": 8,
+        "no_success": 0,
+        "unanimous_success": 0,
+    }
+    p99 = diagnostic("p99-paired")
+    assert len(p99) == 8 and p99.difference_ms.gt(0).all()
+    assert (p99.question_low.lt(0) & p99.question_high.gt(0)).all()
+    assert (p99.round_low.lt(0) & p99.round_high.gt(0)).sum() == 7
+    out["G_cross_priority"]["pooled_p99_ms"] = span(p99.difference_ms)
+    processes = diagnostic("processes")
+    out["sql_drift_pct"] = {
+        mode: group.set_index("pairing").sql_rate_pct.round(3).to_dict()
+        for mode, group in processes.groupby("mode")
+    }
     outfile(root / "paper/claims.json", out)
 
 
@@ -158,7 +221,7 @@ def compare_to_reference(root):
     """Exact for printed numbers and categorical data. Allow only subprinting float drift."""
     expected = ROOT / "expected"
     refs = sorted(p for p in expected.rglob("*") if p.is_file())
-    assert len(refs) == 40, "Incomplete expected output inventory."
+    assert len(refs) == 53, "Incomplete expected output inventory."
     for f in refs:
         actual = root / f.relative_to(expected)
         if f.suffix == ".csv":
@@ -170,5 +233,5 @@ def compare_to_reference(root):
         else:
             assert f.read_text(encoding="utf8") == actual.read_text(encoding="utf8"), f
     print(
-        "Verified measurements, mechanism diagnostics, six manuscript tables and five figure inputs."
+        "Verified measurements, mechanism diagnostics, eight manuscript tables and five figure inputs."
     )

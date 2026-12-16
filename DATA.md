@@ -76,8 +76,27 @@ Each observed pair is `[directed_comparison_index, winning_candidate]`. Number t
 
 ## Generated results
 
-`ledgers/` holds per-list costs and choices, per-request latencies and call counts, rounds, interrupted-attempt counts and the historical control. `tables/` contains numeric summaries. `paper/` contains six TeX fragments, five plot inputs and the checks behind numbers in the prose.
+`ledgers/` holds per-list costs and choices, per-request latencies and call counts, rounds, interrupted-attempt counts and the historical control. `tables/` contains numeric summaries. `paper/` contains eight TeX fragments, five plot inputs and the checks behind numbers in the prose.
 
 The files in `diagnostics/` and `diagnostic-rows/` cover the mechanism checks. The [analysis notes](MECHANISMS.md) list the diagnostic outputs.
 
-The names `source`, `cross`, `loss` and `cross_loss` in code correspond to Source, Cross, Losses and Cross+Losses. For calls, deltas subtract the baseline from the alternative. In latency contrast files `A_minus_B` or `mean_diff_ms` is baseline A minus alternative B. In all three charts showing percentage changes, a negative value indicates less work or lower latency.
+The names `source`, `cross`, `loss` and `cross_loss` in code correspond to Source, Cross, Losses and Cross+Losses. For calls, deltas subtract the baseline from the alternative. In latency contrast files `A_minus_B` or `mean_diff_ms` is baseline A minus alternative B. In Figures 2, 3 and 5 a negative change indicates less work or lower latency. Figures 2 and 5 use percentages. Figure 3 uses milliseconds.
+
+## Additional comparison files
+
+The files below are in `diagnostics/`. The [comparison plan](COMPARISONS.md) gives sources, adaptations and what was known before the replay. `dpc` means the 368 remaining questions and `ops` means all 1,534 eight-draw lists unless a suite or cohort is named. `k` is the number of prompts per pair. Pair costs count each submitted prompt.
+
+| File | Interpretation |
+|---|---|
+| `orders.csv` | Absolute calls by panel, model and prompt count. `beretta` and `swap` are native Algorithm 1 counts with stable and swap removal. Suffixes `_R` and `_G` apply the common test to the order in which distinct pairs were first requested. Random totals are means of 64 shuffles. The `loss_*_vs_*` columns use Losses minus its comparator. Omission columns give the extrema after dropping one database. |
+| `phases.csv` | Totals by candidate count and final threshold. Elimination and verification count new calls across phases. `cached` counts repeated prompt equivalents avoided by memoization. `last_check` counts the last verification stage alone. `all_pairs` includes singleton lists with zero required calls. |
+| `champions.csv`, `random.csv` | Same order accounting by whether the champion was unbeaten, and all 64 random totals. Trial numbers pair permutations across models and prompt protocols. |
+| `batches.csv` | One prompt per pair. Digits denote maximum batch width. Unsuffixed Beretta fields give native work. Unsuffixed Losses fields give the full sequence without stopping. Append `_R` or `_G` to include stopping at a completed batch. Append `_batches` to count nonempty batches instead of calls. |
+| `rules.csv` | `across` is Omit, `split` is Split and `full` is Copeland. `first_proxy`, `random_proxy` and `weighted` are tournaments with representatives. `paid` is each rule's exhaustive cost. `R` and `G` use its own first certified Source stop. Group and SQL changes compare exhaustive outputs with Copeland. `variable_group` counts lists where different representatives could change the winning group. Fixes and harms compare the row's rule with the named baseline. EX excludes question 701. Omission effects are in percentage points. |
+| `orientation.csv` | `one_correct` restricts to pairs where exactly one candidate is correct. `both_A` and `both_B` count a repeated position after swapping the SQL. The denominator for `call_ex_pct` is twice the number of such pairs. |
+| `exchanges.csv` | Two prompts for each pairwise rule. `a_to_b` counts changes from a to b. `bigger`, `same` and `smaller` use distinct SQL per group on lists where the winning group changed. Tied and unique strata compare original draw counts across at least two successful groups. They exclude unanimous and all-failed lists. |
+| `switch.csv` | Switch selects Cross+Losses on exactly two groups and Losses elsewhere under G. `priority` denotes Cross+Losses. Differences use Switch minus the indicated baseline. |
+| `p99-paired.csv` | Cross+Losses minus Losses in ms under G. Resample whole questions within databases with seed 161201 or paired rounds with seed 161202. Retain all occurrences of a sampled cluster, recompute both pooled percentiles, then subtract. |
+| `processes.csv` | Within each process, pooled within processes, between processes and the two fixed R orders versus same-round Full. Numerators give changes of SQL and group separately. |
+
+The detailed rows in `diagnostic-rows/orders.csv`, `diagnostic-rows/rules.csv` and `diagnostic-rows/exchanges.csv` use the same keys plus `qid`. Only the summaries ship as references. No service trace is mixed across policies to estimate the latency of Switch.

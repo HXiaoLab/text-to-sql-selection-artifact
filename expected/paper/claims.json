@@ -8,6 +8,10 @@
       0.5,
       8.3
     ],
+    "pooled_p99_ms": [
+      2.7,
+      203.7
+    ],
     "rounds_lower_mean": 63,
     "rounds_lower_p99": 17
   },
@@ -22,6 +26,48 @@
   },
   "directed_judgments": 213648,
   "dpc": {
+    "EX_pct": {
+      "across": [
+        37.6,
+        45.78
+      ],
+      "first": [
+        40.33,
+        40.33
+      ],
+      "first_proxy": [
+        40.6,
+        47.68
+      ],
+      "first_valid": [
+        43.6,
+        43.6
+      ],
+      "full": [
+        43.05,
+        47.96
+      ],
+      "random_proxy": [
+        39.44,
+        46.19
+      ],
+      "split": [
+        43.87,
+        47.68
+      ],
+      "valid_vote": [
+        46.32,
+        46.32
+      ],
+      "vote": [
+        44.41,
+        44.41
+      ],
+      "weighted": [
+        46.12,
+        48.43
+      ]
+    },
     "G_cross_loss_changed_SQL": [
       61.0,
       117.0
@@ -73,6 +119,28 @@
     "same_process": 52,
     "same_process_first_try": 44
   },
+  "losses_saving_pct": {
+    "beretta": [
+      23.7,
+      36.9
+    ],
+    "beretta_G": [
+      7.6,
+      16.5
+    ],
+    "beretta_R": [
+      8.8,
+      21.5
+    ],
+    "random_R": [
+      22.2,
+      43.6
+    ],
+    "swap_R": [
+      11.3,
+      23.1
+    ]
+  },
   "mixed_calls_pct": {
     "contract": [
       13.9,
@@ -88,6 +156,48 @@
     ]
   },
   "ops": {
+    "EX_pct": {
+      "across": [
+        56.1,
+        59.36
+      ],
+      "first": [
+        62.88,
+        62.88
+      ],
+      "first_proxy": [
+        57.34,
+        61.84
+      ],
+      "first_valid": [
+        63.54,
+        63.54
+      ],
+      "full": [
+        59.88,
+        62.43
+      ],
+      "random_proxy": [
+        57.72,
+        60.68
+      ],
+      "split": [
+        58.77,
+        61.38
+      ],
+      "valid_vote": [
+        66.14,
+        66.14
+      ],
+      "vote": [
+        66.08,
+        66.08
+      ],
+      "weighted": [
+        61.96,
+        63.94
+      ]
+    },
     "G_cross_loss_changed_SQL": [
       412.0,
       713.0
@@ -121,6 +231,40 @@
     "exact8": 526,
     "mixed": -536,
     "under8": -1062
+  },
+  "sql_drift_pct": {
+    "dual": {
+      "between": 2.474,
+      "same_round_R": 2.273,
+      "within": 2.476,
+      "within_1": 2.597,
+      "within_2": 2.354
+    },
+    "single": {
+      "between": 0.829,
+      "same_round_R": 0.71,
+      "within": 0.866,
+      "within_1": 0.731,
+      "within_2": 1.001
+    }
+  },
+  "switch": {
+    "OmniSQL_8_saving_pct": {
+      "loss": [
+        6.4,
+        11.5
+      ],
+      "priority": [
+        6.8,
+        11.9
+      ]
+    },
+    "better_than_both": {
+      "DPC-new": 2,
+      "DPC-original": 5,
+      "OmniSQL-5": 7,
+      "OmniSQL-8": 8
+    }
   },
   "verifier": {
     "additional_lists_per_pass": 83,

@@ -1,6 +1,6 @@
 # Sources and comparison units
 
-For a CPU replay, use the seven observation files included here. [Record formats](DATA.md) defines every field. For optional source checks or new acquisition, see [acquisition](acquisition/README.md). The [file pins](acquisition/pins.json) specify the bytes used to prepare prompts. All source choices below precede the new judgments.
+For a CPU replay, use the eight observation files included here. [Record formats](DATA.md) defines every field. For optional source checks or new acquisition, see [acquisition](acquisition/README.md). The [file pins](acquisition/pins.json) specify the bytes used to prepare prompts. All source choices below precede the new judgments.
 
 ## Candidate lists
 

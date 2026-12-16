@@ -1,65 +1,60 @@
 # Same Rows or Same SQL? Early Stopping for Text-to-SQL Selection
 
-[Download the review ZIP](https://github.com/HXiaoLab/text-to-sql-selection-artifact/raw/refs/heads/main/reviewer-artifact.zip) · [Source data](SOURCE_GUIDE.md) · [Record formats](DATA.md) · [Acquisition](acquisition/README.md) · [Figure notes](figures/README.md)
+[Download the review ZIP](https://github.com/HXiaoLab/text-to-sql-selection-artifact/raw/refs/heads/main/reviewer-artifact.zip) · [Comparison plan](COMPARISONS.md) · [Sources](SOURCE_GUIDE.md) · [Data dictionary](DATA.md) · [Acquisition](acquisition/README.md) · [Figures](figures/README.md)
 
-This is the reproduction package for the PVLDB Experiment, Analysis & Benchmark manuscript. It replays a fixed all-pairs selector on BIRD and checks the response sequence for each measured request. It measures the calls needed to certify the winning SQL in hindsight and checks when a within-group comparison is needed to determine the rows. The live replay matches two adaptive orders to a separate exhaustive run. It identifies requests crossing the original p99 and checks whether the judge decisions agree.
+The CPU replay answers three questions on BIRD. Which selection rules improve on voting among successful executions? How many calls does each rule need to preserve its SQL or rows? Which delayed comparisons account for the extra work on slow requests? The package includes observations, decision logic, reference outputs and the original measurement code. It contains no candidate SQL or model weights.
 
-## Reproduce the paper on a CPU
+## Run from a clean checkout
 
-Unpack the ZIP and enter its `package` directory, or use the repository root. The replay uses Python 3.12, NumPy and pandas. Once the dependencies are installed it works offline. No prompt files, SQL engine, model, GPU or credentials are needed.
+Use the repository root or the ZIP's package directory. Check the distributed files with `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux. Use Python 3.12 with assertions enabled.
 
 ```sh
 python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
-python -B run.py --output results
+python3 run.py
 ```
 
-Use a new or empty output directory. Keep Python assertions enabled. Allow a few minutes for a local replay. The script regenerates the measurements from the eight compressed files in [data](data), then checks the computed outputs against [expected](expected). The reference tables never supply inputs to selection. Each decision is reconstructed from the recorded judgments or scores. The offline replay recomputes the measured intervals from timestamps. It makes no new latency measurements.
+The default destination is `results/`. Use `python3 run.py --output results-2` to repeat without overwriting it. Allow a few minutes. NumPy and pandas are the only replay dependencies. The program works offline after setup. It needs no GPU, server, database, credentials, model or external dataset. It replays [eight observation files](data) before checking [53 reference outputs](expected). The last message reports elapsed time. The reference files never enter a decision. The elapsed time is for local verification only.
 
-| Manuscript | Recomputed under `results/` | What to check |
+## Find a result
+
+All paths below are relative to the generated results directory. Small summaries are also available in [expected](expected) for inspection without Python.
+
+| Manuscript | Files | What to inspect |
 |---|---|---|
-| Figure 1 | `paper/example.csv` | BIRD 837, 14B, one prompt order, all stops for the two fixed orders |
-| Table 1 | `paper/design.tex`, `tables/accuracy.csv` | List overlap, execution accuracy, scored denominators and the first candidate |
-| Table 2 and Figure 2 | `paper/calls.tex`, `paper/mixed.csv`, `diagnostics/contracts.csv` | Changes from a common Source R baseline and the matched five- and eight-draw totals |
-| Section 2.3 | `diagnostics/check-work.csv`, `engine/possible.py`, `engine/flow.py` | Recorded stop positions, workload with no cache hits and an independent maximum-flow check |
-| Section 4 | `tables/matrix-diagnostics.csv`, `diagnostics/schedules.csv` | Single-database omissions, all-success lists, calls involving the eventual winner and calls between rivals |
-| Section 4.3 | `diagnostics/minimum.csv`, `diagnostic-rows/question-1236.csv` | Minimum calls to certify the winning SQL in hindsight, remaining work and losses on the opening pair |
-| Table 3 and Figure 3 | `paper/live.tex`, `paper/tail.csv` | Mean selection latency including Losses under G, paired intervals, pooled p99 and rates |
-| Section 5 | `tables/live-contrasts.csv`, `ledgers/attempts.csv`, `diagnostics/windows.csv` | Same-process comparisons, client admission and the upper bound on exposed checking time |
-| Table 4 | `paper/groups.tex`, `diagnostics/groups.csv`, `diagnostics/prefixes.csv` | Distinct SQL, result groups, delayed within-group pairs and the same-question check |
-| Table 5 and Figure 4 | `paper/exceed.tex`, `paper/delayed.csv`, `diagnostics/tails.csv` | Threshold crossings for matched G orders and the time line for question 219 |
-| Section 6.4 | `diagnostics/durations.csv`, `diagnostics/sensitivity.csv`, `diagnostic-rows/blocks-with-entrants.csv` | Pair count and duration, sensitivity to the sample and upper bound on recorded queue time |
-| Figure 5 | `paper/bygroups.csv`, `diagnostics/entry-live.csv`, `diagnostics/entry-replay.csv` | Observed requests split by the number of result groups known before the first call |
-| Table 6 | `paper/grade.tex`, `tables/grade*.csv` | Verifier scores, checks at entry and after each score, per-pass counts and pooled timing |
-| Section 8.1 | `diagnostics/substitutions.csv`, `diagnostic-rows/substitutions.csv` | Changes in join, DISTINCT and GROUP BY counts among same-result choices, including BIRD 9 |
-| Sections 8.2–8.3 | `tables/live.csv`, `tables/repeat-drift.csv`, `diagnostics/split-credit.csv` | Independent Full calls and changes under split credit |
-| Text throughout | `paper/claims.json`, `diagnostics/accounting.json` | Denominators, verifier accuracy, timings and within-list comparisons |
+| Figure 1 and §2 | `paper/example.csv`, `diagnostics/check-work.csv` | The two orders on BIRD 837 and the work of the subset checks |
+| Table 1 | `paper/design.tex`, `tables/accuracy.csv` | Draws, distinct SQL, mixed lists and EX denominators |
+| Table 2 and §3 | `paper/rules.tex`, `diagnostics/rules.csv`, `diagnostics/orientation.csv` | Rule-specific costs, changes of winner and swaps when one candidate is correct |
+| §§3.5 and 7.2 | `diagnostics/exchanges.csv`, `diagnostics/split-credit.csv` | Paired corrections, regressions, group sizes and votes tied at the top |
+| Table 3 | `paper/calls.tex`, `diagnostics/orders.csv`, `diagnostics/random.csv` | Absolute costs under both requirements and all 64 random totals |
+| §4.1 | `diagnostics/phases.csv`, `diagnostics/champions.csv`, `diagnostics/batches.csv` | Thresholds, verification work, winner losses and batch barriers |
+| Figure 2 and §§4.2–4.4 | `paper/mixed.csv`, `diagnostics/contracts.csv`, `diagnostics/schedules.csv`, `diagnostics/minimum.csv` | Matched five- and eight-draw comparisons, calls between rivals and retrospective minima |
+| Tables 4–5 | `paper/groups.tex`, `paper/switch.tex`, `diagnostics/groups.csv`, `diagnostics/prefixes.csv`, `diagnostics/switch.csv` | Signed changes by group count and the retrospective switch |
+| Table 6 and Figure 3 | `paper/live.tex`, `paper/tail.csv`, `diagnostics/p99-paired.csv` | Separate intervals for mean and p99 contrasts and the original request rates |
+| §6.2 | `tables/live-contrasts.csv`, `ledgers/attempts.csv`, `diagnostics/windows.csv` | Same-process comparisons, retries and upper bounds on check time |
+| Table 7 and Figure 4 | `paper/exceed.tex`, `paper/delayed.csv`, `diagnostics/tails.csv` | Matched threshold crossings and DPC 219 |
+| §6.5 and Figure 5 | `diagnostics/durations.csv`, `diagnostics/sensitivity.csv`, `paper/bygroups.csv` | Requests with extra pairs, recorded time and group-specific means |
+| Table 8 | `paper/grade.tex`, `tables/grade.csv`, `tables/grade-sensitivity.csv` | Verifier entry and later stops, scores per pass and pooled timing |
+| §8 | `diagnostics/substitutions.csv`, `diagnostics/processes.csv` | SQL structure and repeatability within and across server processes |
+| Throughout | `paper/claims.json`, `diagnostics/accounting.json` | Values used in the prose and audit counts |
 
-The [mechanism notes](MECHANISMS.md) explain the post hoc tests and where to find the individual rows. The calculations use observations collected before the explanatory analysis. The replay compares the complete set of candidate indices under the subset test and an independent maximum-flow implementation on the cross-group masks.
-
-All 31 typeset rows can be compared directly with the manuscript source if available. Plotting is optional.
+## Optional checks
 
 ```sh
-python engine/paper.py results --verify /path/to/main.tex
-python -m pip install -r figures/requirements.txt
-python figures/plot.py results/paper --output plots
+python3 engine/test_controls.py
+python3 -m pip install -r figures/requirements.txt
+python3 figures/plot.py results/paper --output plots
 ```
 
-To check the payload before editing it, run `shasum -a 256 -c SHA256SUMS` or `sha256sum -c SHA256SUMS` from the package root.
+The fixtures independently enumerate completions for small tournaments. Larger fixtures check batch dispatches. Plotting produces five vector PDFs and five PNGs. If you have the corresponding manuscript source, `python3 engine/paper.py results --verify /path/to/main.tex` checks all eight tables, row by row. The manuscript source is optional. See [figure notes](figures/README.md) for fonts and fallbacks.
 
-## How to read the records
+## Interpretation
 
-**Full** compares every pair or scores every eligible verifier input. **R** requires exactly Full's SQL. **G** accepts the same SQL or the same complete eligible rows on the specified snapshot. Both guarantees condition on fixed judge decisions. The live records include separate calls to Full, so their SQL disagreement rates are reported separately.
+**Full** exhausts the selected rule. **R** preserves its exact SQL. **G** accepts that SQL or the same ordered, typed rows on the measured snapshot. Hold decisions fixed when checking equivalence. Live comparisons with an independently executed Full also include changes of judgment.
 
-**Source** and **Cross** use fixed evaluation orders. **Losses** favors the candidates with the fewest observed losses. **Cross+Losses** first favors pairs from different result groups and then uses Losses. The prompt order for a given pair is fixed independently of these choices.
+**Omit** skips pairs within result groups and gives no points for them. **Split** assigns equal points. **Cross** changes only the order of the original pairs and leaves the scoring rule intact. Representative tournaments and weighted scoring are adaptations evaluated with common observations. They do not measure the published systems' trained models.
 
-The main replay compares 368 newly judged DPC lists and 1,534 OmniSQL lists. Pairwise timing uses the original 132 DPC lists. The 500 DPC question identifiers also occur in OmniSQL. The two collections and nested prefixes overlap. The pointwise GradeSQL control uses the same OmniSQL lists with its own eligibility rule.
+The main comparisons use the 368 remaining DPC questions and 1,534 OmniSQL questions separately. All 500 DPC identifiers recur in OmniSQL. The original 132 DPC lists informed the hypotheses and supply the pairwise service measurements. Group-dependent switching uses observed strata. Its cost is measured only in replay. The pointwise verifier uses its own eligibility rule.
 
-## Scope and history
-
-The [frozen plan](acquisition/runner/PROTOCOL.md) records what was known before acquisition. The original 132 lists informed the ordering hypotheses. The small-list minima follow that plan. Larger single-prompt minima use a count based on the winner’s losses. The breakdown of extra calls and the comparison of SQL syntax are retrospective. Completed timing blocks, retry counts and historical 14B records are preserved separately. See [the measurement notes](MEASUREMENTS.md).
-
-The [preceding eight-page version](https://github.com/HXiaoLab/text-to-sql-selection-artifact/tree/de34c9a7d75492ba8a8b3570f67b229593067be0) contains the same decisions and arrival records. This version also exposes archived queue and prefill counter deltas and three counts from each successfully parsed SQL statement. The [previous release](https://github.com/HXiaoLab/text-to-sql-selection-artifact/tree/0916ef494816b9df3a88cf4065000eb04326e9d0) remains available for the earlier manuscript. This revision focuses on pairwise scheduling and the GradeSQL control.
-
-See [licensing and attribution](LICENSE.md).
+The [acquisition plan](acquisition/runner/PROTOCOL.md), [measurement notes](MEASUREMENTS.md), [mechanism checks](MECHANISMS.md) and [later comparison plan](COMPARISONS.md) distinguish measurement from retrospective analysis. The [preceding release](https://github.com/HXiaoLab/text-to-sql-selection-artifact/tree/5a73b5ebe9073dc0468ef1949f2834d90033faf9) uses the same eight observation files. See [licensing and attribution](LICENSE.md).

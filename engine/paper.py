@@ -128,21 +128,76 @@ def build(root):
             )
         )
     tables["design"] = design
+    details = root / "diagnostics"
+    controls = lookup(read(details / "rules.csv"), "panel model k rule subset")
+
+    def expectation(num):
+        return (
+            f"{float(num):,.1f}"
+            if abs(round(float(num)) - float(num)) > 1e-6
+            else f"{float(num):,.0f}"
+        )
+
+    comparisons = []
+    for key, title in (
+        ("first", "First"),
+        ("first_valid", "First valid"),
+        ("vote", "Vote"),
+        ("valid_vote", "Valid vote"),
+        ("across", "Omit"),
+        ("split", "Split"),
+        ("first_proxy", "First representative"),
+        ("random_proxy", "Random representative"),
+        ("weighted", "Weighted representative"),
+        ("full", "Copeland"),
+    ):
+        row = [title]
+        for panel in ("dpc", "ops"):
+            x = controls[panel, "q14", "2", key, "all"]
+            row.append(f"{float(x['ex_pct']):.2f}")
+            row.extend(expectation(x[name]) for name in ("paid", "R", "G", "group_change"))
+        comparisons.append(tex(row))
+    tables["rules"] = comparisons
+
+    effort = lookup(read(details / "orders.csv"), "panel model k")
     comp = []
+    for title, left, right in (
+        ("Full", "Full", "Full"),
+        ("Random", "random_R", "random_G"),
+        ("Source", "source_R", "source_G"),
+        ("Cross", "cross_R", "cross_G"),
+        ("Beretta", "beretta", None),
+        ("Beretta + common test", "beretta_R", "beretta_G"),
+        ("Losses", "loss_R", "loss_G"),
+        ("Cross+Losses", "cross_loss_R", "cross_loss_G"),
+    ):
+        row = [title]
+        for panel in ("dpc", "ops"):
+            for k in ("1", "2"):
+                x = effort[panel, "q14", k]
+                row.extend(f"{float(x[f]):,.0f}" if f else "---" for f in (left, right))
+        comp.append(tex(row))
+    tables["calls"] = comp
+    switched = read(details / "switch.csv")
+    choices = []
+    for suite, text in (
+        ("DPC-original", "DPC, original"),
+        ("DPC-new", "DPC, new"),
+        ("OmniSQL-5", "OmniSQL, prefix"),
+        ("OmniSQL-8", "OmniSQL, all"),
+    ):
+        selected = [r for r in switched if r["suite"] == suite and r["subset"] == "all"]
+        assert len(selected) == 8
+        (x,) = [r for r in selected if r["model"] == "q14" and r["k"] == "2"]
+        wins_both = sum(
+            int(r["switch"]) < min(int(r["priority"]), int(r["loss"])) for r in selected
+        )
+        choices.append(
+            tex([text, *[count(x[f]) for f in ("loss", "priority", "switch")], f"{wins_both}/8"])
+        )
+    tables["switch"] = choices
     mixed = []
     for m, name, k, mode in JUDGES:
-        row = [name, k]
-        for key in [("dpc", "new", "5"), ("ops", "all", "8")]:
-            x = matrix[key + ("all", m, mode)]
-            row.extend(
-                [
-                    delta(x["fixed_R_delta"]),
-                    delta(x["fixed_G_delta"]),
-                    latency(x["loss_vs_source_R_saving_pct"]),
-                    latency(x["cross_loss_vs_cross_G_saving_pct"]),
-                ]
-            )
-        comp.append(tex(row))
         x = matrix[("ops", "all", "8", "mixed", m, mode)]
         a, b, c, d = [int(x[key]) for key in ("source_R", "loss_R", "loss_G", "source_G")]
         mixed.append(
@@ -159,22 +214,22 @@ def build(root):
                 after_reorder_pct=100 * (c - b) / b,
             )
         )
-    tables["calls"] = comp
     writecsv(paper / "mixed.csv", mixed)
     entry = lookup(read(root / "diagnostics/entry-live.csv"), "model mode load group_count")
     by_groups = []
     service = []
     tail = []
+    paired = lookup(read(details / "p99-paired.csv"), "model k load")
     live = lookup(rows("live"), "model mode load arm")
     diff = lookup(rows("live-contrasts"), "model mode load A B")
     for model, mode, load in SERVICE:
         key = (str(model), mode, load)
         k = 1 if mode == "single" else 2
 
-        def obs(arm, metric="mean_ms"):
+        def obs(arm, metric="mean_ms", key=key):
             return float(live[key + (arm,)][metric])
 
-        def interval(a, b):
+        def interval(a, b, key=key, obs=obs):
             d = diff[key + (a, b)]
             vals = tuple(float(d[v]) for v in ("mean_diff_ms", "round_ci_low", "round_ci_high"))
             assert abs(vals[0] - (obs(a) - obs(b))) < 1e-5
@@ -204,6 +259,13 @@ def build(root):
             z.update(
                 {name + "_loss_ms": a, name + "_cross_loss_ms": b, name + "_pct": 100 * (b - a) / a}
             )
+        interval_row = paired[str(model), str(k), load]
+        assert (
+            abs(float(interval_row["difference_ms"]) - z["p99_cross_loss_ms"] + z["p99_loss_ms"])
+            < 1e-5
+        )
+        for field in ("difference_ms", "question_low", "question_high", "round_low", "round_high"):
+            z[field] = interval_row[field]
         tail.append(z)
         g = dict(judge=str(model) + "B", k=k, rate=rate)
         for tag in ("two", "three_plus"):

@@ -15,11 +15,11 @@ From a directory containing `plot.py` and the five CSVs, use `python plot.py . -
 |---|---|---|
 | 1 | `example.csv` | BIRD 837, the three distinct OmniSQL candidates, 14B, one prompt order. Each mark is the first safe stop along that row. Both marks at one call mean both contracts can stop there. |
 | 2 | `mixed.csv` | Each row compares totals on the same 751 mixed OmniSQL lists. The circle changes Source to Losses under R. The diamond changes R to G while keeping Source. The CSV also contains the change to G after switching to Losses. |
-| 3 | `tail.csv` | Each row compares Losses to Cross+Losses for G. The circle is the change in the mean. The diamond is the change in the pooled 99th percentile. Each policy has 132 requests in each of nine paired rounds. |
+| 3 | `tail.csv` | Each row compares Losses to Cross+Losses for G. The columns give changes in mean and p99 latency in milliseconds. The diamond marks the p99 difference. The line spans its paired question bootstrap interval. Each policy has 132 requests in each of nine paired rounds. |
 | 4 | `delayed.csv` | Recorded intervals for two prompts per pair on DPC 219 in round nine of the highest-rate 14B two-prompt setting. The dark BC segment spans the only within-group pair. The numbers above the bars are delivery times. |
 | 5 | `bygroups.csv` | Change in mean latency from Losses to Cross+Losses under G on the 22 two-group and 45 other mixed lists. Each list occurs in all nine rounds. |
 
-The eight rows in Figures 2, 3 and 5 are settings. Within each row, percentage change is 100 times (new minus previous) divided by previous. The two changes in Figure 2 both use the Source R call total as their denominator. The 14B example discussed in each section carries direct numeric labels. The CSVs contain the other values. Segments connect the two marks for a setting and have no uncertainty interpretation. Table 3 reports intervals for its stated comparisons of means. There are no significance tests in these plots.
+The eight rows in Figures 2, 3 and 5 are settings. Figures 2 and 5 show percentage changes relative to the original order. Each gray segment joins two different quantities. In Figure 2 both use Source R as their denominator. Figure 3 gives differences in ms. Resampling questions within databases retains all nine occurrences of each question and both policies. The 95% interval is the middle 95% of 10,000 paired differences in pooled p99. The CSV also gives intervals from resampling rounds. Table 6 reports separate intervals for the two stated comparisons of means.
 
 ## Design and checks
 

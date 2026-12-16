@@ -141,7 +141,6 @@ def paired(path, mode, out):
     if not mixed:
         label(rate_x,header,"Rate","right",bold=True)
     legend={"mixed":[(67,"Change order"),(160,"Change output")],
-            "tail":[(98,"Mean"),(192,"p99")],
             "bygroups":[(90,"2 groups"),(177,"3+ groups")]}
     for idx,(x,title) in enumerate(legend[mode]):
         point(x,header,idx)
@@ -167,7 +166,7 @@ def paired(path, mode, out):
                 continue
             txt=f"{v:+.1f}".replace("-","−")
             label(pos(v)+dx,y,txt,align,(BLUE,RED)[idx],size=8.2)
-    metric={"mixed":"judge calls","tail":"latency","bygroups":"mean latency"}[mode]
+    metric={"mixed":"judge calls","bygroups":"mean latency"}[mode]
     label((left+right)/2,5.5,"Change in "+metric+" (%)",size=8.4)
     fig.canvas.draw()
     renderer=fig.canvas.get_renderer()
@@ -178,6 +177,59 @@ def paired(path, mode, out):
         for j, b in enumerate(boxes[:i]):
             assert not a.overlaps(b), (ax.texts[i].get_text(),ax.texts[j].get_text(),a.bounds,b.bounds)
     save_cns_figure(fig,out/mode)
+    close(fig)
+
+
+def tail_intervals(path, out):
+    rows = inputs(path, "tail")
+    fig = figure(figsize=(3.5039370078740157, 2.03))
+    ax = fig.add_axes((0, 0, 1, 1))
+    ax.set(xlim=(0, POINTS), ylim=(0, 146))
+    ax.set_axis_off()
+
+    def label(x, y, title, align="right", color=BLACK, bold=False, size=8.3):
+        ax.text(x, y, title, ha=align, va="center", color=color, fontsize=size,
+                weight="bold" if bold else "normal")
+
+    def pos(ms):
+        return 131 + (ms + 180) / 530 * 116
+
+    label(1, 140, "Judge", "left", bold=True)
+    label(34, 140, "k", "center", bold=True)
+    label(64, 140, "Rate", bold=True)
+    label(94, 140, "Mean", color=BLUE, bold=True)
+    label(123, 140, "p99", color=RED, bold=True)
+    label(189, 140, "p99 and 95% interval", "center", bold=True)
+    ax.plot([1, POINTS-1], [133, 133], lw=0.6, color=GREY)
+    for tick in (-150, 0, 150, 300):
+        x = pos(tick)
+        ax.plot([x, x], [26, 132], color=GREY, alpha=0.8 if tick == 0 else 0.3,
+                linewidth=0.7 if tick == 0 else 0.5, linestyle="-" if tick == 0 else (0, (2, 2)))
+        label(x, 17.5, str(tick).replace("-", "−"), "center", size=7.8)
+    for i, r in enumerate(rows):
+        y = 125.5 - i * 13.25
+        focus = r["judge"] == "14B" and r["k"] == "2" and float(r["rate"]) > 3
+        lo, d, hi = [float(r[f]) for f in ("question_low", "difference_ms", "question_high")]
+        mean = float(r["mean_cross_loss_ms"]) - float(r["mean_loss_ms"])
+        assert -180 < lo < d < hi < 350 and mean < 0
+        assert abs(float(r["p99_cross_loss_ms"]) - float(r["p99_loss_ms"]) - d) < 1e-5
+        label(1, y, r["judge"], "left", bold=focus)
+        label(34, y, r["k"], "center", bold=focus)
+        label(64, y, f"{float(r['rate']):.2f}", bold=focus)
+        label(94, y, f"{mean:+.1f}".replace("-", "−"), color=BLUE, size=8.0)
+        label(123, y, f"{d:+.1f}", color=RED, size=8.0)
+        ax.plot([pos(lo), pos(hi)], [y, y], color=RED, lw=0.95, marker="|", markersize=4.1)
+        ax.scatter([pos(d)], [y], marker="D", s=4.0**2, linewidths=1.05, edgecolors=RED,
+                   facecolors="white", zorder=4)
+    label(POINTS / 2, 5.5, "Change in latency (ms)", "center", size=8.4)
+    fig.canvas.draw()
+    boxes = [t.get_window_extent(fig.canvas.get_renderer()) for t in ax.texts]
+    assert abs(fig.get_figwidth() * MM_PER_INCH - fig_width_mm) < 1e-8
+    assert all(fig.bbox.contains(*pt) for box in boxes for pt in box.get_points())
+    for i, a in enumerate(boxes):
+        for j, b in enumerate(boxes[:i]):
+            assert not a.overlaps(b), (ax.texts[i].get_text(), ax.texts[j].get_text())
+    save_cns_figure(fig, out / "tail")
     close(fig)
 
 
@@ -296,5 +348,6 @@ if __name__=="__main__":
     args.output.mkdir(parents=True,exist_ok=True)
     example(args.paper/"example.csv",args.output)
     delayed(args.paper/"delayed.csv",args.output)
-    for mode in ("mixed","tail","bygroups"):
+    tail_intervals(args.paper/"tail.csv",args.output)
+    for mode in ("mixed","bygroups"):
         paired(args.paper/(mode+".csv"),mode,args.output)
