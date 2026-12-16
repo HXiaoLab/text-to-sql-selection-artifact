@@ -45,7 +45,11 @@ def _matrix(q, wins, draws):
     pairs = {}
     for p, result in zip(q.pairs, wins, strict=True):
         edge = p["i"], p["j"]
-        if edge in pairs or len(result) != 2 or any(type(v) is not int or v not in edge for v in result):
+        if (
+            edge in pairs
+            or len(result) != 2
+            or any(type(v) is not int or v not in edge for v in result)
+        ):
             raise ValueError("invalid pair, winner or prompt count")
         pairs[edge] = tuple(result)
     if set(pairs) != set(_edges(m)):
@@ -101,7 +105,7 @@ def _winner(n, votes):
     return max(range(n), key=counts.__getitem__)
 
 
-def _schedule(labels, votes, width, name):
+def _schedule(labels, votes, width, name, trace=None):
     """Only expose outcomes after scheduling. No argument supplies a target winner."""
     n = len(labels)
     scores = [0] * n
@@ -151,12 +155,37 @@ def _schedule(labels, votes, width, name):
         if len(options) == 1:
             return (cost, options[0]), g
         edge = min(pending, key=priority)
+        if trace is not None:
+            trace.append(edge)
         observe(edge, votes[indexes[edge]])
         cost += width
 
 
 def _costs(row, name, labels, width, votes, winner):
-    (r, ri), (g, gi) = _schedule(labels, votes, width, name)
+    trace = []
+    (r, ri), (g, gi) = _schedule(labels, votes, width, name, trace)
+    if name in ORDERS:
+        # Label edges only after scheduling. Full's identity never enters priority().
+        assert len(trace) * width == r and len(set(trace)) == len(trace)
+        row[name + "_winner_calls"] = width * sum(winner in edge for edge in trace)
+        if name == "loss" and width == 1:
+            # Count rival losses directly at the R stop. This is independent of
+            # the gap calculated from the total calls in mechanisms.py.
+            answers = dict(zip(_edges(len(labels)), votes, strict=True))
+            observed = Counter(i + j - answers[i, j][0] for i, j in trace)
+            n = len(labels) - 1
+            assert row["loss_winner_calls"] == n
+            d = observed[winner]
+            if d:
+                excess = [observed[i] - d - int(i < winner) for i in range(n + 1) if i != winner]
+                assert min(excess) >= 0 and r == (n * d + winner) + d + sum(excess)
+            else:
+                assert r - n == sum(winner not in edge for edge in trace)
+        if name in ("loss", "cross_loss"):
+            assert g % width == 0
+            row[name + "_G_within"] = width * sum(
+                labels[i] == labels[j] for i, j in trace[: g // width]
+            )
     if not 0 <= g <= r <= row["direct_Full" if name == "direct" else "Full"]:
         raise ValueError("invalid stopping costs")
     if ri != winner or labels[gi] != labels[winner]:
@@ -169,7 +198,15 @@ def _costs(row, name, labels, width, votes, winner):
 
 def _base(q, labels, draws, width):
     n, groups = len(labels), len(set(labels))
-    kind = "single" if n == 1 else "unanimous" if groups == 1 else "distinct" if groups == n else "mixed"
+    kind = (
+        "single"
+        if n == 1
+        else "unanimous"
+        if groups == 1
+        else "distinct"
+        if groups == n
+        else "mixed"
+    )
     return dict(
         qid=q.qid,
         db=q.db,
@@ -211,7 +248,13 @@ def analyze(q, wins, draws):
         row.update(
             {
                 k: None
-                for k in (*DIRECT, "direct_winner", "direct_group", "direct_R_winner", "direct_G_winner")
+                for k in (
+                    *DIRECT,
+                    "direct_winner",
+                    "direct_group",
+                    "direct_R_winner",
+                    "direct_G_winner",
+                )
             }
         )
         if width == 2:
@@ -290,7 +333,9 @@ def summarize(rows):
             result[name + "_omit_min"] = min(values, default=None)
             result[name + "_omit_max"] = max(values, default=None)
         result["reversal"] = int(result["fixed_R_delta"] > 0 > result["fixed_G_delta"])
-        result["adaptive_reversal"] = int(result["adaptive_R_delta"] > 0 > result["adaptive_G_delta"])
+        result["adaptive_reversal"] = int(
+            result["adaptive_R_delta"] > 0 > result["adaptive_G_delta"]
+        )
         output.append(result)
     return output
 
@@ -308,7 +353,9 @@ def score(rows, ex):
             key = (row["model"], p, cohort, int(row["draws"]), row["prompts"])
             ref = labels[w]
             check(all((x is None) == (ref is None) for x in labels), "partial EX")
-            outcomes = dict(Full=ref, first=labels[0], oracle=max(labels) if ref is not None else None)
+            outcomes = dict(
+                Full=ref, first=labels[0], oracle=max(labels) if ref is not None else None
+            )
             for col, val in row.items():
                 if not col.endswith("_winner") or val is None or val == "":
                     continue

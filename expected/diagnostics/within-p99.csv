@@ -1,0 +1,17 @@
+model,mode,load,needs_within,loss_ms,priority_ms,increase
+7,dual,high,False,885.2960088,871.4871855,False
+7,dual,high,True,963.6142919,1022.638446,True
+14,dual,high,False,1228.124295,1167.206714,False
+14,dual,high,True,1345.269952,1720.682003,True
+14,dual,low,False,952.9610482,948.817062,False
+14,dual,low,True,1013.042586,1087.792375,True
+14,dual,mid,False,1071.545314,1014.089992,False
+14,dual,mid,True,1106.213695,1274.74057,True
+14,single,high,False,642.0298299,635.6717782,False
+14,single,high,True,755.3236671,883.6516905,True
+14,single,low,False,520.9701388,520.9570204,False
+14,single,low,True,478.2824057,524.052464,True
+14,single,mid,False,550.3471195,557.6231069,True
+14,single,mid,True,538.8713931,620.1193462,True
+32,dual,high,False,2410.071125,2357.094638,False
+32,dual,high,True,3451.328792,3852.999573,True

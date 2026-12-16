@@ -18,6 +18,6 @@ He Xiao licenses the original prose, figures, and independently measured counts 
 
 ## Upstream material
 
-Third-party datasets, generator outputs, model weights and software retain their own licenses. This package distributes hashes, group assignments, recorded judgments, scores, response traces and code. Obtain original benchmark and model inputs from their providers. See the [source guide](SOURCE_GUIDE.md) for versions and terms.
+Third-party datasets, generator outputs, model weights and software retain their own licenses. This package distributes hashes, group assignments, syntax counts, recorded judgments, scores, response traces, timing counters and code. Obtain original benchmark and model inputs from their providers. See the [source guide](SOURCE_GUIDE.md) for versions and terms.
 
 The typography, palette and export baselines in [the figure script](figures/plot.py) are from [Academic Figure Skill](https://github.com/TingxiYu/academic-figure-skill/tree/1df9940dd01ac939f072b12fe28d6353b79b90f9), copyright 2025 Academic Figure Skill Contributors, under [Apache License 2.0](figures/LICENSE-Apache-2.0.txt). This adaptation adds input checks, a worked example, paired charts, direct labels and the PVLDB column layout.

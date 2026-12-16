@@ -1,4 +1,4 @@
-"""Regenerate the four tables and both figure data files from offline ledgers."""
+"""Regenerate the manuscript tables and figure inputs from offline ledgers."""
 
 import argparse
 import csv
@@ -10,7 +10,7 @@ MODELS = [("q7", "7B"), ("q14", "14B"), ("q32", "32B"), ("phi", "Phi-4")]
 JUDGES = [(m, n, k, p) for m, n in MODELS for k, p in enumerate(("single", "dual"), 1)]
 SERVICE = (
     [(7, "dual", "high")]
-    + [(14, p, l) for p in ("single", "dual") for l in ("low", "mid", "high")]
+    + [(14, p, load) for p in ("single", "dual") for load in ("low", "mid", "high")]
     + [(32, "dual", "high")]
 )
 
@@ -144,7 +144,7 @@ def build(root):
             )
         comp.append(tex(row))
         x = matrix[("ops", "all", "8", "mixed", m, mode)]
-        a, b, c = [int(x[key]) for key in ("source_R", "loss_R", "loss_G")]
+        a, b, c, d = [int(x[key]) for key in ("source_R", "loss_R", "loss_G", "source_G")]
         mixed.append(
             dict(
                 judge=name,
@@ -153,12 +153,16 @@ def build(root):
                 source_R=a,
                 loss_R=b,
                 loss_G=c,
+                source_G=d,
                 order_pct=100 * (b - a) / a,
-                contract_pct=100 * (c - b) / b,
+                contract_pct=100 * (d - a) / a,
+                after_reorder_pct=100 * (c - b) / b,
             )
         )
     tables["calls"] = comp
     writecsv(paper / "mixed.csv", mixed)
+    entry = lookup(read(root / "diagnostics/entry-live.csv"), "model mode load group_count")
+    by_groups = []
     service = []
     tail = []
     live = lookup(rows("live"), "model mode load arm")
@@ -188,6 +192,7 @@ def build(root):
                     latency(obs("loss-R")),
                     interval("source-R", "loss-R"),
                     latency(obs("cross-G")),
+                    latency(obs("loss-G")),
                     latency(obs("cross_loss-G")),
                     interval("cross-G", "cross_loss-G"),
                 ]
@@ -200,8 +205,68 @@ def build(root):
                 {name + "_loss_ms": a, name + "_cross_loss_ms": b, name + "_pct": 100 * (b - a) / a}
             )
         tail.append(z)
+        g = dict(judge=str(model) + "B", k=k, rate=rate)
+        for tag in ("two", "three_plus"):
+            v = entry[key + (tag,)]
+            for field in ("questions", "requests", "loss_ms", "priority_ms", "change_pct"):
+                g[tag + "_" + field] = v[field]
+        by_groups.append(g)
+    writecsv(paper / "bygroups.csv", by_groups)
     tables["live"] = service
     writecsv(paper / "tail.csv", tail)
+    # Groups are defined before scheduling. The two cross-only tests use hidden outcomes.
+    groups = lookup(read(root / "diagnostics/groups.csv"), "model k size group_count")
+    grouped = []
+    for size, m in (("shorter", "$<8$"), ("eight", "$8$")):
+        for kind, g in (("two", "$2$"), ("three_plus", r"$\ge 3$")):
+            v = groups[("q14", "2", size, kind)]
+            grouped.append(
+                tex(
+                    [
+                        m,
+                        g,
+                        count(v["lists"]),
+                        latency(v["mean_cross"]),
+                        latency(v["mean_loss"]),
+                        count(v["need"]),
+                        delta(v["signed"]),
+                    ]
+                )
+            )
+    tables["groups"] = grouped
+    counts = lookup(read(root / "diagnostics/exceedances.csv"), "kind")
+    tails = []
+    for kind, label in (
+        ("needed", "Within required"),
+        ("sufficient", "Cross sufficient"),
+        ("other", "Other lists"),
+    ):
+        v = counts[(kind,)]
+        tails.append(
+            tex(
+                [label, count(v["pairs"]), delta(v["sent"]), count(v["loss"]), count(v["priority"])]
+            )
+        )
+    tables["exceed"] = tails
+    trace = read(root / "diagnostic-rows/question-219.csv")
+    plotted = []
+    for arm in ("loss", "priority"):
+        calls = [r for r in trace if r["arm"] == arm]
+        for i in range(0, len(calls), 2):
+            a, b = calls[i : i + 2]
+            assert a["left"] == b["left"] and a["right"] == b["right"] and a["pair"] == b["pair"]
+            plotted.append(
+                dict(
+                    order="Losses" if arm == "loss" else "Cross+Losses",
+                    position=a["pair"],
+                    pair=a["left"] + a["right"],
+                    within=int(a["within"] == "True"),
+                    start_ms=a["sent_ms"],
+                    end_ms=max(float(x["received_ms"]) for x in (a, b)),
+                    delivery_ms=a["delivery_ms"],
+                )
+            )
+    writecsv(paper / "delayed.csv", plotted)
     grade = lookup(rows("grade"), "run arm")
     verifier = []
     for arm in ["Full", "R", "Entry", "G"]:
@@ -232,7 +297,7 @@ def compare(tables, path):
         found = src.split(a, 1)[1].split(b, 1)[0].strip().splitlines()
         if lines != found:
             raise ValueError("Manuscript differs from computed rows of " + name)
-    print("All four tables match the manuscript (24 rows).")
+    print(f"All {len(tables)} tables match the manuscript ({sum(map(len, tables.values()))} rows).")
 
 
 if __name__ == "__main__":

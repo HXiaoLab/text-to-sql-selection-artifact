@@ -37,7 +37,9 @@ def facts(root):
         ex = accuracy.query("panel==@name")
         ex = ex[ex.cohort == "new"] if name == "dpc" else ex[ex.draws == 8]
         alt = ex[ex.rule.str.match(r"^(source|cross|loss|cross_loss)_[RG]$")]
-        assert len(alt) == 64 and (alt.rescues_vs_Full == 0).all() and (alt.harms_vs_Full == 0).all()
+        assert (
+            len(alt) == 64 and (alt.rescues_vs_Full == 0).all() and (alt.harms_vs_Full == 0).all()
+        )
         first = ex.query('rule=="first" and model=="q14" and prompts=="dual"').iloc[0]
         gap = ex[ex.rule == "Full"].EX_pct - first.EX_pct
         assert (gap > 0).all() if name == "dpc" else (gap < 0).all()
@@ -55,7 +57,9 @@ def facts(root):
             unanimous_share_pct=span(100 * z.from_unanimous / z.loss_R_minus_G),
         )
     out["directed_judgments"] = int(
-        all_rows.query('cohort=="all" and prompts=="dual" and (panel=="dpc" or draws==8)').Full.sum()
+        all_rows.query(
+            'cohort=="all" and prompts=="dual" and (panel=="dpc" or draws==8)'
+        ).Full.sum()
     )
     assert (m.query('panel=="dpc" or prompts=="dual"').adaptive_G_delta < 0).all()
     assert (m.query('panel=="ops" and prompts=="single"').adaptive_G_delta > 0).all()
@@ -65,10 +69,16 @@ def facts(root):
     assert (d[d.subset == "under8"].adaptive_G_omit_max < 0).all()
     out["q14_dual_G_cross_priority_call_delta"] = {
         row.subset: int(row.adaptive_G)
-        for row in diagnostics.query('panel=="ops" and model=="q14" and prompts=="dual"').itertuples()
+        for row in diagnostics.query(
+            'panel=="ops" and model=="q14" and prompts=="dual"'
+        ).itertuples()
     }
     fig = pd.read_csv(root / "paper/mixed.csv")
-    out["mixed_calls_pct"] = {"order": span(-fig.order_pct), "contract": span(-fig.contract_pct)}
+    out["mixed_calls_pct"] = {
+        "order": span(-fig.order_pct),
+        "contract": span(-fig.contract_pct),
+        "contract_after_reorder": span(-fig.after_reorder_pct),
+    }
     live = load("live")
     assert live.calls.sum() == 839094 and live.outstanding.sum() == 18341
     adaptive = live[live.arm == "loss-R"]
@@ -148,7 +158,7 @@ def compare_to_reference(root):
     """Exact for printed numbers and categorical data. Allow only subprinting float drift."""
     expected = ROOT / "expected"
     refs = sorted(p for p in expected.rglob("*") if p.is_file())
-    assert len(refs) == 19, "Incomplete expected output inventory."
+    assert len(refs) == 40, "Incomplete expected output inventory."
     for f in refs:
         actual = root / f.relative_to(expected)
         if f.suffix == ".csv":
@@ -160,5 +170,5 @@ def compare_to_reference(root):
         else:
             assert f.read_text(encoding="utf8") == actual.read_text(encoding="utf8"), f
     print(
-        "Verified 11 tables of measurements, four manuscript tables, three figure inputs and the claim summary."
+        "Verified measurements, mechanism diagnostics, six manuscript tables and five figure inputs."
     )

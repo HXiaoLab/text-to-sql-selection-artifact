@@ -23,6 +23,15 @@ python acquisition/prepare.py --work "$WORK" --fetch
 (cd "$WORK/a100-supplement" && bash run.sh check)
 ```
 
+To verify the public syntax counts independently, use only the two prediction files named `candidates.json` and `preds.json` in the table below. This optional step has no database or GPU dependency. It checks the input hashes and compares the counts byte for byte with `data/operators.jsonl.gz`.
+
+```sh
+python -m pip install sqlglot==30.37.0
+python -B acquisition/sql_counts.py --source "$WORK/source"
+```
+
+After private input reconstruction the equivalent check is `python -B acquisition/sql_counts.py --expanded "$WORK/a100-supplement/expanded.json.gz"`.
+
 The optional `--fetch` flag requests missing files from the original providers. Availability of those endpoints and range downloads varies. To use local files, omit the flag and prepare `$WORK/source/` as follows. [The pins](pins.json) specify each digest.
 
 | File | Provider input |

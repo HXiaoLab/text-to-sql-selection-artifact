@@ -1,6 +1,6 @@
 # Sources and comparison units
 
-For a CPU replay, use the six observation files included here. [Record formats](DATA.md) defines every field. For optional source checks or new acquisition, see [acquisition](acquisition/README.md). The [file pins](acquisition/pins.json) specify the bytes used to prepare prompts. All source choices below precede the new judgments.
+For a CPU replay, use the seven observation files included here. [Record formats](DATA.md) defines every field. For optional source checks or new acquisition, see [acquisition](acquisition/README.md). The [file pins](acquisition/pins.json) specify the bytes used to prepare prompts. All source choices below precede the new judgments.
 
 ## Candidate lists
 
@@ -27,6 +27,10 @@ Result groups use Dev observations. Each unsuccessful or skipped candidate gets 
 ## Accuracy is a separate join
 
 The reference test compares sets of rows. DPC uses Mini-Dev labels and OmniSQL uses Dev labels. Question 701 has an unscorable reference on each panel and stays in the workload. The [label audit](acquisition/verify_labels.py) matches all original draw hashes and all 10,709 distinct candidate positions against four pinned files in the [preceding release](https://github.com/HXiaoLab/text-to-sql-selection-artifact/tree/0916ef494816b9df3a88cf4065000eb04326e9d0). It also reconstructs the 1,666 Dev groupings found in that release and checks the auxiliary Mini-Dev groups. The 368 new DPC Dev groupings appear in this release as observed inputs. The [read-only DPC audit](acquisition/dpc_groups.py) supports an independent check on the original images.
+
+## SQL structure
+
+The syntax counts come from SQLGlot 30.37.0 in SQLite mode. [The optional source audit](acquisition/sql_counts.py) verifies every SQL digest against the recorded lists before extracting counts. The paper describes differences in three types of syntax nodes. Equal counts may hide other changes. The individual texts stay in the original provider files.
 
 ## Model sources and use
 

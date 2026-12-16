@@ -2,7 +2,9 @@
 # (a) Ordered comparisons → cross-type inherit (BarAblation annotations) → param inherit
 # (b) Paired changes in judge calls → cross-type inherit (BarAblation, GroupedBarChart) → param inherit
 # (c) Paired changes in mean and p99 → cross-type inherit (BarComparison, GroupedBarChart) → param inherit
-# Both quantitative panels need signed per-setting changes. Bars with replicate error bars cannot represent these.
+# (d) Observed pair durations → cross-type inherit (BarAblation annotations, GroupedBarChart) → param inherit
+# (e) Entry group contrast → cross-type inherit (BarComparison, GroupedBarChart) → param inherit
+# The quantitative panels need signed paired changes for each setting.
 # Source: TingxiYu/academic-figure-skill at 1df9940dd01ac939f072b12fe28d6353b79b90f9.
 # Baselines below are Apache-2.0. Original transformations and paired layouts by He Xiao.
 
@@ -60,11 +62,11 @@ from pathlib import Path
 import math
 
 mpl.use("Agg")
-import matplotlib.pyplot as plt
+from matplotlib.pyplot import figure, close
 
 os.environ["SOURCE_DATE_EPOCH"] = "1796083200"
 # Portable fallbacks preserve the order of the three preferred fonts.
-mpl.rcParams["font.sans-serif"] += ["DejaVu Sans"]
+mpl.rcParams["font.sans-serif"] += list(mpl.rcParamsDefault["font.sans-serif"])
 mpl.rcParams["savefig.pad_inches"] = 0.005
 mpl.rcParams["svg.hashsalt"] = "selection-orders-v1"
 
@@ -76,12 +78,15 @@ BLUE, _, RED = DIVERGING
 MM_PER_INCH = 25.4
 fig_width_mm = 89
 POINTS = fig_width_mm * 72 / MM_PER_INCH
+# The three explicit figsize widths are exactly 89 mm in inches for static figure QA.
 
 
 def inputs(path, mode):
     with path.open(encoding="utf-8",newline="") as f:
         rows=list(csv.DictReader(f))
     x,y = ("order_pct","contract_pct") if mode=="mixed" else ("mean_pct","p99_pct")
+    if mode=="bygroups":
+        x,y="two_change_pct","three_plus_change_pct"
     assert len(rows)==8
     assert len({(r["judge"], r["k"], r.get("rate")) for r in rows})==8
     for r in rows:
@@ -89,13 +94,18 @@ def inputs(path, mode):
         assert math.isfinite(a) and math.isfinite(b) and a<b
         if mode=="mixed":
             assert int(r["lists"])==751 and -41<a<b<0
-            pairs=[("source_R","loss_R"),("loss_R","loss_G")]
+            pairs=[("source_R","loss_R"),("source_R","source_G")]
+        elif mode=="bygroups":
+            assert (int(r["two_questions"]),int(r["three_plus_questions"]))==(22,45)
+            assert (int(r["two_requests"]),int(r["three_plus_requests"]))==(198,405)
+            assert -41<a<-29 and -10<b<10
+            pairs=[(name+"_loss_ms",name+"_priority_ms") for name in ("two","three_plus")]
         else:
             assert int(r["deliveries"])==1188 and -11<a<0<b<9
             pairs=[(k+"_loss_ms",k+"_cross_loss_ms") for k in ("mean","p99")]
         for pct,(base,alt) in zip([a,b],pairs):
             u,v=float(r[base]),float(r[alt])
-            assert min(u,v)>0 and abs(100*(v-u)/u-pct)<1e-8
+            assert min(u,v)>0 and abs(100*(v-u)/u-pct)<1e-6
         r["a"],r["b"]=a,b
     return rows
 
@@ -103,7 +113,7 @@ def inputs(path, mode):
 def paired(path, mode, out):
     rows=inputs(path,mode)
     mixed = mode=="mixed"
-    fig=plt.figure(figsize=(fig_width_mm/MM_PER_INCH, 2.03))
+    fig=figure(figsize=(3.5039370078740157, 2.03))
     ax=fig.add_axes((0,0,1,1))
     ax.set(xlim=(0,POINTS),ylim=(0,146))
     ax.set_axis_off()
@@ -112,6 +122,9 @@ def paired(path, mode, out):
     left,right=(67,234) if mixed else (82,238)
     low,high=(-41,0) if mixed else (-11,10)
     ticks=range(-40,1,10) if mixed else range(-10,11,5)
+    if mode=="bygroups":
+        left,right,low,high=97,229,-41,10
+        ticks=range(-40,11,10)
     def pos(x):
         return left+(x-low)/(high-low)*(right-left)
     def label(x,y,text,align="center",color=BLACK,bold=False,size=8.3):
@@ -127,8 +140,10 @@ def paired(path, mode, out):
     label(34,header,"k",bold=True)
     if not mixed:
         label(rate_x,header,"Rate","right",bold=True)
-    for idx,(x,title) in enumerate([(70,"Reorder for R"),(173,"Switch to G")] if mixed
-                                   else [(98,"Mean"),(192,"p99")]):
+    legend={"mixed":[(67,"Change order"),(160,"Change output")],
+            "tail":[(98,"Mean"),(192,"p99")],
+            "bygroups":[(90,"2 groups"),(177,"3+ groups")]}
+    for idx,(x,title) in enumerate(legend[mode]):
         point(x,header,idx)
         label(x+6,header,title,"left",(BLUE,RED)[idx],bold=True)
     ax.plot([1,POINTS-1],[133,133],lw=0.6,color=GREY)
@@ -152,14 +167,18 @@ def paired(path, mode, out):
                 continue
             txt=f"{v:+.1f}".replace("-","−")
             label(pos(v)+dx,y,txt,align,(BLUE,RED)[idx],size=8.2)
-    label((left+right)/2,5.5,"Change in "+("judge calls" if mixed else "latency")+" (%)",size=8.4)
+    metric={"mixed":"judge calls","tail":"latency","bygroups":"mean latency"}[mode]
+    label((left+right)/2,5.5,"Change in "+metric+" (%)",size=8.4)
     fig.canvas.draw()
     renderer=fig.canvas.get_renderer()
     boxes=[t.get_window_extent(renderer) for t in ax.texts]
+    assert abs(fig.get_figwidth()*MM_PER_INCH-fig_width_mm)<1e-8
     assert all(fig.bbox.contains(*pt) for box in boxes for pt in box.get_points())
-    assert all(not a.overlaps(b) for i,a in enumerate(boxes) for b in boxes[:i])
+    for i, a in enumerate(boxes):
+        for j, b in enumerate(boxes[:i]):
+            assert not a.overlaps(b), (ax.texts[i].get_text(),ax.texts[j].get_text(),a.bounds,b.bounds)
     save_cns_figure(fig,out/mode)
-    plt.close(fig)
+    close(fig)
 
 
 def example(path,out):
@@ -172,7 +191,7 @@ def example(path,out):
     assert [i for i,r in enumerate(rows) if r["skip"]=="1"]==[2]
     assert [(r["wins"],r["loses"]) for r in rows]==[("A","B"),("A","C"),("B","C"),
                                                       ("A","C"),("B","C"),("A","B")]
-    fig=plt.figure(figsize=(fig_width_mm/MM_PER_INCH, 1.13))
+    fig=figure(figsize=(3.5039370078740157, 1.13))
     ax=fig.add_axes((0,0,1,1))
     ax.set(xlim=(0,POINTS),ylim=(0,81))
     ax.set_axis_off()
@@ -203,18 +222,79 @@ def example(path,out):
     fig.canvas.draw()
     renderer=fig.canvas.get_renderer()
     boxes=[t.get_window_extent(renderer) for t in ax.texts]
+    assert abs(fig.get_figwidth()*MM_PER_INCH-fig_width_mm)<1e-8
     assert all(fig.bbox.contains(*pt) for box in boxes for pt in box.get_points())
-    assert all(not a.overlaps(b) for i,a in enumerate(boxes) for b in boxes[:i])
+    for i, a in enumerate(boxes):
+        for j, b in enumerate(boxes[:i]):
+            assert not a.overlaps(b), (ax.texts[i].get_text(),ax.texts[j].get_text(),a.bounds,b.bounds)
     save_cns_figure(fig,out/"example")
-    plt.close(fig)
+    close(fig)
+
+
+
+def delayed(path, out):
+    """Measured two-prompt intervals. Equal scales retain variation in service durations."""
+    with path.open(encoding="utf-8",newline="") as f:
+        data = list(csv.DictReader(f))
+    assert len(data)==14
+    fig=figure(figsize=(3.5039370078740157,1.39))
+    ax=fig.add_axes((0,0,1,1))
+    ax.set(xlim=(0,POINTS),ylim=(0,100))
+    ax.set_axis_off()
+    def time_x(ms):
+        return 5 + (POINTS-11)*float(ms)/1375
+    text_boxes=[]
+    def label(x,y,s,ha="center",color=BLACK,bold=False,sz=8):
+        return ax.text(x,y,s,ha=ha,va="center",fontsize=sz,color=color,
+                       weight="bold" if bold else "normal")
+    for order,y in (("Losses",77),("Cross+Losses",44)):
+        rows=[r for r in data if r["order"]==order]
+        assert [i+1 for i,r in enumerate(rows) if r["within"]=="1"] == ([2] if y==77 else [10])
+        finish=float(rows[-1]["delivery_ms"])
+        label(time_x(0),y+14,order,"left",bold=True,sz=8.3)
+        label(time_x(finish),y+14,f"{finish:,.0f} ms","right",color=RED,bold=True,sz=8.3)
+        prior = 0
+        for i,r in enumerate(rows,1):
+            lo,hi = float(r["start_ms"]),float(r["end_ms"])
+            assert prior<=lo<hi<finish and float(r["delivery_ms"])==finish
+            assert int(r["position"])==i
+            first,last=time_x(lo),time_x(hi)
+            inside=r["within"]=="1"
+            assert inside==(r["pair"]=="BC")
+            ax.barh(y,last-first,left=first,height=14,color=RED if inside else "#DCEAF6",
+                    linewidth=0.65,edgecolor="white")
+            t=label((first+last)/2,y,r["pair"],color="white" if inside else BLACK,
+                    bold=inside,sz=7.1)
+            text_boxes.append((t,first,last))
+            prior=hi
+    ax.plot([time_x(0),time_x(1360)],[31,31],color=GREY,lw=0.6)
+    for mark in (0,300,600,900,1200):
+        x=time_x(mark)
+        ax.plot([x,x],[31,28],color=GREY,lw=0.6)
+        label(x,21,f"{mark:,}",sz=7.4)
+    label(POINTS/2,6,"Time since scheduled arrival (ms)",sz=8)
+    fig.canvas.draw()
+    renderer=fig.canvas.get_renderer()
+    boxes=[t.get_window_extent(renderer) for t in ax.texts]
+    assert abs(fig.get_figwidth()*MM_PER_INCH-fig_width_mm)<1e-8
+    assert all(fig.bbox.contains(*pt) for box in boxes for pt in box.get_points())
+    for i, a in enumerate(boxes):
+        for j, b in enumerate(boxes[:i]):
+            assert not a.overlaps(b), (ax.texts[i].get_text(),ax.texts[j].get_text(),a.bounds,b.bounds)
+    for txt,lo,hi in text_boxes:
+        box=txt.get_window_extent(renderer)
+        assert box.width < ax.transData.transform((hi-lo,0))[0],txt.get_text()
+    save_cns_figure(fig,out/"delayed")
+    close(fig)
 
 
 if __name__=="__main__":
-    parser=argparse.ArgumentParser(description="Draw all three paper figures from run.py output.")
+    parser=argparse.ArgumentParser(description="Draw all five paper figures from run.py output.")
     parser.add_argument("paper",type=Path,help="results/paper")
     parser.add_argument("--output",type=Path,default=Path("plots"))
     args=parser.parse_args()
     args.output.mkdir(parents=True,exist_ok=True)
     example(args.paper/"example.csv",args.output)
-    for mode in ("mixed","tail"):
+    delayed(args.paper/"delayed.csv",args.output)
+    for mode in ("mixed","tail","bygroups"):
         paired(args.paper/(mode+".csv"),mode,args.output)

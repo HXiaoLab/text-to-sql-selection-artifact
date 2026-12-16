@@ -11,6 +11,7 @@ import checks
 import fixed
 import grade
 import live
+import mechanisms
 import paper
 import replay
 import summaries
@@ -32,6 +33,7 @@ def build(destination):
     print("  fixed-order and GradeSQL prefixes verified", flush=True)
     retries = live.audit(panel, root)
     summaries.summarize(root, destination / "tables", retries)
+    mechanisms.build(destination, panels)
     paper.build(destination)
     checks.facts(destination)
 
