@@ -246,6 +246,13 @@ def facts(root):
     assert (row.within_same, row.within_changed) == (910, 498)
     assert (row.new_group_max_rose, row.old_group_max_fell) == (62, 0)
     assert (row.step1, row.step2) == (41, 18)
+    assert (row.variable_lists, row.variable_split_correct, row.variable_full_correct) == (
+        37,
+        9,
+        21,
+    )
+    assert round(row.variable_relabeled_correct) == 18
+    assert round(row.relabeled_gain_over_split) == 15
     out["OmniSQL_14B_two_prompts"] = {
         name: int(row[name])
         for name in (
@@ -253,6 +260,9 @@ def facts(root):
             "need",
             "changed",
             "unchanged_needed",
+            "variable_lists",
+            "variable_split_correct",
+            "variable_full_correct",
             "within_same",
             "within_changed",
             "new_group_max_rose",
@@ -265,6 +275,9 @@ def facts(root):
             "step2",
         )
     }
+    out["OmniSQL_14B_two_prompts"]["variable_relabeled_correct"] = round(
+        float(row.variable_relabeled_correct), 6
+    )
     votes = diagnostic("ballots")
     dpc = votes.query('model == "q14" and panel == "dpc"').set_index("subset")
     assert dpc.loc["all", ["full_fixes", "full_harms"]].tolist() == [24, 18]

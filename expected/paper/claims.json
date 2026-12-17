@@ -28,6 +28,10 @@
     "step1": 41,
     "step2": 18,
     "unchanged_needed": 154,
+    "variable_full_correct": 21,
+    "variable_lists": 37,
+    "variable_relabeled_correct": 17.96369,
+    "variable_split_correct": 9,
     "within_changed": 498,
     "within_same": 910
   },

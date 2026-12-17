@@ -24,6 +24,10 @@ For each group, keep its observed vector of within-group wins and assign it to t
 
 The relabeled_correct column sums the expected number correct. The relabeled_changes column compares the winning group with Split. The two gain columns subtract Split from that expectation and that expectation from Copeland. This is a conditional description of the observed scores. Computing it uses the within-group decisions, so it cannot save calls. A positive difference need not persist on another collection or under a database omission.
 
+Which questions can change correctness? A question qualifies if its exact expected correctness is strictly between zero and one. Each possible assignment has positive weight, including the observed one. The four variable columns report the size of this subset and the numbers correct under Split, reassignment and Copeland. The subset can differ by judge. A question can change group without changing correctness.
+
+For 14B on OmniSQL, 37 of the 1,533 scored questions qualify. On those 37, Split gets nine right, reassignment averages 17.964 and Copeland gets 21. Elsewhere every reassignment gets 921 right, six more than Split. Adding the subsets gives 924, 938.964 and 942. The 37 depend on the observed within-group win counts. The 216 in the guarantee check allow any possible outcomes before those counts are observed.
+
 ## What does a vote count?
 
 - [ballots.csv](expected/diagnostics/ballots.csv) compares Valid vote with a vote that counts each distinct successful SQL statement once. A repeat can change the leading group. Both votes fall back to the first candidate when the Dev screen yields no usable result. The gap is Copeland minus Valid vote. The subsets none, one, tie and unique distinguish zero or one successful group from several groups with a tied or unique plurality. On DPC a candidate skipped by the Dev screen can have a positive Mini-Dev label.

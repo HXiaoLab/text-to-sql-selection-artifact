@@ -163,6 +163,13 @@ def components(x, subset):
     for db, part in zip(x.db, aligned):
         omitted[db] += part
     total = sum(aligned)
+    # The mean can change only on lists that have both a right and a wrong
+    # outcome in the support. The recorded assignment itself is in the support.
+    active = x.alt_ex.map(lambda v: 0 < v < 1)
+    variable = x[active]
+    assert variable.scored.eq(1).all()
+    assert all(r.alt_ex == r.full_ex for r in x[~active].itertuples())
+    assert total == int(variable.full_ex.sum()) - sum(variable.alt_ex)
     return dict(
         **base,
         mixed=len(e),
@@ -193,6 +200,10 @@ def components(x, subset):
         full_gain_over_relabeled=float(total),
         align_omit_min=float(total - max(omitted.values())),
         align_omit_max=float(total - min(omitted.values())),
+        variable_lists=len(variable),
+        variable_split_correct=variable.split_ex.sum(),
+        variable_relabeled_correct=float(sum(variable.alt_ex)),
+        variable_full_correct=variable.full_ex.sum(),
     )
 
 
