@@ -15,6 +15,22 @@
     "rounds_lower_mean": 63,
     "rounds_lower_p99": 17
   },
+  "OmniSQL_14B_two_prompts": {
+    "changed": 62,
+    "first_fixes": 58,
+    "first_harms": 17,
+    "mixed": 751,
+    "need": 216,
+    "new_group_max_rose": 62,
+    "old_group_max_fell": 0,
+    "second_fixes": 26,
+    "second_harms": 8,
+    "step1": 41,
+    "step2": 18,
+    "unchanged_needed": 154,
+    "within_changed": 498,
+    "within_same": 910
+  },
   "cross_loss-G": {
     "max_abs_wait_delta_ms": 0.002,
     "mean_drop_pct": [

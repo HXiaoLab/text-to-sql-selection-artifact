@@ -204,6 +204,86 @@ def facts(root):
         "no_success": 0,
         "unanimous_success": 0,
     }
+    # The two steps use the identical list of cross-group calls. Match their
+    # answer changes to the independently evaluated tournament rules.
+    score = diagnostic("scores")
+    primary = score.query('subset == "all"')
+    assert len(primary) == 8 and len(score) == 16
+    assert primary.difference_omit_min.gt(0).all() and (score.step1 > score.step2).all()
+    credit = diagnostic("split-credit")
+    for a in score.itertuples():
+        sub = exchanges[
+            (exchanges.panel == a.panel)
+            & (exchanges.model == a.model)
+            & (exchanges.subset == a.subset)
+        ].set_index("rule")
+        for name, i, j, f, h in (
+            ("across_to_split", a.omit_correct, a.split_correct, a.first_fixes, a.first_harms),
+            ("split_to_full", a.split_correct, a.full_correct, a.second_fixes, a.second_harms),
+        ):
+            assert sub.loc[name, ["a_correct", "b_correct", "fixed", "harmed"]].tolist() == [
+                i,
+                j,
+                f,
+                h,
+            ]
+        assert sub.loc["split_to_full", "groups"] == a.changed
+        if a.subset == "all":
+            check = credit[(credit.lists == a.lists) & (credit.model == a.model)]
+            if a.panel == "ops":
+                check = check[check.draws == 8]
+            assert check[["need", "changed"]].values.tolist() == [[a.need, a.changed]]
+            panel = controls[
+                (controls.panel == a.panel) & (controls.model == a.model) & (controls.k == 2)
+            ].set_index("rule")
+            assert panel.loc[["across", "split", "full"], "correct"].tolist() == [
+                a.omit_correct,
+                a.split_correct,
+                a.full_correct,
+            ]
+    row = primary.query('model == "q14" and panel == "ops"').iloc[0]
+    assert (row.mixed, row.need, row.changed, row.unchanged_needed) == (751, 216, 62, 154)
+    assert (row.within_same, row.within_changed) == (910, 498)
+    assert (row.new_group_max_rose, row.old_group_max_fell) == (62, 0)
+    assert (row.step1, row.step2) == (41, 18)
+    out["OmniSQL_14B_two_prompts"] = {
+        name: int(row[name])
+        for name in (
+            "mixed",
+            "need",
+            "changed",
+            "unchanged_needed",
+            "within_same",
+            "within_changed",
+            "new_group_max_rose",
+            "old_group_max_fell",
+            "first_fixes",
+            "first_harms",
+            "second_fixes",
+            "second_harms",
+            "step1",
+            "step2",
+        )
+    }
+    votes = diagnostic("ballots")
+    dpc = votes.query('model == "q14" and panel == "dpc"').set_index("subset")
+    assert dpc.loc["all", ["full_fixes", "full_harms"]].tolist() == [24, 18]
+    assert dpc.loc["none", ["lists", "gap", "full_fixes_on_screened_sql"]].tolist() == [31, 4, 4]
+    added = diagnostic("added-draws").query('subset == "all"')
+    assert len(added) == 9 and added.new_opportunity.eq(27).all()
+    assert added.behind.eq(26).all() and added.tied.eq(1).all()
+    assert added.loc[added.k == 0, ["converted", "fix", "harm"]].values.tolist() == [[0, 22, 15]]
+    tournaments = added[added.k > 0]
+    assert tournaments.net_omit_max.lt(0).all() and tournaments.net_new_group.lt(0).all()
+    assert (tournaments.fixed_new_group >= tournaments.converted).all()
+    x = tournaments.query('model == "q14" and k == 2').iloc[0]
+    assert (x.fixed_new_group, x.harmed_new_group) == (2, 22)
+    assert (x.fixed_old_group, x.harmed_old_group) == (14, 14)
+    length = diagnostic("vote-length").query('subset == "all" and kind == "all"')
+    for a in tournaments.itertuples():
+        counts = length[(length.model == a.model) & (length.k == a.k)].set_index("suite")
+        assert counts.loc[["OmniSQL-5", "OmniSQL-8"], "full"].tolist() == [a.correct5, a.correct8]
+        assert counts.loc[["OmniSQL-5", "OmniSQL-8"], "valid_vote"].tolist() == [1007, 1014]
     p99 = diagnostic("p99-paired")
     assert len(p99) == 8 and p99.difference_ms.gt(0).all()
     assert (p99.question_low.lt(0) & p99.question_high.gt(0)).all()
@@ -221,7 +301,7 @@ def compare_to_reference(root):
     """Exact for printed numbers and categorical data. Allow only subprinting float drift."""
     expected = ROOT / "expected"
     refs = sorted(p for p in expected.rglob("*") if p.is_file())
-    assert len(refs) == 53, "Incomplete expected output inventory."
+    assert len(refs) == 58, "Incomplete expected output inventory."
     for f in refs:
         actual = root / f.relative_to(expected)
         if f.suffix == ".csv":

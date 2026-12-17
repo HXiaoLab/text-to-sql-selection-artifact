@@ -144,11 +144,11 @@ def build(root):
         ("first_valid", "First valid"),
         ("vote", "Vote"),
         ("valid_vote", "Valid vote"),
-        ("across", "Omit"),
-        ("split", "Split"),
         ("first_proxy", "First representative"),
         ("random_proxy", "Random representative"),
         ("weighted", "Weighted representative"),
+        ("across", "Omit"),
+        ("split", "Split"),
         ("full", "Copeland"),
     ):
         row = [title]
@@ -156,7 +156,8 @@ def build(root):
             x = controls[panel, "q14", "2", key, "all"]
             row.append(f"{float(x['ex_pct']):.2f}")
             row.extend(expectation(x[name]) for name in ("paid", "R", "G", "group_change"))
-        comparisons.append(tex(row))
+        gap = r"\addlinespace[2pt] " if key in ("first_proxy", "across") else ""
+        comparisons.append(gap + tex(row))
     tables["rules"] = comparisons
 
     effort = lookup(read(details / "orders.csv"), "panel model k")

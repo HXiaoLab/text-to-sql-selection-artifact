@@ -1,6 +1,6 @@
 # Same Rows or Same SQL? Early Stopping for Text-to-SQL Selection
 
-[Download the review ZIP](https://github.com/HXiaoLab/text-to-sql-selection-artifact/raw/refs/heads/main/reviewer-artifact.zip) · [Comparison plan](COMPARISONS.md) · [Sources](SOURCE_GUIDE.md) · [Data dictionary](DATA.md) · [Acquisition](acquisition/README.md) · [Figures](figures/README.md)
+[Download the review ZIP](https://github.com/HXiaoLab/text-to-sql-selection-artifact/raw/refs/heads/main/reviewer-artifact.zip) · [Comparison plan](COMPARISONS.md) · [Score analysis](SCORING.md) · [Sources](SOURCE_GUIDE.md) · [Data dictionary](DATA.md) · [Acquisition](acquisition/README.md) · [Figures](figures/README.md)
 
 The CPU replay answers three questions on BIRD. Which selection rules improve on voting among successful executions? How many calls does each rule need to preserve its SQL or rows? Which delayed comparisons account for the extra work on slow requests? The package includes observations, decision logic, reference outputs and the original measurement code. It contains no candidate SQL or model weights.
 
@@ -15,7 +15,7 @@ python -m pip install -r requirements.txt
 python3 run.py
 ```
 
-The default destination is `results/`. Use `python3 run.py --output results-2` to repeat without overwriting it. Allow a few minutes. NumPy and pandas are the only replay dependencies. The program works offline after setup. It needs no GPU, server, database, credentials, model or external dataset. It replays [eight observation files](data) before checking [53 reference outputs](expected). The last message reports elapsed time. The reference files never enter a decision. The elapsed time is for local verification only.
+The default destination is `results/`. Use `python3 run.py --output results-2` to repeat without overwriting it. Allow a few minutes. NumPy and pandas are the only replay dependencies. The program works offline after setup. It needs no GPU, server, database, credentials, model or external dataset. It replays [eight observation files](data) before checking [58 reference outputs](expected). The last message reports elapsed time. The reference files never enter a decision. The elapsed time is for local verification only.
 
 ## Find a result
 
@@ -27,6 +27,8 @@ All paths below are relative to the generated results directory. Small summaries
 | Table 1 | `paper/design.tex`, `tables/accuracy.csv` | Draws, distinct SQL, mixed lists and EX denominators |
 | Table 2 and §3 | `paper/rules.tex`, `diagnostics/rules.csv`, `diagnostics/orientation.csv` | Rule-specific costs, changes of winner and swaps when one candidate is correct |
 | §§3.5 and 7.2 | `diagnostics/exchanges.csv`, `diagnostics/split-credit.csv` | Paired corrections, regressions, group sizes and votes tied at the top |
+| §§3.5 and 5.2 | [Score analysis](SCORING.md), `diagnostics/scores.csv` | Separate the two scoring changes and locate the within-group calls needed to settle the rows |
+| Additional checks | `diagnostics/ballots.csv`, `diagnostics/executable-pairs.csv`, `diagnostics/vote-length.csv`, `diagnostics/added-draws.csv` | Repeated draws, execution screens and paired changes from five to eight draws |
 | Table 3 | `paper/calls.tex`, `diagnostics/orders.csv`, `diagnostics/random.csv` | Absolute costs under both requirements and all 64 random totals |
 | §4.1 | `diagnostics/phases.csv`, `diagnostics/champions.csv`, `diagnostics/batches.csv` | Thresholds, verification work, winner losses and batch barriers |
 | Figure 2 and §§4.2–4.4 | `paper/mixed.csv`, `diagnostics/contracts.csv`, `diagnostics/schedules.csv`, `diagnostics/minimum.csv` | Matched five- and eight-draw comparisons, calls between rivals and retrospective minima |

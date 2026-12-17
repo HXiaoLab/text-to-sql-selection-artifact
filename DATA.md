@@ -100,3 +100,7 @@ The files below are in `diagnostics/`. The [comparison plan](COMPARISONS.md) giv
 | `processes.csv` | Within each process, pooled within processes, between processes and the two fixed R orders versus same-round Full. Numerators give changes of SQL and group separately. |
 
 The detailed rows in `diagnostic-rows/orders.csv`, `diagnostic-rows/rules.csv` and `diagnostic-rows/exchanges.csv` use the same keys plus `qid`. Only the summaries ship as references. No service trace is mixed across policies to estimate the latency of Switch.
+
+## Scoring and prefix checks
+
+[Score analysis](SCORING.md) defines the five summaries produced by the score replay. The files use the question and candidate indices from the observation records above. In the per-question score file, alt_ex and alt_changed are exact fractions, with unscored questions contributing zero to EX totals. In the added-draws file, earlier and later are zero-based SQL indices. The group of an index is the first index with that result.

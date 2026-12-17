@@ -18,6 +18,7 @@ import exchanges
 import paired
 import paper
 import replay
+import scoring
 import summaries
 from files import lists
 
@@ -42,6 +43,7 @@ def build(destination):
     orders.build(destination, panels)
     rules.build(destination, panels)
     exchanges.build(destination, panels)
+    scoring.build(destination, panels)
     paired.build(destination)
     paper.build(destination)
     checks.facts(destination)
