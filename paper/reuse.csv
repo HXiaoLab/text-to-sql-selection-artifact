@@ -1,0 +1,17 @@
+group,source,selector,disagree,tested,value,lo,hi
+replaced,"BIRD, OmniSQL",Weighted Split at start,3,55,5.4545,0.0000,10.9091
+replaced,"BIRD, OmniSQL",Copeland,7,292,2.3973,0.6849,4.1096
+replaced,"BIRD, OmniSQL",GradeSQL,6,211,2.8436,0.9479,5.2133
+replaced,"Spider, 14B (0.3)",Copeland,12,51,23.5294,15.6863,33.3333
+replaced,"Spider, 14B (0.9)",Copeland,18,133,13.5338,8.2707,18.7970
+replaced,"Spider, Codex",LEVER,17,139,12.2302,7.8014,17.1429
+change,"BIRD, OmniSQL",deletion,7,292,2.3973,0.6849,4.1096
+change,"BIRD, OmniSQL",repeat,33,292,11.3014,7.8767,15.0685
+change,"BIRD, OmniSQL",record,30,292,10.2740,7.1832,13.6986
+change,"BIRD, OmniSQL",tie,32,292,10.9589,7.5342,14.7260
+change,"BIRD, OmniSQL",update,36,292,12.3288,8.9041,16.0959
+change,"BIRD, OmniSQL",missing,27,292,9.2466,6.1644,12.6712
+change,"BIRD, OmniSQL",all_new,65,292,22.2603,17.8082,27.0548
+every,"BIRD, OmniSQL",Any two,33,1188,2.7778,1.8519,3.7037
+every,"BIRD, OmniSQL","Any two, all_new",261,1188,21.9697,19.6970,24.3266
+every,"Spider, Codex",Any two,57,547,10.4205,8.0439,12.9799

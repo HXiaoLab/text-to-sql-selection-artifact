@@ -1,0 +1,37 @@
+% Measured table rows and figure references extracted from the current paper.
+% BEGIN preserve
+Vote & None & Draws per result & 66.40 & 0 & 0 & 0 & -- & 0 & 0 & 0 \\
+Representative~\cite{judgesql} & Representatives & Wins $\times\,d$ & 68.24 & 4,864 & 3,554 & 3,554 & 0.0 & 0 & 0 & 0 \\
+Grouped~\cite{prism} & Across groups & Agreed wins per group & 67.65 & 15,564 & 11,204 & 11,204 & 0.0 & 0 & 0 & 0 \\
+\midrule Omit~\cite{mapsql} & Across groups & Wins per statement & 65.29 & 15,564 & 11,546 & 10,938 & 5.3 & 0 & 0 & 608 \\
+Split~\cite{chase} & Across groups & Wins plus ties & 66.73 & 15,564 & 11,082 & 10,676 & 3.7 & 0 & 0 & 406 \\
+Weighted Split & Across groups & Split score $\times\,d$ & 68.11 & 15,564 & 11,368 & 5,736 & 49.5 & 0 & 3,110 & 2,522 \\
+\midrule Copeland~\cite{beretta} & All pairs & Wins per statement & 66.86 & 42,014 & 36,902 & 17,970 & 51.3 & 15,190 & 0 & 3,742 \\
+Weighted Copeland & All pairs & Copeland score $\times\,d$ & 68.11 & 42,014 & 38,288 & 8,500 & 77.8 & 15,190 & 9,918 & 4,680 \\
+\midrule GradeSQL~\cite{gradesql} & Single statements & Verifier & 66.47 & 7,895 & 3,890 & 2,018 & 48.1 & 1,727 & 0 & 145 \\
+LEVER~\cite{lever} & Single statements & Verifier + generator & -- & 14,213 & 2,786 & 2,176 & 21.9 & 396 & 0 & 214 \\
+% END preserve
+
+% BEGIN reuse
+\multicolumn{8}{@{}l}{\emph{BIRD, rows withheld}} \\
+Weighted Split at start & 19 & 19 & 0 & 0 & 0 & 0 & 0 \\
+Copeland & 206 & 199 & 1 & 1 & 0 & 1 & 4 \\
+GradeSQL & 168 & 164 & 2 & 0 & 0 & 2 & 0 \\
+\midrule \multicolumn{8}{@{}l}{\emph{BIRD, data added or changed}} \\
+Weighted Split at start & 18 & 14 & 0 & 2 & 0 & 1 & 1 \\
+Copeland & 205 & 141 & 13 & 11 & 2 & 6 & 32 \\
+GradeSQL & 168 & 114 & 12 & 6 & 3 & 7 & 26 \\
+\midrule \multicolumn{8}{@{}l}{\emph{Spider, generated instances}} \\
+Copeland (0.3) & 41 & 35 & 0 & 0 & 2 & 4 & 0 \\
+Copeland (0.9) & 108 & 95 & 0 & 1 & 2 & 8 & 2 \\
+LEVER (Codex) & 104 & 80 & 0 & 3 & 2 & 1 & 18 \\
+% END reuse
+
+\includegraphics[width=\columnwidth]{figures/example.pdf}
+\includegraphics[width=\textwidth]{figures/architecture.pdf}
+\includegraphics[width=\columnwidth]{figures/trace.pdf}
+\includegraphics[width=\columnwidth]{figures/weights.pdf}
+\includegraphics[width=\columnwidth]{figures/bounds.pdf}
+\includegraphics[width=\textwidth]{figures/ranking.pdf}
+\includegraphics[width=\columnwidth]{figures/pipeline.pdf}
+\includegraphics[width=\columnwidth]{figures/reuse.pdf}

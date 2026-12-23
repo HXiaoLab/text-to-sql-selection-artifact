@@ -1,0 +1,7 @@
+qid,judge,k,order,step,pair,first_points,second_points,possible,stop_R,stop_G,skip
+837,14B schema,2,Source,1,AB,1,1,ABC,0,0,0
+837,14B schema,2,Source,2,AC,2,0,A,1,1,0
+837,14B schema,2,Source,3,BC,2,0,A,0,0,1
+837,14B schema,2,Cross,1,AC,2,0,AB,0,1,0
+837,14B schema,2,Cross,2,BC,2,0,AB,0,0,0
+837,14B schema,2,Cross,3,AB,1,1,A,1,0,0

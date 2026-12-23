@@ -1,0 +1,16 @@
+{
+  "dev": {
+    "index_sha256": "bf503031c58c01944cd37146eea54f0cfbeefca51b5768b1bd15db17ecb37322",
+    "max_length": 1690,
+    "records": 42014,
+    "token_sha256": "c0146fd33206c49305f2cb323ccc08ca0ef5fa6252d382c0c9b4bdc63146366a",
+    "tokens": 22796800
+  },
+  "fit": {
+    "index_sha256": "3c6a9d1ea9cce8d3b684ccb2537730d29b51389a24fcda490df6d19cd9ebebe3",
+    "max_length": 2041,
+    "records": 9672,
+    "token_sha256": "80c8d939c1b6be9aab55989d240e856012b31ec5e9d6bdffeecb35bb49edda7f",
+    "tokens": 9323604
+  }
+}
